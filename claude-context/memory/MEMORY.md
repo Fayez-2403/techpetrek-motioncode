@@ -1,0 +1,94 @@
+- [BENCHMARK: ONE BOT, 16 REPOS](benchmark-repo-studio.md) — the user's quality FLOOR for every reel: only beyond it; read docs/BENCHMARK_REPO_STUDIO.md, run its gate
+- [Reel preferences](reel-preferences.md) — 9:16 reels (Jev, Microsoft-Decision-1 Vox explainer): exact facts, preview on :54173, ask before renders
+- [Motion Flex](motion-flex.md) — GPT build vs Claude rebuild (flex variants), music-only, no repo names, comment-MOTION DM funnel
+- [Repo-flex reel](repo-flex-reel.md) — Remotion Flex comp: outro has no repo name / URL, no "Evening, Fayez" greeting; v4 preview current
+- [GH series voice](gh-series-voice.md) — gh3/gh4 now Turbo v2.5 + Hindi (user's pick over v3 accent drift), brand 'टेकपे', STT validation
+- [Grok Bot reel](grok-bot-reel.md) — 58 s six-bot 3D studio reel (variant grokbot); PH not ctx.H at scale 2; 10 s render segments
+- [Reel pipeline](reel-pipeline.md) — every reel runs the reel-pipeline skill (all skills by stage) + hook + reel_qa.py
+- [Claude reveals reel](claude-reveals.md) — WHATTT?! reel v2 (76 s): 2 WHATs, low music, direct slides no inserts; Mixkit stock actor; permissions pending
+- [Editor's Aura reel](editors-aura.md) — V1 90 s, V2 89 s, V3 91.7 s, V4 28.3 s renders-only (posted first; 9 renders, lyric captions, accents re-phased -30 ms); real code renders, beat sync first
+- [Genjutsu tool](genjutsu-tool.md) — AI character replacement in tools/genjutsu (native Windows); needs paid Enhancor + Replicate keys
+- [Open Higgsfield AI](open-higgsfield-tool.md) — DEFAULT generator for every reel: tools/open_higgsfield.py (kie.ai key in KIE_API_KEY, not Muapi); studio on :54230; cost OK per reel
+- [DOTS heist short](dots-heist.md) — 96 s all-Hinglish Dots mascot cartoon (variant dots); 6 voices, fan-made label, silence-snapped cuts
+- [Claude Duet reel](claude-duet.md) — 50 s Hinglish news reel (variant duet), claude.com receipts, determinism tool; new ElevenLabs key now saved by the user (setx)
+- [Carbon-X reel](carbon-x.md) — 50 s Hinglish DNA-model reel (variant carbonx); Liam seed 5 @1.2 (no atempo), 112 BPM synth score; render.ts needs --variant
+- [ASTRA.EXE](astra-exe.md) — interactive R3F+Rapier bow/fracture lab (projects/astra-exe/web :54200) + 65 s reel captured from its ?reel=1 mode; seek(t) gotchas
+- [Kimi K3.1 Pro film](kimi-k31-pro.md) — Remotion explainer in projects/kimi-k31-pro: v1 Hinglish scratch, v2 English (edge-tts), v3 90 s rotate-phone showcase; weights date test
+- [Railway AI-security reel](railway-ai-security.md) — V1 62 s rendered (scratch); V2 long user hook + Number 1-5 built, Liam-only, V2 rendered 107 s with Liam (credit issue was a stale env key)
+- [LiteLLM startup-hook reel](litellm-startup-hook.md) — 60 s LiteLLM 1.107.0 reel, user's 'website AI ne chura li LOL' hook, Liam @1.12, src/lite scenes
+- [IT hiring Q2 FY27 reel](it-hiring-q2fy27.md) — 60 s data reel, +13,918 net / Wipro −6,716, Liam @1.12, 124 BPM synth dhol, moneycontrol/mint unfetchable
+- [GPT-6.1 Terra reel](gpt61-terra.md) — 44.5 s launch reel cut from OpenAI's film (yt-dlp), drum roll + 808, facts from video description only
+- [Cloudflare KV-cache reel](cloudflare-kv-cache.md) — v1 55 s + v2 60 s Sheetal/Munni hook, canvas KV-pool floor world, Liam @1.2, facts from Cloudflare blog
+- [Genie 4 reel](genie-4.md) — 59 s Bollywood-poster reel, Deewar "mere paas ek prompt hai" hook, DeepMind demo clips + Genie's own dialogue
+- [Anthropic IPO reel](anthropic-ipo.md) — 67 s S-1/ANT reel, ivory editorial finance look, India angle + LRS how-to, facts via Yahoo Finance + Business Today
+- [motionmaxxing skill](motionmaxxing.md) — user wants it used for every reel; wired into reel-pipeline; install needs user approval (was blocked)
+- [Trending songs](music-trending-songs.md) — user wants Naatu Naatu/Chaleya/Sapphire etc: ship an IG-music master (no bed) + add song in Instagram; never bake commercial songs
+- [AFTERCODE](aftercode.md) — Face Dance Studio, live at aftercode-one.vercel.app (deploy from a non-git copy: git-author block); 70 s reel + FINAL 46 s original-cast battle reel (aftercode-final/)
+- [GitHub repo upkeep](github-repo-upkeep.md) — user pushes motion-as-code to GitHub: update root README + .gitignore after every change, dry-run check, nested .git → backup
+- [Motion Studio 20 repos](motion-studio-20-repos.md) — every reel loads motion-studio skill (PDF stack: 16 tools, 4 articles, method, 20 ideas); PDF kept in skill references/source
+- [Master reel studio](master-reel-studio.md) — every reel follows docs/TECHPETREK_MASTER_REEL_STUDIO.md; new reel = new_reel.py full folder (docs, src, scripts); Genie/Cloudflare live on branch cloudfare_caching
+- [Apple M6 reel](apple-m6-local-ai.md) — 39 s Module A news reel, graphite+teal, Apple press media, M6 debuted Aug (Mac mini); first full-folder reel
+- [TTS acronym plurals](tts-acronym-plurals.md) — PDFs = पीडीएफ्स (pee-dee-effs), never 'P D Fs'; verify plurals with whisper, Scribe hides it
+- [PaperPilot reel](paperpilot-reel.md) — 55 s PRODUCT_DEMO, receipts from our own MCP/browser/OCR runs, 'Indian developer' dropped (unsourced), hook min 6.5 keeps cuts on beat
+- [EditorBro](editorbro.md) — repo-showcase reel + new public "EditorBro" repo + niche website demos; GTA-style billboard hook in Three.js (projects/editorbro/web :54210)
+- [Bro & Bhai series](bro-bhai-series.md) — recurring 2-host Hinglish tech reel (Bro left, Bhai right), cartoon replicas from user photos, user hooks + Claude research; ep01 v7 + 7-slide video carousel (CarS1-7)
+- [Server Siege](server-siege.md) — playable 3D system-design sim (web :54240) + 68 s Bro-explainer reel; run honestly ends FAIL 716; full render pending
+- [Free books carousel](free-books-carousel.md) — RavinRau/Ebooks = piracy (declined); 12 legally free books, v2 screen-review style done; original mascot (not GitHub logo)
+- [claude-animation-skills](claude-animation-skills.md) — /zach-d-films /stick-figure /map-route /breakdown /graph /minimalistic-graphics installed (tools/, junctions); Windows fixes in VENDORED.txt; voice models not installed
+- [Binance heist reel](binance-heist.md) — 60 s $6.34B breach explainer, Liam, preview v1 + post kit done; full render awaits OK; PYTHONIOENCODING=utf-8 for audio scripts
+- [unslop reel + skill](unslop-reel.md) — unslop installed (tools/unslop, CC BY @heydamir, CHROME_PATH on Windows); 60 s self-unslopping reel; v2 developer hook (Damir + his repos) preview done; full render awaits OK
+- [Dev life aura film](dev-life-aura.md) — 100 s developer-life film from user's master prompt; stock + code screens + AI dev (Veo 3.1 Lite 30 cr/clip); cap 240 credits; read KIE key from HKCU
+- [Dev journey (Sajan Sajan)](dev-journey-sajan.md) — user's DeveloperJourneyReel spec on their remix: Chandni raat → chorus bass at reel 0:12; 2 kie credits left; full render awaits OK
+- [Bots Diwali](bots-diwali.md) — 16 s: Claude voxel bot + GROK/MUSE + Dots walk up with phuljhari, all crackers, each says Happy Diwali; code-built 3D + particle engine
+- [SAJAN developer aura](paper-sajan.md) — 25 s anime-sketch reel from real stock (no generated images!), lime aura ignites on the bass; user said "don't create any picture" for this story
+- [Rejected: 100 s dev-life film](rejected-dev-life-film.md) — "off concept, too long"; user wants short (15–25 s) reference-led stylised edits (i.iz.jae anime lyric videos); look frame first
+- [ENGINE.EXE](engine-exe.md) — teardown-skill 4-stroke engine simulator (projects/engine-exe); user: it HAS TO GO IN A REEL (capture from engine-film)
+- [Rejected: dark 3D documentary](rejected-diwali-documentary.md) — user called the Diwali 1030 AD candlelit-desk documentary "worst"; never make that style again (project deleted)
+- [GPT-6.2 Astra & Sol reel](gpt62-astra-sol.md) — 95.8 s Remotion source cut, Liam v3 preview + 8-slide carousel + captions done; user said no more renders
+- [Source embeds, not mascot](source-embeds-not-mascot.md) — launch/news reels: real films + real page captures + user-linked videos; no Claude bot
+- [18 repos: one ball](repo18-copy-studio.md) — ONE BALL, 18 UPGRADES reel from @flxrnc list (X via fxtwitter API), Liam, SVG ball stage levels 0-18, upgrading score; full render awaits OK
+- [GTA 6 clipper](gta6-clipper.md) — open rebuild of Rollandex clip method on IShowSpeed live: 4 clips + Liam teach reel done; betrayal clip needs VOD; live DVR ~70 min; watch C: space
+- [KreekCraft GTA 6 campaign](kreekcraft-gta6.md) — ClipLaunch $1/1K: logo overlay always, required caption line + 3 hashtags; 3 clips delivered (bank, roof, gator); fragments-based cutting, REPLAY trick
+- [10 design resources: one page](design10-landing.md) — ONE PAGE, 10 UPGRADES (same format as 18-repos): real site scroll captures, real Fontshare fonts, Liam 46.9 s; full render awaits OK
+- [Breakdown X-ray](breakdown-xray.md) — posts-design/mcp breakdown kit run for real on our 18-repos reel (stems/cuts/120 BPM), Liam 44.6 s teardown; kit Windows setup notes; kit full render needs OK
+- [DSA binary search story](dsa-binary-search.md) — Binary Search zero-to-hero Bro & Bhai story reel, snapping school scale carrier; v1 preview (95 s) + v2 Pehchaan cut preview (66 s: interviewer quiz); user keeps them as previews
+- [Did you know #01](did-you-know-01.md) — Bro & Bhai "Did you know" reel: 4 tech facts (float, hash, Hindi tokens, Y2038) with live receipts + real source-page strips; REJECTED as bogus (fact list, no story)
+- [Approved concept-reel format](bro-bhai-concept-format.md) — DSA v2 Pehchaan cut is THE format; copy-paste prompt in docs/prompts/BRO_BHAI_CONCEPT_REEL.md; no trivia lists
+- [Sliding window reel](dsa-sliding-window.md) — Pehchaan-format sliding window reel: local-train khidki over overs, 5 real question cards, CTA 10 problems LeetCode/GFG/Codeforces (page-verified)
+- [Explainer series context](bro-bhai-concept-format.md) — START HERE for any DSA/system-design Bro & Bhai episode: docs/series/BRO_BHAI_EXPLAINER_SERIES.md (episode log, kit to copy from dsa-sliding-window, build order, voice fixes, next topics)
+- [Mumbai After Rain](mumbai-after-rain.md) — user's Astra-built Three.js Mumbai drive game + 56 s reel, ALL in projects/mumbai-after-rain; v2 preview done: out/mumbai-drive-preview/mumbai-drive-preview_v2_1080_liam.mp4 (QA 8/8)
+- [DM folder](dm-folder.md) — all comment-keyword DM replies in DM/ (KEYWORD__reel.txt + README index, each msg <1000 chars); add every new reel's DM there
+- [Bisleri x obby news](bisleri-obby-news.md) — 63 s gaming-news reel on FSSAI vs Bisleri (one Goa sample), facts attributed, original 3D obby run, Liam; preview v1 done (QA clean), full render awaits OK
+- [Berth 42 fable](berth-42.md) — system-design fable (Tatkal race condition → lock → lock+TTL) in @treyscalez ink-cel code style; v2 preview (conversational rewrite, 74 s, BERTH_VER=v2) over v1; DM SEAT; full 1080 render awaits OK; user wants flowing sentences, not fragments
+- [Script flow](script-flow.md) — VO must be conversational flowing sentences (join run-on lines, pauses 0.10/0.20), never staccato fragments
+- [Money order fable](money-order.md) — 2nd ink-cel system-design reel (payment idempotency, 1930s money order), 77.9 s preview done, DM RETRY; full render awaits OK
+- [Film prints CDN fable](film-prints.md) — 3rd ink-cel fable: CDN + caching as a bioscope-wala chant (104 BPM, lines on beats), real grabs in a porthole, DM CDN; preview v1 done, full render awaits OK
+- [Feed ka Muqabla](feed-muqabla.md) — 4th ink-cel fable: push vs pull fan-out as a qawwali muqabla (Liam vs Amogh); v2 banter + song (72 s); v3 sung verses 77.7 s; v4 = fully sung duet + split-screen ink board (lj.techie format), 98 s; DM FEED; full render awaits OK
+- [ElevenLabs Music songs](elevenlabs-music-song.md) — original reel songs: composition plan fitted to VO times, sung lines pure Hindi, Demucs keeps the vocal only where it belongs, carve 1-4 kHz under VO
+- [17 repos flex](repo17-flex.md) — Three.js studio flight, 17 stations with real tool output, gold path + CTA (REPOS DM); v2 flash-forward→rewind hook; v3 = Liam voice, 50.6 s; full render awaits OK
+- [10 tools teardown](studio10-teardown.md) — @anstapnever '10 open-source tools' = all Scenario: light Three.js teardown bench, verdict stamps, picture fitted to voice words; Liam voice 59.7 s; DM STUDIO; full render awaits OK
+- [10 repos game studio](gamedev10-flex.md) — @heyrimsha list: Three.js level that builds itself, real Jolt/Recast/gltfpack in-scene, Liam energetic 54.1 s; DM GAME; native gltfpack blocked; FULL 1080 RENDER DONE (2026-12-01, _ig.mp4 upload copy)
+- [Insulin anatomy reel](insulin-key.md) — anatomy-skill isometric marble machine (glucose marbles, pancreas key press, cell locks), ADA 2026/ICMR-INDIAB facts + real page captures on an in-world clipboard, Liam 82 s; DM SUGAR; FULL 1080 RENDER DONE (2026-12-01)
+- [Render cleanup](render-cleanup.md) — delete out/frames_* + wip stills once the mp4 is verified (user OK 2026-12-01); keep the newest mp4 + look sheets; C: was ~95% full, pagefile grows during 1080 captures
+- [Project archive 2026-12-08](project-archive.md) — all but chalk15/jos-yateem/resume7/Sarvam/repo-studio pruned to newest video + docs/code (can't re-render); shared node_modules in projects/_shared; index docs/PROJECT_ARCHIVE.md
+- [One model, 30 lectures](ai30-model.md) — "comment AI" doc reel: 30 lectures dock into a 3D transformer tower at their YouTube most-replayed peaks; FULL 1080 RENDER DONE (2026-12-02, _ig.mp4 upload copy); doc #04 link broken
+- [Amazon Ergo reel + carousel](amazon-ergo.md) — 39 s launch reel + 4-page carousel; page demos decoded + run; prompt tiles flip to the real files; FULL RENDERS DONE 2026-12-02 (reel _ig + 4 carousel pages with ENGLISH voice); DM ERGO; handle @techpetrek
+- [Hadith Chronicles (Journals of Sunnah)](hadith-chronicles.md) — EP01 Bukhari 2311 / Ayat al-Kursi reel: cite the sahih source every step, never depict people, no fake recitation; template docs/EPISODE_TEMPLATE.md; preview v3 done, 1080 render awaits OK
+- [8 companies encryption reel](big8-encryption.md) — 42 s Hinglish BBC news reel (8 firms: upgrade encryption, NSA warning), Three.js vault + real BBC crops; preview v2; full 1080 render awaits OK
+- [24 Sunnahs (Journals of Sunnah, NOT Frames Of Deen)](fod-24-sunnahs.md) — day-dial rebuild of @jaans.journey 30-habits reel; 24 sunnah.com-verified (403 on 10); v5 = Urdu+English × music/no-music, faceless boy acts 16 scenes, verbatim Arabic on screen; EN clone awaits verification; 1080 renders await OK
+- [Brand ≠ folder name](brand-not-folder.md) — Islamic reels = Journals of Sunnah logo/handle; never brand from a voice/asset folder name (Frames Of Deen slip)
+- [ALLAH MOVES MOUNTAINS](jos-tawakkul.md) — 12.1 s JoS remake of reel DgILZ99IiAF: exact captions, Mixkit sea/peaks/bird, song added in IG; v1 preview done, 1080 awaits OK
+- [IMAN (ایمان)](jos-iman.md) — 41.38 s JoS remake of reel De2f6IsTVXY: same Urdu talk added in IG (never baked), Pexels Haram/Nabawi/Uhud cut on words, Nastaliq+English subs, Tirmidhi 2516 verbatim; 1080 awaits OK
+- [AI Engineer role reel](ai-engineer-role.md) — 81.6 s user-script explainer, @undefinedKi 9 concepts + @_avichawla roadmap (6 months = ours); DM ENGINEER; roadmap reel done as [ai-roadmap-cta](ai-roadmap-cta.md); PDF still promised
+- [2027 roadmap CTA reel](ai-roadmap-cta.md) — 72 s Hinglish CTA on @_avichawla's 10-stage roadmap: our own redrawn board (no post grabs), DM ROADMAP = roadmap image only (user can't give free resources); FULL 1080 RENDER DONE 2026-12-05 (_ig.mp4)
+- [Wa Tawakkal (وَتَوَكَّلْ)](jos-watawakkal.md) — 10.03 s JoS remake of reel DZcGIcVitG_: stick-figure 4-generation worry opener, 35 Pexels photos on its exact cut frames, only Quran mention 65:3, music added in IG; 1080 awaits OK
+- [Qadar (ماں باپ کی قدر)](jos-walidain.md) — 11.47 s JoS remake of reel DJiko5ESwHC: same voice+song in IG, 5 stick-figure parent scenes, spoken shayari subtitled (not a hadith), Bukhari 5971 card + caption; 1080 awaits OK
+- [To whom belongs the earth (23:84–89)](jos-mominun.md) — 25.40 s JoS remake of reel C6Je6YtvE2Z: built NASA-map 3D Earth opener → Earthrise match dissolve → real NASA/ESA photos, verses + Saheeh + Ibn Kathir verbatim, recitation added in IG; FULL 1080 RENDER DONE 2026-12-06 (v2 _ig.mp4)
+- [AI Software Factory reel](ai-factory-line.md) — 69 s Three.js factory hall, one real ticket (T-002) down Akshay Pachaar's MIT factory; FULL 1080 RENDER DONE 2026-12-07; repo code run DENIED (receipts = committed records); DM FACTORY
+- [LLM Rate Limiting reel](llm-rate-limit.md) — 75 s Three.js desk built on Akshay Shinde's 3 sheets, one request card rides the path (429 → reserve → atomic → reconcile); FULL 1080 RENDER DONE 2026-12-07; DM LIMIT
+- [Sarvam 47 roles reel](sarvam-47-roles.md) — job-hiring reel: split-flap board + real careers kiosk, counts ours (7 Dec 2026: 47 / 22 / BLR 35 DEL 9 BOM 3); v2 = user's 5 s 'India ki leading AI company' intro; NEVER name the post's owner; DM SARVAM; 1080 awaits OK
+- [Sirf resume? 7 sites](resume7-sites.md) — ONE BALL grammar: 7 own-built demo sites (Aceternity/Magic UI/MengTo Skills) rip out of AI-slop twins on the tool name; DM SITES; 540 preview v1; 1080 awaits OK; clear %TEMP% remotion assets before renders
+- [Late: an orphan's form (yateem)](jos-yateem.md) — 20.32 s JoS reel on reel DgGMB-_NZRO's 2:286 recitation (added in IG): "Late" on the form, cracks → Dadi's gold + jasmine, Bukhari 5304; faceless, gesture never drawn; 540 v2 preview; 1080 awaits OK
+- [Mera AI, ek chalk: 15 repos](chalk15.md) — X chalk-film style, own Mumbai rooftop + cold-chai loop story, Three.js seek(t); 540 preview v4 + cover; 1080 awaits OK; DM CHALK; per-frame wire clearance check
+- [CAD.EXE reel](cad-exe.md) — 95.5 s job-seeker engineer reel: resume hook, 3 real checked CAD projects (coupling/DXF→IFC/enclosure), OCP blocked by App Control (no STEP), DM CAD + DOCX guide; 540 v1, 1080 awaits OK
+- [Robot kholo: 10 repos](robot10.md) — teardown reel of an X robotics-repo list: rover torn down on a bench, real GitHub phone captures, 4 outdated claims fixed, MediaPipe run on our frame; DM ROBOT; 540 preview, 1080 awaits OK

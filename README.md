@@ -127,6 +127,8 @@ bun scripts/render.ts video  --variant carbonx                # full render
 
 ## Requirements
 
+**Moving to another laptop:** see `claude-context/RESTORE.md` (clone, the heavy-files bundle via `tools/handoff/export_bundle.py`, and the Claude memory in `claude-context/memory/`).
+
 **Not in git (heavy or regenerable):** renders and media, `node_modules`, ElevenLabs take caches (`projects/*/audio/takes/`), cover PNGs in `projects/*/post/`, and the per-project font copies. Copy the fonts back from `.claude/skills/motion-studio/templates/reel/public/fonts/` (OFL) into a project's `public/fonts/` or `web/public/fonts/` before rendering.
 
 | Tool | Used for |
