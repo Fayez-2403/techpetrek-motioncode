@@ -1,0 +1,8 @@
+chapter,asset,post_url,creator,file_path,start,end,rights,credit,screenshot,verified_label
+source-cta,sheet 1 "LLM Rate Limiting — System Architecture",https://x.com/ConsciousRide/status/2129593479244460303,Akshay Shinde (@ConsciousRide),web/public/img/sheet1.jpg,0,74.86,commentary with credit,on-screen credit + caption,yes,real (illustrative per the sheet)
+limits-race,sheet 2 "LLM Token & Quota Management",https://x.com/ConsciousRide/status/2129593479244460303,Akshay Shinde (@ConsciousRide),web/public/img/sheet2.jpg,26.0,49.1,commentary with credit,on-screen credit + caption,yes,real (illustrative per the sheet)
+cta,sheet 3 "LLM Request Scheduling & Failure Handling",https://x.com/ConsciousRide/status/2129593479244460303,Akshay Shinde (@ConsciousRide),web/public/img/sheet3.jpg,68.9,74.86,commentary with credit,on-screen credit + caption,yes,real (illustrative per the sheet)
+source-thesis,box crops of S1/S2 (block tops; Q1/Q5/Q7 panels; red note),https://x.com/ConsciousRide/status/2129593479244460303,Akshay Shinde (@ConsciousRide),web/public/img/box/*.jpg,9.5,68.9,commentary with credit,on-screen credit,yes,real crops (scripts/build_data.py)
+cta,Tech pe Trek logo,,channel owner,web/public/brand,68.9,74.86,owned,-,no,owned
+all,score + sfx,,ours,audio/music.wav;audio/sfx.wav;audio/hits.wav,0,74.86,owned,-,no,original
+all,voice (Liam),,ElevenLabs,audio/vo/*.wav,0.12,74.1,ElevenLabs terms,-,no,TTS

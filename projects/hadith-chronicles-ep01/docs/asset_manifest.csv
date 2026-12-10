@@ -1,0 +1,8 @@
+chapter,asset,source,creator,file,rights,label
+all,Hadith text (Arabic + English),https://sunnah.com/bukhari:2311,sunnah.com,docs/sources/bukhari2311.html,quoted for reference with link,authentic source
+virtue,Quran 2:255 text + Saheeh International,https://quran.com/2/255,Quran.com,docs/sources/q2255*.json,quoted with reference,authentic source
+all,"3D environments, props, light, overlays",,ours (code),"web/src/main.js, tex.js",owned,illustrative reconstruction
+all,Logo + handle,,Journals of Sunnah (client),web/public/brand/journals-of-sunnah.svg,client-supplied,brand
+all,"Fonts: DM Sans, Amiri",,OFL,web/public/fonts/,SIL Open Font License,licensed
+all,Narration (George voice),,ElevenLabs,audio/vo/,ElevenLabs terms (account owner),"AI voice, Scribe-checked"
+all,"Soundscape (wind, birds, door, grain, steps, fabric)",,ours (numpy synthesis),scripts/audio/sound.py,owned,"original, music-free"

@@ -1,0 +1,163 @@
+{
+ "prompts": {
+  "chess": {
+   "text": "Build a self-contained web page where I can play a full game of chess against the computer, with every rule handled correctly: castling, en passant, promotion, check, checkmate, stalemate and draws.",
+   "words": 31
+  },
+  "blackhole": {
+   "text": "Build a self-contained web page that shows how a black hole bends the light of the stars behind it, with physically correct ray tracing.",
+   "words": 24
+  },
+  "fourier": {
+   "text": "Build a self-contained web page where I draw any shape with the mouse and rotating circles (a Fourier series) redraw it, with a control for how many circles to use. Test it in a real headless browser before you hand it over.",
+   "words": 42
+  }
+ },
+ "captures": {
+  "architecture": {
+   "w": 1170,
+   "h": 564,
+   "boxes": {
+    "1.1T": [
+     210,
+     51,
+     164,
+     111
+    ],
+    "55B": [
+     805,
+     51,
+     148,
+     111
+    ],
+    "1M": [
+     237,
+     332,
+     111,
+     111
+    ],
+    "128K": [
+     780,
+     332,
+     198,
+     111
+    ]
+   }
+  },
+  "bedrock": {
+   "w": 1170,
+   "h": 1410,
+   "boxes": {
+    "$1": [
+     63,
+     478,
+     74,
+     105
+    ],
+    "$3": [
+     578,
+     478,
+     86,
+     105
+    ],
+    "400+": [
+     63,
+     818,
+     184,
+     105
+    ],
+    "Zero data retention.": [
+     63,
+     1076,
+     376,
+     57
+    ]
+   }
+  },
+  "stats": {
+   "w": 1170,
+   "h": 1707,
+   "boxes": {
+    "#1 U.S. open-weights": [
+     412,
+     407,
+     347,
+     51
+    ],
+    "74.2%": [
+     409,
+     183,
+     352,
+     174
+    ]
+   }
+  },
+  "license": {
+   "w": 1170,
+   "h": 540,
+   "boxes": {
+    "free of charge": [
+     806,
+     129,
+     312,
+     66
+    ],
+    "build it into commercial products": [
+     92,
+     345,
+     725,
+     66
+    ]
+   }
+  },
+  "way_hf": {
+   "w": 1170,
+   "h": 558,
+   "boxes": {}
+  },
+  "way_tools": {
+   "w": 1170,
+   "h": 151,
+   "boxes": {}
+  },
+  "way_sagemaker": {
+   "w": 1170,
+   "h": 77,
+   "boxes": {}
+  }
+ },
+ "counts": {
+  "chess": {
+   "n": 10,
+   "w": 1080,
+   "h": 1080
+  },
+  "blackhole": {
+   "n": 180,
+   "w": 1080,
+   "h": 1080
+  },
+  "fourier": {
+   "n": 270,
+   "w": 1080,
+   "h": 1080
+  }
+ },
+ "fourier": {
+  "drawFrames": 60,
+  "total": 270
+ },
+ "chess_states": [
+  "start",
+  "select e2",
+  "move e2-e4",
+  "computer reply",
+  "select g1",
+  "move g1-f3",
+  "computer reply",
+  "select f1",
+  "move f1-c4",
+  "computer reply"
+ ],
+ "source": "aboutamazon.com/amazon-ergo · 1 Dec 2026"
+}

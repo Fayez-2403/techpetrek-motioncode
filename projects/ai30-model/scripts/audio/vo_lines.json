@@ -1,0 +1,92 @@
+{
+ "note": "Liam (eleven_turbo_v2_5, hi, speed 1.2, seed 5). Devanagari Hindi for the voice (English words in English, names and numbers spelled the way Liam says them right), Roman for captions. Lines play back to back with 'gap' before each; fit_timeline.py turns their word times into the picture's beats. Every claim is a row in docs/factcheck.md.",
+ "lines": [
+  {
+   "id": "hook",
+   "gap": 0.1,
+   "text": "एक सौ इक्यावन घंटे का AI course, बिल्कुल free, Stanford, एम-आई-टी, कार्पैथी और इल्या सुत्स्केवर से।",
+   "roman": "151 ghante ka AI course, bilkul free, Stanford, MIT, Karpathy aur Ilya Sutskever se.",
+   "spans": {
+    "151": 3
+   }
+  },
+  {
+   "id": "build",
+   "gap": 0.2,
+   "text": "ये तीस lectures मिलके एक पूरा AI model बनाते हैं, तो नीचे से ऊपर चलते हैं।",
+   "roman": "Ye 30 lectures milke ek poora AI model banate hain, toh neeche se upar chalte hain."
+  },
+  {
+   "id": "neurons",
+   "gap": 0.2,
+   "text": "सबसे नीचे neurons हैं, थ्री ब्लू वन ब्राउन और एम-आई-टी से, फिर कार्पैथी के micrograd में तुम backpropagation हाथ से बनाते हो।",
+   "roman": "Sabse neeche neurons hain, 3Blue1Brown aur MIT se, phir Karpathy ke micrograd mein tum backpropagation haath se banate ho.",
+   "spans": {
+    "3Blue1Brown": 4
+   }
+  },
+  {
+   "id": "tokens",
+   "gap": 0.2,
+   "text": "फिर text tokens में टूटता है, और tokenizer तुम खुद लिखते हो।",
+   "roman": "Phir text tokens mein tootta hai, aur tokenizer tum khud likhte ho."
+  },
+  {
+   "id": "attention",
+   "gap": 0.2,
+   "text": "उसके ऊपर attention, थ्री ब्लू वन ब्राउन के step by step visuals, उमर जमील का पूरा math, और Stanford के transformer lectures।",
+   "roman": "Uske upar attention, 3Blue1Brown ke step by step visuals, Umar Jamil ka poora math, aur Stanford ke transformer lectures.",
+   "spans": {
+    "3Blue1Brown": 4
+   }
+  },
+  {
+   "id": "gpt",
+   "gap": 0.2,
+   "text": "अब पूरा GPT, zero से code करो, GPT टू reproduce करो, PyTorch में transformer लिखो, और लामा के अंदर झाँको।",
+   "roman": "Ab poora GPT, zero se code karo, GPT-2 reproduce karo, PyTorch mein transformer likho, aur LLaMA ke andar jhaanko.",
+   "spans": {
+    "GPT-2": 2
+   }
+  },
+  {
+   "id": "training",
+   "gap": 0.6,
+   "text": "फिर training, Stanford में शुरू से language model बनाना, और कार्पैथी की State of GPT।",
+   "roman": "Phir training, Stanford mein shuru se language model banana, aur Karpathy ki State of GPT."
+  },
+  {
+   "id": "chat",
+   "gap": 0.2,
+   "text": "फिर इन्हें इस्तेमाल करना, Intro to एल-एल-एम्स, Deep Dive और How I use एल-एल-एम्स से, बिना coding के भी।",
+   "roman": "Phir inhe istemaal karna, Intro to LLMs, Deep Dive aur How I use LLMs se, bina coding ke bhi."
+  },
+  {
+   "id": "agents",
+   "gap": 0.2,
+   "text": "और ऊपर agents, जो खुद plan करते हैं, tools चलाते हैं, और खुद को improve करते हैं।",
+   "roman": "Aur upar agents, jo khud plan karte hain, tools chalate hain, aur khud ko improve karte hain."
+  },
+  {
+   "id": "vision",
+   "gap": 0.2,
+   "text": "और सबसे ऊपर बड़ी picture, software कैसे बदल रहा है, और इल्या के हिसाब से scaling के बाद अब research का दौर।",
+   "roman": "Aur sabse upar badi picture, software kaise badal raha hai, aur Ilya ke hisaab se scaling ke baad ab research ka daur."
+  },
+  {
+   "id": "flex",
+   "gap": 0.35,
+   "text": "एक सौ छब्बीस videos, एक पूरा model।",
+   "roman": "126 videos, ek poora model.",
+   "spans": {
+    "126": 3
+   }
+  },
+  {
+   "id": "cta",
+   "gap": 0.3,
+   "text": "सभी तीस links चाहिए? Comment करो AI, मैं DM कर दूँगा।",
+   "roman": "Sabhi 30 links chahiye? Comment karo AI, main DM kar dunga."
+  }
+ ]
+}

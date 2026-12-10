@@ -1,0 +1,115 @@
+{
+ "voice": "Frames of Deen narrator (clone of Kokoro bm_george)",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Twenty-four hours. Twenty-four sunnahs of the Prophet, peace be upon him."
+  },
+  {
+   "id": "day",
+   "text": "Here is one day, the way he lived it."
+  },
+  {
+   "id": "s01",
+   "text": "Wake up with Alhamdulillah."
+  },
+  {
+   "id": "s02",
+   "text": "Clean your teeth with the siwak.",
+   "say": "Clean your teeth with the siwaak."
+  },
+  {
+   "id": "s03",
+   "text": "Pray the two rak'ahs before Fajr."
+  },
+  {
+   "id": "s04",
+   "text": "Make wudu for every prayer."
+  },
+  {
+   "id": "s05",
+   "text": "Pray at the start of its time."
+  },
+  {
+   "id": "s06",
+   "text": "Start with the right."
+  },
+  {
+   "id": "s07",
+   "text": "Right shoe on first. Left shoe off first."
+  },
+  {
+   "id": "s08",
+   "text": "Pray Duha in the morning."
+  },
+  {
+   "id": "s09",
+   "text": "Smile at your brother. It is charity."
+  },
+  {
+   "id": "s10",
+   "text": "Greet the people you know, and the people you don't."
+  },
+  {
+   "id": "s11",
+   "text": "Feed the poor."
+  },
+  {
+   "id": "s12",
+   "text": "Say what is good, or keep quiet."
+  },
+  {
+   "id": "s13",
+   "text": "Do not get angry."
+  },
+  {
+   "id": "s14",
+   "text": "When something distresses you, pray."
+  },
+  {
+   "id": "s15",
+   "text": "Seek forgiveness, more than seventy times a day."
+  },
+  {
+   "id": "s16",
+   "text": "Bless him once, and Allah blesses you ten times."
+  },
+  {
+   "id": "s17",
+   "text": "Fast three days a month."
+  },
+  {
+   "id": "s18",
+   "text": "Break your fast with dates."
+  },
+  {
+   "id": "s19",
+   "text": "Pray the witr prayer before you sleep.",
+   "seed": 5
+  },
+  {
+   "id": "s20",
+   "text": "Make wudu before bed."
+  },
+  {
+   "id": "s21",
+   "text": "Shake out your bed."
+  },
+  {
+   "id": "s22",
+   "text": "Recite Ayat al-Kursi."
+  },
+  {
+   "id": "s23",
+   "text": "Lie down on your right side."
+  },
+  {
+   "id": "s24",
+   "text": "And sleep saying: With Your name, O Allah, I die and I live."
+  },
+  {
+   "id": "end",
+   "text": "You don't need all twenty-four. Pick one, and start tonight."
+  }
+ ]
+}

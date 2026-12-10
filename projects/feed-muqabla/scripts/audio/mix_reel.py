@@ -1,17 +1,19 @@
-"""Berth 42 mix: an original 1930s-cartoon score (tuba oompah, pizzicato, harmonium lead, dholak, glockenspiel, a train
-chug at night) arranged by the voice's scenes, plus SFX placed from the picture's own events (film.shots.events()),
-the voice on top, music ducked under it, mastered to -14 LUFS / TP -2.5 (square-ish reeds get a 15 kHz low-pass).
+"""Feed ka Muqabla mix: an original qawwali (harmonium in Kafi with two detuned reeds, a dholak keherwa at 100 BPM, a clapping
+party, a mehfil crowd's waah), the refrains sung by a chorus stacked from the leads' own lines, a stop-time before the superstar,
+SFX from the picture's events (film.shots.events()), the voice on top, music ducked under it, -14 LUFS / TP -3.5.
 
     python scripts/audio/mix_reel.py
 """
 import json, pathlib, subprocess, sys
 import numpy as np, soundfile as sf
 from scipy.signal import butter, sosfilt
+from scipy.ndimage import uniform_filter1d
+from scipy.signal import fftconvolve
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 from film import shots as SH                      # noqa: E402
-from film.engine import S, E, P, TOTAL, LINES, SUFFIX     # noqa: E402
+from film.engine import S, E, P, Wd, TOTAL, LINES, SUFFIX     # noqa: E402
 
 SR = 44100
 N = int(TOTAL * SR) + SR
@@ -333,76 +335,263 @@ FX = {"cut_tick": lambda: add(pizz(74, 0.07) * 1.4, bp(noise(0.025), 1500, 6000)
       "brand_sting": lambda: add(glock(93) * 0.6, np.pad(glock(97), (int(0.08 * SR), 0)) * 0.5),   # high only: never on the words
       "brand_tail": lambda: add(glock(81), np.pad(glock(85), (int(0.08 * SR), 0)), reed(62, 1.4) * 1.2, reed(66, 1.4), tuba(38, 1.2))}
 
+
+# ================= Feed ka Muqabla: qawwali instruments + extra SFX =================
+def harm(m, dur, vib=5.0, att=0.06):
+    """Harmonium: two reed banks a few cents apart (the beating), a bellows swell, odd-heavy reed tone."""
+    n = int(dur * SR)
+    t_ = np.arange(n) / SR
+    out = np.zeros(n)
+    for det, g in ((0.0, 1.0), (0.0035, 0.7)):
+        f = mf(m) * (1 + det) * (1 + 0.002 * np.sin(2 * np.pi * vib * t_))
+        ph = 2 * np.pi * np.cumsum(f) / SR
+        out += g * (np.sin(ph) + 0.55 * np.sin(3 * ph) + 0.32 * np.sin(5 * ph) + 0.2 * np.sin(2 * ph) + 0.12 * np.sin(7 * ph))
+    a = np.minimum(1, t_ / att) * np.minimum(1, np.maximum(0, dur - t_) / 0.1) * (0.85 + 0.15 * np.sin(2 * np.pi * 0.7 * t_))
+    return lp(out * a, 3600) * 0.16
+
+
+def dha():
+    return add(dhol_low() * 1.0, dhol_high() * 0.5)
+
+
+def ge():
+    n = int(0.35 * SR)
+    t_ = np.arange(n) / SR
+    f = 95 * np.exp(-t_ * 5) + 62
+    return np.sin(2 * np.pi * np.cumsum(f) / SR) * env(n, 0.001, 0.2) * 0.8
+
+
+def na():
+    return add(bp(noise(0.06), 1500, 5000) * env(int(0.06 * SR), 0.0003, 0.016) * 0.8, tone(620, 0.12, 0.05) * 0.35)
+
+
+def group_clap(k=0, size=6):
+    """A party of clappers: several claps a few ms apart, each its own colour."""
+    o = np.zeros(int(0.12 * SR))
+    r = np.random.default_rng(500 + k)
+    for i in range(size):
+        lo = r.uniform(700, 1300)
+        c = bp(noise(0.05), lo, lo * 3.2) * env(int(0.05 * SR), 0.0003, r.uniform(0.012, 0.022))
+        put(o, c, r.uniform(0, 0.014), r.uniform(0.6, 1.0))
+    return o
+
+
+def wah_crowd(d=0.9, n_=7, seed=0):
+    """A mehfil's 'waaah!': several voices, an 'aa' vowel (formants ~750/1200 Hz) gliding down."""
+    o = np.zeros(int(d * SR))
+    r = np.random.default_rng(900 + seed)
+    for i in range(n_):
+        n = int(r.uniform(0.45, d) * SR)
+        t_ = np.arange(n) / SR
+        f0 = r.uniform(130, 240) * (1.08 - 0.16 * t_ / (n / SR))
+        ph = 2 * np.pi * np.cumsum(f0) / SR
+        saw = sum(np.sin(k * ph) / k for k in range(1, 18))
+        v = bp(saw, 600, 900) * 1.2 + bp(saw, 1050, 1400) * 0.7 + bp(saw, 2300, 2800) * 0.25
+        a = np.minimum(1, t_ / 0.05) * np.exp(-np.maximum(0, t_ - 0.12) / 0.3)
+        put(o, v * a * 0.5, r.uniform(0, 0.12), r.uniform(0.6, 1.0))
+    return o + bp(noise(d), 300, 2000) * np.linspace(0.3, 0, int(d * SR)) * 0.15
+
+
+def flutter(d=0.8):
+    o = np.zeros(int(d * SR))
+    r = np.random.default_rng(31)
+    for i in range(int(d / 0.018)):
+        put(o, bp(noise(0.02), 800, 4000) * env(int(0.02 * SR), 0.0003, 0.006), i * 0.018 + r.uniform(0, 0.01), r.uniform(0.3, 1.0))
+    return o * np.linspace(1, 0.3, len(o))
+
+
+def whirr(d=1.4):
+    n = int(d * SR)
+    t_ = np.arange(n) / SR
+    w = np.sin(2 * np.pi * (300 + 40 * np.sin(2 * np.pi * 9 * t_)) * t_) * (0.6 + 0.4 * np.sin(2 * np.pi * 9 * t_))
+    return lp(w + 0.3 * bp(noise(d), 1000, 3000), 2500) * np.minimum(1, t_ / 0.1) * np.minimum(1, (d - t_) / 0.3) * 0.35
+
+
+def feather():
+    return bp(noise(0.5), 1500, 6000) * np.sin(np.pi * np.linspace(0, 1, int(0.5 * SR))) ** 2 * 0.5
+
+
+def steps_run(d=1.6):
+    o = np.zeros(int(d * SR))
+    for i in range(int(d / 0.13)):
+        put(o, add(tone(140, 0.06, 0.02) * 0.7, bp(noise(0.03), 600, 2500) * env(int(0.03 * SR), 0.0003, 0.01) * 0.6), i * 0.13)
+    return o
+
+
+FX.update({
+    "harm_hit": lambda: add(harm(62, 1.2, att=0.01) * 2.2, harm(69, 1.2, att=0.01) * 1.6, harm(74, 1.2, att=0.01) * 1.4, dha() * 1.2),
+    "flutter": lambda: flutter(0.8), "wah": lambda: wah_crowd(0.9, 8, 1), "wah_short": lambda: wah_crowd(0.6, 4, 2) * 0.7,
+    "whirr": lambda: whirr(1.4), "feather": feather, "steps_run": lambda: steps_run(1.6),
+    "clasp": lambda: add(group_clap(9, 10) * 1.6, harm(62, 0.9, att=0.01) * 1.6, harm(66, 0.9, att=0.01) * 1.2, harm(69, 0.9, att=0.01), dha()),
+    "brand_sting": lambda: add(glock(93) * 0.6, np.pad(glock(97), (int(0.08 * SR), 0)) * 0.5),
+    "open_hit": lambda: add(dha() * 1.3, group_clap(2, 9) * 0.9),
+    "cut_clap": lambda: add(group_clap(3, 6), na() * 0.6),
+})
+
 ev = SH.events()
 (ROOT / "film" / f"events{SUFFIX}.json").write_text(json.dumps([{"t": round(t, 3), "sfx": n, "gain": g} for t, n, g in ev], indent=1))
 sfx = np.zeros(N)
 for t, n, g in ev:
     put(sfx, FX[n](), t, g)
 
-# ---------------- score: an original bioscope-wala groove, 104 BPM from t = 0 (the chant lines snap to it) ----------------
-BPM = 104
+BED = ROOT / f"public/audio/song_bed{SUFFIX}.wav"
+_q3_pre = -0.2 if "g_maango" in LINES else -0.35            # v3: Maango's sung verse ends just before q3
+t_stop0, t_stop1 = S("q3", _q3_pre), Wd("q3", 1, 1)
+t_hit = P("q3", 2)
+SA = 62
+BPM = 100
 BEAT = 60 / BPM
 mus = np.zeros(N)
-KAFI = [[50, 53, 57], [48, 52, 55], [46, 50, 53], [48, 52, 55]]      # D minor-ish, a folk turn
-MAJ = [[50, 54, 57], [55, 59, 62], [57, 61, 64], [50, 54, 57]]
-sec = [("hook", 0.0, S("b04")), ("reel1", S("b04"), S("b06")), ("reel2", S("b06"), S("b09")), ("reel3", S("b09"), S("b12")),
-       ("reel4", S("b12"), S("b15")), ("usool", S("b15"), S("b16")), ("end", S("b16"), TOTAL)]
-mel = [62, 65, 67, 65, 64, 62, 60, 62, 65, 67, 69, 67, 65, 64, 62, 62]
-mel_m = [66, 69, 71, 69, 66, 64, 62, 64]
-nb = int(TOTAL / BEAT) + 2
-for k in range(nb):
-    t = k * BEAT
-    if t >= TOTAL - 0.2:
-        break
-    name = [s for s in sec if s[1] <= t < s[2]]
-    name = name[0][0] if name else "end"
-    bar = k // 4
-    prog_ = MAJ if name in ("reel2", "usool", "end") else KAFI
-    ch = prog_[bar % 4]
-    quiet = name == "reel3"
-    # dholak: dha (low) on 1 and 3, ta (high) on the off-beats, a roll at each 4th bar end
-    put(mus, dhol_low(), t, 0.7 if k % 2 == 0 else 0.35)
-    put(mus, dhol_high(), t + BEAT * 0.5, 0.5)
-    if bar % 4 == 3 and k % 4 == 3:
-        for r_ in range(4):
-            put(mus, dhol_high(), t + r_ * BEAT / 4, 0.4)
-    # taali on 2 and 4 (the qawwali-style clap), chimta jingles on the 'and'
-    if k % 2 == 1 and not quiet:
-        put(mus, taali(), t, 0.55)
-    if not quiet:
-        put(mus, chimta(), t + BEAT * 0.5, 0.45)
-    # harmonium: a drone chord each bar + the melody on beats
-    if k % 4 == 0:
-        put(mus, reed(ch[0] + 12, BEAT * 4), t, 0.4)
-        put(mus, reed(ch[2] + 12, BEAT * 4), t, 0.25)
-    put(mus, reed((mel_m if name in ("reel2", "usool", "end") else mel)[k % (8 if name in ("reel2", "usool", "end") else 16)] + 12, BEAT * 0.9), t,
-        0.22 if not quiet else 0.15)
-    if k % 2 == 0:
-        put(mus, tuba(ch[0] - 12, BEAT * 0.8), t, 0.35)
-tb = P("b17", 0, edge="t1") + 0.14                 # after "Tech pe Trek:", never on it
-for m in (50, 54, 57, 62):
-    put(mus, reed(m + 12, TOTAL - tb + 0.2), tb, 0.32)
-put(mus, tuba(38, 1.6), tb, 0.6)
-put(sfx, FX["brand_tail"](), tb, 0.55)
+claps = np.zeros(N)
+if not BED.exists():
+    # ---------------- score: an original qawwali, 100 BPM keherwa from t = 0 (new lines snap to this grid) ----------------
+    BPM = 100
+    BEAT = 60 / BPM
+    mus = np.zeros(N)
+    claps = np.zeros(N)
+    # Kafi (D): Sa Re ga Ma Pa Dha ni Sa' = D E F G A B C D
+    SA = 62
+    KAF = {"S": 0, "R": 2, "g": 3, "M": 5, "P": 7, "D": 9, "n": 10, "S'": 12, "R'": 14, "g'": 15}
+    mel_bhejo = ["S", "R", "g", "M", "P", "M", "g", "R", "S", "R", "g", "R", "S", "n", "S", "S"]        # low, proud
+    mel_maango = ["P", "D", "n", "S'", "R'", "S'", "n", "D", "P", "M", "P", "D", "P", "M", "g", "R"]   # higher, a reply
+    mel_milan = ["S'", "n", "D", "P", "M", "P", "D", "n", "S'", "R'", "S'", "n", "D", "P", "M", "P"]
+    sec = [("alaap", 0.0, S("h2", -0.25)), ("bhejo", S("h2", -0.25), S("q1", -0.2)), ("maango", S("q1", -0.2), t_stop0),
+           ("stop", t_stop0, t_stop1), ("riser", t_stop1, t_hit), ("taunt", t_hit, S("j1", -0.2)), ("scale", S("j1", -0.2), S("j2", -0.2)),
+           ("milan", S("j2", -0.2), P("cta", 2, -0.1)), ("end", P("cta", 2, -0.1), TOTAL + 1)]
+    TEK = [(S(i, -0.05), E(i, 0.1)) for i in ("p_tek", "q_tek", "u_l")]
 
-# ---------------- voice, duck, master ----------------
+
+    def section(t):
+        for name, a, b in sec:
+            if a <= t < b:
+                return name
+        return "end"
+
+
+    # alaap: a free harmonium phrase over the hook (no drums), the drone under it
+    for k, (nt, a, d) in enumerate((("S", 0.0, 1.2), ("R", 1.2, 0.5), ("g", 1.7, 0.9), ("M", 2.6, 0.5), ("P", 3.1, 1.4), ("M", 4.5, 0.4), ("g", 4.9, 0.85))):
+        put(mus, harm(SA + 12 + KAF[nt], d + 0.15), a, 0.55)
+    put(mus, harm(SA - 12, S("h2", -0.25) + 0.3, att=0.3), 0.0, 0.45)
+    put(mus, harm(SA - 5, S("h2", -0.25) + 0.3, att=0.3), 0.0, 0.3)
+    # keherwa: dha ge na ti | na ka dhi na  (8 beats), plus 8th-note drive and fills
+    KEH = ["dha", "ge", "na", "ti", "na", "ka", "dhi", "na"]
+    STARTS = [LINES[i]["start"] for i in LINES]            # no clap on a line's first consonant
+    nb = int(TOTAL / BEAT) + 2
+    for k in range(nb):
+        t = k * BEAT
+        nm = section(t)
+        if t >= TOTAL - 0.1 or nm in ("alaap",):
+            continue
+        if nm == "stop":
+            continue
+        if nm == "riser":
+            continue
+        bol = KEH[k % 8]
+        soft = 0.55 if nm == "scale" else 1.0
+        if bol in ("dha", "dhi"):
+            put(mus, dha(), t, 0.75 * soft)
+        elif bol == "ge":
+            put(mus, ge(), t, 0.6 * soft)
+        elif bol in ("na", "ti"):
+            put(mus, na(), t, 0.5 * soft)
+        else:
+            put(mus, slap(), t, 0.25 * soft)
+        if nm != "scale":
+            put(mus, na(), t + BEAT / 2, 0.28)
+            if k % 16 == 15:
+                for r_ in range(4):
+                    put(mus, na(), t + r_ * BEAT / 4, 0.35)
+        # taali: the party claps on every beat; louder (and doubled) on the refrains and in the milan
+        tek = any(a <= t < b for a, b in TEK)
+        if nm != "scale" and not any(abs(t - s0) < 0.07 for s0 in STARTS):
+            g = 0.7 if tek or nm in ("milan", "end") else 0.55
+            put(claps, group_clap(k % 7, 8 if g > 0.6 else 5), t, g)
+            if nm in ("milan", "end") and k % 2:
+                put(claps, group_clap(k % 5 + 3, 4), t + BEAT / 2, 0.35)
+        # harmonium: drone per bar + the party's melody on beats
+        if k % 4 == 0:
+            root = SA if nm in ("bhejo", "taunt", "scale") else SA + 7 if nm == "maango" else SA
+            put(mus, harm(root - 12, BEAT * 4 + 0.05, att=0.15), t, 0.45)
+            put(mus, harm(root - 5, BEAT * 4 + 0.05, att=0.15), t, 0.3)
+        mel = {"bhejo": mel_bhejo, "maango": mel_maango, "taunt": mel_bhejo, "scale": None, "milan": mel_milan, "end": mel_milan}[nm]
+        if mel:
+            put(mus, harm(SA + 12 + KAF[mel[k % 16]], BEAT * 0.95), t, 0.34 if not tek else 0.42)
+        elif k % 2 == 0:
+            put(mus, harm(SA + 12 + (KAF["P"] if (k // 2) % 2 else KAF["M"]), BEAT * 1.9), t, 0.22)
+    # the stop-time: everything drops; one held high Sa and a riser of claps into the hit
+    put(mus, harm(SA + 24, t_hit - t_stop0 + 0.1, att=0.05), t_stop0, 0.32)
+    n_r = int((t_hit - t_stop1) / 0.075)
+    for i in range(n_r):
+        put(claps, group_clap(i % 6, 3 + i // 3), t_stop1 + i * 0.075, 0.25 + 0.6 * i / max(1, n_r))
+    put(mus, add(dha() * 1.6, harm(SA, 1.2, att=0.01) * 2.0, harm(SA + 7, 1.2, att=0.01) * 1.4, thunder(1.4) * 0.6), t_hit, 0.9)
+    # brand: the drone resolves on Sa under the logo (after the words)
+    tb = P("cta", 2, edge="t1") + 0.12
+    for m in (SA, SA + 7, SA + 12):
+        put(mus, harm(m, TOTAL - tb + 0.3, att=0.05), tb, 0.38)
+
+# ---------------- v2: the SONG (ElevenLabs Music take 3, vocals only where the chorus sings; scripts/audio/song_bed.py) ----------------
+if BED.exists():
+    b, bsr = sf.read(BED, dtype="float64")
+    b = b.mean(1) if b.ndim > 1 else b
+    mus = np.zeros(N)
+    mus[:min(N, len(b))] = b[:N] * 1.8
+    # the stop-time: the song drops away before the superstar's post, a clap riser, and the hit on "31 million inbox"
+    sg = np.ones(N)
+    i0, i1 = int(t_stop0 * SR), int(t_hit * SR)
+    sg[i0:i1] = 0.18
+    sg = uniform_filter1d(sg, size=int(0.08 * SR))
+    mus *= sg
+    claps = np.zeros(N)
+    n_r = int((t_hit - t_stop1) / 0.075)
+    for i in range(n_r):
+        put(claps, group_clap(i % 6, 3 + i // 3), t_stop1 + i * 0.075, 0.25 + 0.6 * i / max(1, n_r))
+    put(mus, add(dha() * 1.4, thunder(1.4) * 0.5), t_hit, 0.8)
+    if "g_bhejo" in LINES:                          # v3: the song ends ~74 s; a harmonium drone on its home chord (F# minor) to the end
+        t_end0 = 73.8
+        for mm, gg in ((54, 0.5), (57, 0.32), (61, 0.3), (66, 0.2)):
+            put(mus, harm(mm, TOTAL - t_end0 + 0.3, att=0.4), t_end0, gg)
+    # the hook before the song enters (its first beat is 2.44 s): a soft harmonium drone in the song's key, G
+    for mm, gg in ((55, 0.5), (62, 0.32), (67, 0.18)):
+        put(mus, harm(mm, 2.75, att=0.35) * np.r_[np.ones(int(2.3 * SR)), np.linspace(1, 0, int(0.45 * SR) + 1)][:int(2.75 * SR)], 0.0, gg)
+
+# ---------------- the chorus: each refrain stacked from the lead's own line (detuned, delayed copies + a room) ----------------
 vo, _ = sf.read(ROOT / f"public/audio/vo{SUFFIX}.wav", dtype="float64")
 v = np.zeros(N)
 v[:len(vo)] = vo
+chorus = np.zeros(N)
+from scipy.signal import resample                     # noqa: E402
+room = np.random.default_rng(5).standard_normal(int(0.5 * SR)) * np.exp(-np.arange(int(0.5 * SR)) / SR / 0.16)
+room = lp(room, 5000) / np.sqrt((room ** 2).sum())
+for lid in [i for i in ("p_tek", "q_tek", "u_l", "u_a") if i in LINES and not ("g_bhejo" in LINES and i in ("u_l", "u_a"))]:
+    cg = 0.55 if lid in ("u_l", "u_a") else 1.0
+    a, b = int(S(lid, -0.03) * SR), int(E(lid, 0.08) * SR)
+    seg = v[a:b].copy()
+    for k, (ratio, dl, g) in enumerate(((1.006, 0.019, 0.5), (0.994, 0.033, 0.5), (1.011, 0.047, 0.4), (0.989, 0.061, 0.4))):
+        c = resample(seg, int(len(seg) / ratio))
+        c[:int(0.15 * SR)] *= np.linspace(0, 1, int(0.15 * SR))   # the copies come in after the first consonant
+        put(chorus, lp(c, 6000) * g * cg, a / SR + dl)
+chorus = fftconvolve(chorus, room, mode="same") * 0.7 + chorus * 0.6
+
+# ---------------- voice, duck, master ----------------
 e = np.abs(v)
 k = int(0.05 * SR)
-e = np.convolve(e, np.ones(k) / k, "same")
-duck = 1 - 0.6 * np.clip(e / 0.02, 0, 1)
-duck = np.convolve(duck, np.ones(int(0.12 * SR)) / int(0.12 * SR), "same")
+e = uniform_filter1d(e, size=max(1, k))
+duck = 1 - (0.78 if BED.exists() else 0.55) * np.clip(e / 0.02, 0, 1)
+duck = uniform_filter1d(duck, size=int(0.12 * SR))
 clear = np.ones(N)                                  # the brand words sit almost dry
-clear[int((S("b17") - 0.1) * SR):int((P("b17", 0, edge="t1") + 0.12) * SR)] = 0.15
-clear = np.convolve(clear, np.ones(int(0.08 * SR)) / int(0.08 * SR), "same")
-mix = v * 1.0 + mus * duck * clear * 0.55 + sfx * clear * 0.32
-put(mix, glock(93) * 0.09, P("b17", 0, edge="t1") + 0.01)   # one high ting fills the pause after the brand (no silence, no mask)
+clear[int((P("cta", 2, -0.1)) * SR):int((P("cta", 2, edge="t1") + 0.12) * SR)] = 0.15
+if BED.exists() and "u_l" in LINES:                  # the usool sits in the song's loudest section: clear it more
+    clear[int(S("u_l", -0.12) * SR):int(E("u_l", 0.12) * SR)] = np.minimum(clear[int(S("u_l", -0.12) * SR):int(E("u_l", 0.12) * SR)], 0.4)
+clear = uniform_filter1d(clear, size=int(0.08 * SR))
+if BED.exists():                                     # carve the song's 1-4 kHz (consonants) while anyone speaks
+    act = uniform_filter1d(np.clip(e / 0.02, 0, 1), size=int(0.1 * SR))
+    mus = mus - 0.75 * bp(mus, 1000, 4000) * act
+duck_c = uniform_filter1d(1 - 0.78 * np.clip(e / 0.02, 0, 1), size=int(0.06 * SR))
+mix = v * 1.0 + chorus * 0.38 + mus * duck * clear * 0.55 + claps * duck_c * clear * 0.42 + sfx * clear * 0.32
 mix = mix[: int(TOTAL * SR)]
 f = int(0.06 * SR)
 mix[-f:] *= np.linspace(1, 0, f)
-mix = np.tanh(mix / (np.abs(mix).max() + 1e-9) * 2.2) / np.tanh(2.2)
+mix = np.tanh(mix / (np.abs(mix).max() + 1e-9) * 3.0) / np.tanh(3.0)
 (ROOT / "audio/out").mkdir(parents=True, exist_ok=True)
 raw = ROOT / f"audio/out/mix_raw{SUFFIX}.wav"
 sf.write(raw, (mix / max(1e-9, np.abs(mix).max()) * 0.9).astype(np.float32), SR, subtype="FLOAT")

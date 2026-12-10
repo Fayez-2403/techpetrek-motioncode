@@ -1,0 +1,136 @@
+{
+ "_doc": "Narration for 2027 se pehle: AI Engineering Roadmap (CTA reel, 2026-12-04). The user's brief: open on '2027 aa raha hai, aap log still decide kar rahe ho kaun sa role boom karega', then freshers + graduates: learn these skills before the hiring season, all free; then the roadmap and the CTA. Every stage and item is from @_avichawla's post (X 2066427746134483112) and its graphic; see docs/factcheck.md. The CTA offers the roadmap only, never free resources (the user's note). 'cap' = Roman Hinglish caption, 'tts' = what Liam reads; caption word k = tts word k inside each phrase. bpm = the original score tempo.",
+ "bpm": 116,
+ "voice": {
+  "provider": "elevenlabs",
+  "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+  "name": "Liam",
+  "model": "eleven_turbo_v2_5",
+  "language": "hi",
+  "stability": 0.4,
+  "similarity": 0.75,
+  "speed": 1.2,
+  "seed": 7
+ },
+ "reel": [
+  {
+   "id": "h01",
+   "scene": "hook",
+   "min": 0.0,
+   "cap": "2027 aa raha hai, aur aap log abhi bhi decide kar rahe ho ki agle saal kaun sa role boom karega?",
+   "tts": "twenty-twenty-seven आ रहा है, और आप लोग अभी भी decide कर रहे हो कि अगले साल कौन सा role boom करेगा?"
+  },
+  {
+   "id": "h02",
+   "scene": "fresh",
+   "min": 0.0,
+   "cap": "Freshers aur graduates, ab high time hai ki hiring season se pehle aap ye skills seekh lo, wo bhi free mein!",
+   "tts": "Freshers और graduates, अब high time है कि hiring season से पहले आप ये skills सीख लो, वो भी free में!"
+  },
+  {
+   "id": "r00",
+   "scene": "intro",
+   "min": 0.0,
+   "cap": "Ye raha poora roadmap, beginner se full-stack AI engineer tak.",
+   "tts": "ये रहा पूरा roadmap, beginner से full-stack ए-आई engineer तक."
+  },
+  {
+   "id": "r01",
+   "scene": "s1",
+   "min": 0.0,
+   "cap": "Shuru karo coding fundamentals se: Python, Bash, Git aur testing.",
+   "tts": "शुरू करो coding fundamentals से: Python, Bash, Git और testing."
+  },
+  {
+   "id": "r02",
+   "scene": "s2",
+   "min": 0.0,
+   "cap": "Phir LLM APIs: structured outputs, caching aur system prompts.",
+   "tts": "फिर एल-एल-एम एपीआईज़: structured outputs, caching और system prompts."
+  },
+  {
+   "id": "r03",
+   "scene": "s3",
+   "min": 0.0,
+   "cap": "Phir LLM augmentation: fine-tuning, RAG ke basics, prompt aur context engineering.",
+   "tts": "फिर एल-एल-एम augmentation: fine-tuning, रैग के basics, prompt और context engineering."
+  },
+  {
+   "id": "r04",
+   "scene": "s4",
+   "min": 0.0,
+   "cap": "Retrieval techniques: vector databases, hybrid retrieval aur indexing.",
+   "tts": "Retrieval techniques: vector databases, hybrid retrieval और indexing."
+  },
+  {
+   "id": "r05",
+   "scene": "s5",
+   "min": 0.0,
+   "cap": "Phir RAG: retrieval aur generation pipelines, reranking aur multi-step retrieval.",
+   "tts": "फिर रैग: retrieval और generation pipelines, reranking और multi-step retrieval."
+  },
+  {
+   "id": "r06",
+   "scene": "s6",
+   "min": 0.0,
+   "cap": "Phir AI Agents, jahan AI answering se acting tak jaata hai: memory, multi-agent systems aur human-in-the-loop.",
+   "tts": "फिर ए-आई Agents, जहाँ ए-आई answering से acting तक जाता है: memory, multi-agent systems और human-in-the-loop."
+  },
+  {
+   "id": "r07",
+   "scene": "s7",
+   "min": 0.0,
+   "cap": "Infrastructure: CI/CD, containers, Kubernetes aur deployment.",
+   "tts": "Infrastructure: सीआई सीडी, containers, Kubernetes और deployment."
+  },
+  {
+   "id": "r08",
+   "scene": "s8",
+   "min": 0.0,
+   "cap": "Observability aur evaluation: LLM-as-a-judge aur multi-turn evals.",
+   "tts": "Observability और evaluation: एल-एल-एम-as-a-judge और multi-turn evals."
+  },
+  {
+   "id": "r09",
+   "scene": "s9",
+   "min": 0.0,
+   "cap": "Security: guardrails, sandboxing aur prompt injection defenses.",
+   "tts": "Security: guardrails, sandboxing और prompt injection defenses."
+  },
+  {
+   "id": "r10",
+   "scene": "s10",
+   "min": 0.0,
+   "cap": "Aur aakhir mein advanced steps: voice aur vision agents, CLI agents, agent swarms.",
+   "tts": "और आख़िर में advanced steps: voice और vision agents, सी-एल-आई agents, agent swarms."
+  },
+  {
+   "id": "r11",
+   "scene": "journey",
+   "min": 0.0,
+   "cap": "Yahi hai asli journey, full-stack AI engineer banne ki.",
+   "tts": "यही है असली journey, full-stack ए-आई engineer बनने की."
+  },
+  {
+   "id": "c01",
+   "scene": "comment",
+   "min": 0.0,
+   "cap": "Poora roadmap chahiye? Comment karo ROADMAP, main DM kar dunga!",
+   "tts": "पूरा roadmap चाहिए? Comment करो roadmap, मैं डी-एम कर दूँगा!"
+  },
+  {
+   "id": "c02",
+   "scene": "share",
+   "min": 0.0,
+   "cap": "Aur us dost ko bhejo, jo abhi bhi decide kar raha hai.",
+   "tts": "और उस दोस्त को भेजो, जो अभी भी decide कर रहा है."
+  },
+  {
+   "id": "c03",
+   "scene": "follow",
+   "min": 2.4,
+   "cap": "Follow karo Tech Pe Trek, Complex Tech, Simple & Interesting!",
+   "tts": "Follow करो Tech पे Trek, Complex Tech, Simple and Interesting!"
+  }
+ ]
+}

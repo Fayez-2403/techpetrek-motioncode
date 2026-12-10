@@ -1,0 +1,29 @@
+{
+ "tool": "gltfpack 1.3.0 (npm, node build) -cc: meshopt compression of geometry; textures untouched (node build has no BasisU/WebP)",
+ "rows": [
+  {
+   "model": "chest",
+   "before": 2035300,
+   "after": 1830680
+  },
+  {
+   "model": "biplane",
+   "before": 2003324,
+   "after": 1161704
+  },
+  {
+   "model": "rover",
+   "before": 2138880,
+   "after": 340180
+  },
+  {
+   "model": "dragon",
+   "before": 2297352,
+   "after": 1284560
+  }
+ ],
+ "total": [
+  8474856,
+  4617124
+ ]
+}

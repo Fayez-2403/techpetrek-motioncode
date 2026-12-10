@@ -1,0 +1,29 @@
+17 GitHub repos = ek poora motion studio 🎬🔥
+
+Har repo ek station: pen se hologram sketch → clay scan → colour → ALIVE
+01 tldraw: infinite canvas, har shot plan karo
+02 Rough.js: hand-drawn sketch look, code se
+03 anatomy: machines, part by part
+04 3d-model-anything: room mein ghumo, 3D mein pao
+05 Blender MCP: Claude Blender chalata hai
+06 Three.js: browser mein real 3D (ye poora studio isi mein bana)
+07 vork: agents ke liye 3D + VFX engine
+08 DESIGN.md: tumhara brand style, ek file mein
+09 Hallmark: design bina "AI look" ke
+10 Impeccable: senior designer jaisa critique
+11 Lemo-Opuscar: 99 film styles, har mood ke liye
+12 ComfyUI: node graphs se AI images
+13 Tweakpane: har value ka live slider
+14 Remotion: React code se videos
+15 HyperFrames: Claude se video banao aur remake karo
+16 video-use: coding agent jo tumhari video edit karta hai
+17 cinetic: launch films, coding agent direct karta hai
+
+⭐ 852,909 GitHub stars across all 17 (GitHub API, 29 Nov 2026)
+Screens pe real outputs: hamare apne runs (tldraw, Rough.js, Blender, Three.js, DESIGN.md, Tweakpane, ComfyUI, Remotion, HyperFrames, video-use) + repos ke apne examples (anatomy, 3d-model-anything viewer by Wes Bos, vork renders, Hallmark, Impeccable, Lemo-Opuscar). cinetic ka stage hamara illustration hai.
+List: @flxrnc
+
+👉 Saare 17 links + setup chahiye? Comment karo "REPOS"
+Follow · Like · Share · Save 🔖
+
+#claudecode #github #opensource #motiondesign #threejs #remotion #blender #comfyui #tldraw #aitools #techpetrek #hinglish

@@ -1,0 +1,62 @@
+﻿Hey! 👋 Tumne AI comment kiya tha. Ye rahe saare 30 videos aur courses ke direct links.
+ 
+01. General Audience — Andrej Karpathy
+https://www.youtube.com/playlist?list=PLAqhIrjkxbuW9U8-vZ_s_cjKPT_FqRStI
+ 02. Neural Networks — 3Blue1Brown
+https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi
+ 03. Neural Networks: Zero to Hero — Andrej Karpathy
+Neural Networks: Zero to Hero
+ 04. Language Modeling from Scratch — Stanford CS336
+https://www.youtube.com/playlist?list=PLoROMvodv4rOY23Y0BoGoBGgQ1zmU_MT
+ 05. Introduction to Deep Learning — MIT 6.S191
+https://www.youtube.com/watch?v=alfdI7S6wCY
+ 06. Intro to Transformers — Andrej Karpathy
+https://www.youtube.com/watch?v=XfpMkf4rD6E
+ 07. Building Large Language Models — Stanford CS229
+https://www.youtube.com/watch?v=9vM4p9NN0Ts
+ 08. Deep Dive into LLMs like ChatGPT
+https://www.youtube.com/watch?v=7xTGNNLPyMI
+09. Let’s Build GPT from Scratch
+https://www.youtube.com/watch?v=kCc8FmEb1nY
+ 10. Agentic AI — Stanford
+https://www.youtube.com/watch?v=kJLiOGle3Lw
+ 11. Intro to Large Language Models — Andrej Karpathy
+https://www.youtube.com/watch?v=zjkBMFhNj_g
+ 12. How I Use LLMs — Andrej Karpathy
+https://www.youtube.com/watch?v=EWvNQjAaOHw
+ 13. Building Micrograd — Andrej Karpathy
+https://www.youtube.com/watch?v=VMj-3S1tku0
+ 14. Let’s Build the GPT Tokenizer
+https://www.youtube.com/watch?v=zduSFxRajkE
+ 15. Let’s Reproduce GPT-2
+https://www.youtube.com/watch?v=l8pRSuU81PU
+ 16. State of GPT — Andrej Karpathy
+https://www.youtube.com/watch?v=bZQun8Y4L2A
+17. Software Is Changing (Again)
+https://www.youtube.com/watch?v=LCEmiRjPEtQ
+ 18. From Vibe Coding to Agentic Engineering
+https://www.youtube.com/watch?v=96jN2OCOfLs
+ 19. Attention in Transformers, Step by Step
+https://www.youtube.com/watch?v=eMlx5fFNoYc
+ 20. How Might LLMs Store Facts?
+https://www.youtube.com/watch?v=9-Jl0dxWQs8
+ 21. Visualizing Transformers and Attention
+https://www.youtube.com/watch?v=KJtZARuO3JY
+ 22. Transformer Lecture — Stanford CME295
+https://www.youtube.com/watch?v=Ub3GoFaUcds
+ 23. Transformers United — Stanford CS25
+Stanford CS25 - Transformers United
+24. NLP with Deep Learning — Stanford CS224N
+Stanford CS224N Natural Language Processing with Deep Learning I Spring 2024 I Professor Christopher…
+ 25. Self-Improving AI Agents — Stanford CS329A
+https://www.youtube.com/watch?v=6YnLB0XbTnI
+ 26. Attention Is All You Need, Explained with Math
+https://www.youtube.com/watch?v=bCz4OMemCcA
+ 27. Coding a Transformer from Scratch in PyTorch
+https://www.youtube.com/watch?v=ISNdQcPhsts
+ 28. LLaMA Explained
+https://www.youtube.com/watch?v=Mn_9W1nCFLo
+ 29. From the Age of Scaling to the Age of Research — Ilya Sutskever
+https://www.youtube.com/watch?v=aR20FWCCjAs
+ 30. Compound AI Systems
+https://www.youtube.com/watch?v=vRTcE19M-KE

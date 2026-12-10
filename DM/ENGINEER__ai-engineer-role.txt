@@ -1,0 +1,36 @@
+=== DM 1 ===
+🛠️ ENGINEER: AI Engineer banne ka 6-month plan (Tech pe Trek)
+
+Month 1: Coding fundamentals: Python, Bash, Git, PyTest
+Month 2: LLM APIs + augmentation: structured outputs, prompt caching, context engineering
+Month 3: Retrieval + RAG: vector databases, hybrid retrieval, multi-step retrieval
+Month 4: AI agents: memory, multi-agent systems, human-in-the-loop
+Month 5: Infrastructure: CI/CD, Kubernetes, LLM deployment
+Month 6: Evals, observability + security: LLM-as-a-judge, guardrails, prompt injection defenses
+
+Har month ek chhota project banao (jaise: apne PDFs pe RAG chatbot, ek tool-calling agent, phir uske evals).
+
+Stages @_avichawla ke roadmap se hain (x.com/_avichawla/status/2066427746134483112); unke roadmap mein koi duration nahi hai, 6 months wali grouping humari hai.
+
+Detailed PDF guide + roadmap reel next post ke saath aa rahe hain, wo bhi isi DM mein bhejenge.
+
+=== DM 2 ===
+Reel ke 9 concepts, official docs se padho:
+
+Knowledge
+• Context engineering: anthropic.com/engineering/effective-context-engineering-for-ai-agents
+• Embeddings: platform.openai.com/docs/guides/embeddings
+• RAG (original paper): arxiv.org/abs/2005.11401
+
+Action
+• Tool calling: platform.claude.com/docs/en/agents-and-tools/tool-use/overview
+• MCP: modelcontextprotocol.io/docs/getting-started/intro
+• Agents: anthropic.com/engineering/building-effective-agents
+
+Reliability
+• Guardrails: openai.github.io/openai-agents-python/guardrails/
+• Evals: github.com/openai/evals
+• Observability: opentelemetry.io/docs/concepts/observability-primer/
+
+9 concepts wala grid: @undefinedKi (x.com/undefinedKi/status/2128505981051048441)
+Tech pe Trek

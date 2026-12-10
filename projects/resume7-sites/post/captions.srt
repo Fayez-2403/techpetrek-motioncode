@@ -1,0 +1,179 @@
+1
+00:00:00,050 --> 00:00:00,694
+Sirf resume leke
+
+2
+00:00:00,744 --> 00:00:01,715
+ghum rahe ho?
+
+3
+00:00:01,989 --> 00:00:03,111
+Banao khud ka portfolio,
+
+4
+00:00:03,161 --> 00:00:04,145
+blog aur website,
+
+5
+00:00:04,195 --> 00:00:05,433
+aur flex karo apne projects,
+
+6
+00:00:05,483 --> 00:00:07,033
+in GitHub tools ke saath.
+
+7
+00:00:07,213 --> 00:00:08,995
+Woh bhi zero AI slop!
+
+8
+00:00:09,400 --> 00:00:10,794
+Portfolio ke liye Aceternity
+
+9
+00:00:10,844 --> 00:00:12,389
+UI ke free components:
+
+10
+00:00:12,465 --> 00:00:13,193
+scroll karo,
+
+11
+00:00:13,243 --> 00:00:14,078
+aur project ki screen
+
+12
+00:00:14,128 --> 00:00:15,373
+seedhi ho jaati hai.
+
+13
+00:00:15,650 --> 00:00:17,408
+Startup ke liye Magic UI,
+
+14
+00:00:17,472 --> 00:00:19,663
+150 se zyada open-source components:
+
+15
+00:00:19,713 --> 00:00:21,033
+terminal khud type karta hai,
+
+16
+00:00:21,083 --> 00:00:22,114
+aur beams ek-ek tool
+
+17
+00:00:22,164 --> 00:00:23,387
+tak jaati hain.
+
+18
+00:00:23,650 --> 00:00:24,668
+Blogs ke liye Meng
+
+19
+00:00:24,718 --> 00:00:26,186
+To ki Skills repo,
+
+20
+00:00:26,239 --> 00:00:27,602
+274 skills:
+
+21
+00:00:27,829 --> 00:00:28,767
+ink drawing scroll pe
+
+22
+00:00:28,817 --> 00:00:29,936
+khud banti hai.
+
+23
+00:00:30,150 --> 00:00:30,954
+Hotel ke liye usi
+
+24
+00:00:31,004 --> 00:00:32,732
+repo ka neoclassical skill:
+
+25
+00:00:32,913 --> 00:00:34,871
+badi heading, kitaab jaise fonts,
+
+26
+00:00:34,921 --> 00:00:36,471
+aur ledger jaisi booking.
+
+27
+00:00:36,650 --> 00:00:37,870
+Product page? Ye
+
+28
+00:00:37,920 --> 00:00:39,003
+keyboard photo nahi,
+
+29
+00:00:39,053 --> 00:00:40,327
+poora 3D mein bana hai,
+
+30
+00:00:40,377 --> 00:00:41,327
+aur baarish ki boondein
+
+31
+00:00:41,377 --> 00:00:42,394
+keys pe tikti hain,
+
+32
+00:00:42,444 --> 00:00:43,703
+phir gir jaati hain.
+
+33
+00:00:43,900 --> 00:00:45,580
+Travel ke liye endless ride:
+
+34
+00:00:45,630 --> 00:00:46,857
+road kabhi khatam nahi hoti,
+
+35
+00:00:46,907 --> 00:00:47,939
+aur scroll karo toh lens
+
+36
+00:00:47,989 --> 00:00:49,385
+fisheye ban jaata hai.
+
+37
+00:00:49,650 --> 00:00:50,256
+Aur café ke liye
+
+38
+00:00:50,306 --> 00:00:52,061
+particles: cursor ghumao,
+
+39
+00:00:52,111 --> 00:00:52,902
+aur chai bhaap ban
+
+40
+00:00:52,952 --> 00:00:54,148
+ke udd jaati hai.
+
+41
+00:00:54,400 --> 00:00:55,856
+Saare tools ke links chahiye?
+
+42
+00:00:56,095 --> 00:00:57,273
+Comment karo SITES,
+
+43
+00:00:57,407 --> 00:00:58,773
+main DM mein bhej dunga.
+
+44
+00:00:58,823 --> 00:01:00,011
+Aur follow karo
+
+45
+00:01:00,061 --> 00:01:01,545
+Tech pe Trek.

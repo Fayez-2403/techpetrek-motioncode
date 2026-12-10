@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=960, height=540" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Archivo"; src: url("./Archivo-VF.ttf"); font-weight: 100 900; }
+      @font-face { font-family: "JB"; src: url("./JetBrainsMono-VF.ttf"); }
+      :root { --ground: #05040a; --ink: #f4efe4; --lime: #bbdd52; --glow: #e4fd83; --violet: #532c74; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 960px; height: 540px; overflow: hidden; background: var(--ground); }
+      #root { position: relative; width: 960px; height: 540px; font-family: "Archivo", sans-serif;
+              background: radial-gradient(ellipse at 50% 60%, #1a1030 0%, var(--ground) 70%); }
+      .row { position: absolute; left: 0; right: 0; display: flex; justify-content: center; gap: 26px; }
+      #t1 { top: 150px; }
+      .w { font-size: 120px; font-weight: 900; color: var(--lime); letter-spacing: -0.03em; text-shadow: 0 0 28px rgba(228,253,131,0.45); }
+      #bar { position: absolute; left: 180px; top: 312px; width: 600px; height: 10px; background: var(--glow); transform-origin: 0 50%; border-radius: 6px; }
+      #t2 { top: 350px; font-family: "JB", monospace; font-size: 40px; color: var(--ink); }
+      #num { color: var(--glow); }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="3" data-width="960" data-height="540">
+      <div id="t1" class="row clip" data-start="0" data-duration="3" data-track-index="0">
+        <span class="w" id="w1">TECH</span><span class="w" id="w2">PE</span><span class="w" id="w3">TREK</span>
+      </div>
+      <div id="bar" class="clip" data-start="0" data-duration="3" data-track-index="1"></div>
+      <div id="t2" class="row clip" data-start="0" data-duration="3" data-track-index="2">17 repos · <span id="num">0</span> ★</div>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      // words land from oversize, decelerating (most travel in the first frames), 0.12 s apart
+      ["#w1", "#w2", "#w3"].forEach((s, i) => tl.fromTo(s, { scale: 2.6, y: -40, opacity: 0 }, { scale: 1, y: 0, opacity: 1, duration: 0.38, ease: "expo.out" }, 0.1 + i * 0.12));
+      tl.fromTo("#bar", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "power3.out" }, 0.62);
+      tl.fromTo("#t2", { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 0.8);
+      const o = { v: 0 };
+      tl.to(o, { v: 852909, duration: 1.2, ease: "power2.out", onUpdate: () => { document.getElementById("num").textContent = Math.round(o.v).toLocaleString("en-US"); } }, 0.95);
+      tl.to("#root", { duration: 3 }, 0);
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

@@ -1,0 +1,289 @@
+{
+ "fetched": "2026-11-30 12:11 UTC",
+ "repos": [
+  {
+   "repo": "OpenDCAI/GameFactory-3A",
+   "stars": 1450,
+   "license": "Apache-2.0",
+   "desc": "A comprehensive open-source 3A game-generation skill and asset framework.",
+   "homepage": "",
+   "topics": [
+    "3a-game",
+    "3a-game-generation",
+    "3d-generation",
+    "audio-generation",
+    "blender",
+    "cg-video-generation",
+    "image-generation",
+    "motion-generation"
+   ],
+   "pushed": "2026-11-24T05:44:35Z",
+   "created": "2026-07-06T08:21:41Z",
+   "lang": "Python",
+   "branch": "main",
+   "readme_chars": 13873,
+   "media": [
+    "https://github.com/user-attachments/assets/104f765d-44aa-4880-8748-f6c02381e11d",
+    "https://github.com/user-attachments/assets/ea269ebc-9aec-48d0-8342-5268db5225c6",
+    "https://github.com/user-attachments/assets/5a090980-1b88-4913-a92d-1e7fb6745a91",
+    "https://github.com/user-attachments/assets/79e33a78-79e0-4373-bec9-853d55a4a38c",
+    "https://github.com/user-attachments/assets/4c6b7937-2e3d-4609-b4d2-5f9109a1f9a8",
+    "https://github.com/user-attachments/assets/c7c0fbfe-cfbc-4a10-b279-c666ae1364da",
+    "https://github.com/user-attachments/assets/810ced06-7c0e-4e74-a0f5-588c9cad8d1e",
+    "https://github.com/user-attachments/assets/8f90cc59-548a-4cd9-a3a8-7d8c4e2e412b",
+    "https://github.com/user-attachments/assets/b02e9b45-aedb-4b62-9e5e-ec5c6534bc6a",
+    "https://github.com/user-attachments/assets/532c117c-b5b7-4c14-9af2-e198786b93ea",
+    "https://github.com/user-attachments/assets/c31aeb50-f306-47bf-8cf4-04d1bfab57cf",
+    "https://github.com/user-attachments/assets/f2341548-e484-40fa-9b03-a63ff9f4eee8",
+    "https://github.com/user-attachments/assets/0c686db2-2ae4-4d3e-9aeb-311bf8616267",
+    "https://github.com/user-attachments/assets/0ae06144-28f1-459c-b418-10ef1dc59ae4",
+    "https://github.com/user-attachments/assets/aa6375a2-dc32-4fb9-a74b-115b7086e3c3",
+    "https://github.com/user-attachments/assets/3660a593-d739-4faf-ae70-5b855b74ff1f",
+    "https://github.com/user-attachments/assets/9c30ceb3-dc56-4f80-b747-ea2d1daaa317",
+    "https://github.com/user-attachments/assets/02bfe9fe-f5bf-46f2-81ab-371c57120b42",
+    "https://github.com/user-attachments/assets/4408ca34-016b-4291-a282-2219abd42192",
+    "https://github.com/user-attachments/assets/3ea93ea3-050a-44a4-a326-868943d2950e",
+    "https://github.com/user-attachments/assets/1e6d59a1-d0f2-4bf5-bfb6-70679e253760"
+   ]
+  },
+  {
+   "repo": "IvanMurzak/Unity-MCP",
+   "stars": 4732,
+   "license": "Apache-2.0",
+   "desc": "AI Skills, MCP Tools, and CLI for Unity Engine. Full AI develop and test loop. Use cli for quick setup. Efficient token usage, advanced tools. Any C# method may be turned into a tool by a single line. Works with Claude Code, Gemini, Copilot, Cursor and any other absolutely for free.",
+   "homepage": "https://ai-game.dev",
+   "topics": [
+    "ai",
+    "ai-integration",
+    "anthropic",
+    "claude",
+    "claude-code",
+    "claude-desktop",
+    "cli",
+    "copilot"
+   ],
+   "pushed": "2026-11-30T12:07:00Z",
+   "created": "2025-04-02T09:57:01Z",
+   "lang": "C#",
+   "branch": "main",
+   "readme_chars": 22134,
+   "media": [
+    "https://raw.githubusercontent.com/IvanMurzak/Unity-MCP/main/docs/img/button/button_download.svg",
+    "https://raw.githubusercontent.com/IvanMurzak/Unity-MCP/main/docs/img/editor/ai-game-developer-windows.png",
+    "https://raw.githubusercontent.com/IvanMurzak/Unity-MCP/main/docs/img/readme/hero.svg",
+    "https://raw.githubusercontent.com/IvanMurzak/Unity-MCP/main/docs/img/mcp-clients/claude-64.png",
+    "https://raw.githubusercontent.com/IvanMurzak/Unity-MCP/main/docs/img/mcp-clients/codex-64.png",
+    "https://raw.githubusercontent.com/IvanMurzak/Unity-MCP/main/docs/img/mcp-clients/cursor-64.png",
+    "https://raw.githubusercontent.com/IvanMurzak/Unity-MCP/main/docs/img/mcp-clients/github-copilot-64.png",
+    "https://raw.githubusercontent.com/IvanMurzak/Unity-MCP/main/docs/img/mcp-clients/gemini-64.png",
+    "https://raw.githubusercontent.com/IvanMurzak/Unity-MCP/main/docs/img/mcp-clients/antigravity-64.png",
+    "https://raw.githubusercontent.com/IvanMurzak/Unity-MCP/main/docs/img/mcp-clients/vs-code-64.png",
+    "https://raw.githubusercontent.com/IvanMurzak/Unity-MCP/main/docs/img/mcp-clients/rider-64.png",
+    "https://raw.githubusercontent.com/IvanMurzak/Unity-MCP/main/docs/img/mcp-clients/visual-studio-64.png",
+    "https://raw.githubusercontent.com/IvanMurzak/Unity-MCP/main/docs/img/mcp-clients/open-code-64.png",
+    "https://raw.githubusercontent.com/IvanMurzak/Unity-MCP/main/docs/img/mcp-clients/cline-64.png",
+    "https://raw.githubusercontent.com/IvanMurzak/Unity-MCP/main/docs/img/mcp-clients/kilo-code-64.png",
+    "https://raw.githubusercontent.com/IvanMurzak/Unity-MCP/main/docs/img/readme/architecture.svg",
+    "https://raw.githubusercontent.com/IvanMurzak/Unity-MCP/main/docs/img/readme/terminal.svg",
+    "https://github.com/user-attachments/assets/228baf4d-4f00-4dce-939d-fb985ebdd8dd"
+   ]
+  },
+  {
+   "repo": "scenario-labs/skills",
+   "stars": 4280,
+   "license": "MIT",
+   "desc": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+   "homepage": "https://www.skills.sh/scenario-labs/skills",
+   "topics": [
+    "3d-models",
+    "agent-skills",
+    "ai-agents",
+    "ai-art",
+    "blender",
+    "claude-code",
+    "claude-skills",
+    "codex"
+   ],
+   "pushed": "2026-11-30T08:43:50Z",
+   "created": "2026-08-12T10:08:49Z",
+   "lang": "Python",
+   "branch": "main",
+   "readme_chars": 74992,
+   "media": [
+    "./resources/scenario-logo.png",
+    "https://skills.sh/b/scenario-labs/skills"
+   ]
+  },
+  {
+   "repo": "hi-godot/godot-ai",
+   "stars": 3763,
+   "license": "MIT",
+   "desc": "Production-grade MCP server and AI tools for the Godot engine. A Snap to install. Totally free and fun.",
+   "homepage": "",
+   "topics": [
+    "ai",
+    "game-development",
+    "godot",
+    "godot-plugin",
+    "mcp"
+   ],
+   "pushed": "2026-11-30T02:16:04Z",
+   "created": "2026-04-12T02:23:43Z",
+   "lang": "GDScript",
+   "branch": "main",
+   "readme_chars": 8315,
+   "media": [
+    "docs/hero.png",
+    "docs/images/huddemo.gif",
+    "docs/images/dock-v4.png",
+    "docs/images/blockarena.gif",
+    "https://raw.githubusercontent.com/hi-godot/godot-ai/star-history/star-history.svg"
+   ]
+  },
+  {
+   "repo": "chongdashu/unreal-mcp",
+   "stars": 2124,
+   "license": null,
+   "desc": "Enable AI assistant clients like Cursor, Windsurf and Claude Desktop to control Unreal Engine through natural language using the Model Context Protocol (MCP).",
+   "homepage": "",
+   "topics": [
+    "mcp-server",
+    "modelcontextprotocol",
+    "unreal-engine-5"
+   ],
+   "pushed": "2025-04-22T02:02:27Z",
+   "created": "2025-03-28T17:22:11Z",
+   "lang": "C++",
+   "branch": "main",
+   "readme_chars": 6118,
+   "media": []
+  },
+  {
+   "repo": "TokisanGames/Terrain3D",
+   "stars": 4915,
+   "license": "MIT",
+   "desc": "A high performance, editable terrain system for Godot 4.",
+   "homepage": "",
+   "topics": [
+    "game-development",
+    "gamedev",
+    "gamedev-tool",
+    "gamedevelopment",
+    "godot",
+    "godot-addons",
+    "godot-engine",
+    "godot-plugin"
+   ],
+   "pushed": "2026-11-21T12:44:02Z",
+   "created": "2023-01-22T12:48:26Z",
+   "lang": "C++",
+   "branch": "main",
+   "readme_chars": 2594,
+   "media": [
+    "/doc/docs/images/terrain3d.jpg"
+   ]
+  },
+  {
+   "repo": "jrouwe/JoltPhysics",
+   "stars": 12575,
+   "license": "MIT",
+   "desc": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
+   "homepage": "",
+   "topics": [
+    "c-plus-plus",
+    "cpp",
+    "game-development",
+    "game-engine",
+    "physics",
+    "physics-engine",
+    "physics-simulation",
+    "simulation"
+   ],
+   "pushed": "2026-11-29T21:26:13Z",
+   "created": "2021-08-12T14:12:24Z",
+   "lang": "C++",
+   "branch": "master",
+   "readme_chars": 12230,
+   "media": [
+    "https://jrouwe.nl/jolt/Horizon_Forbidden_West.png",
+    "https://jrouwe.nl/jolt/Death_Stranding_2.png",
+    "https://img.youtube.com/vi/pwyCW0yNKMA/hqdefault.jpg",
+    "https://www.youtube.com/watch?v=pwyCW0yNKMA"
+   ]
+  },
+  {
+   "repo": "guillaumeblanc/ozz-animation",
+   "stars": 3208,
+   "license": "NOASSERTION",
+   "desc": "Open source c++ skeletal animation library and toolset",
+   "homepage": "http://guillaumeblanc.github.io/ozz-animation/",
+   "topics": [
+    "animation",
+    "collada",
+    "data-oriented",
+    "fbx",
+    "game",
+    "mit-license",
+    "simd",
+    "soa"
+   ],
+   "pushed": "2026-08-01T21:34:54Z",
+   "created": "2015-08-24T20:24:55Z",
+   "lang": "C++",
+   "branch": "master",
+   "readme_chars": 3822,
+   "media": [
+    "media/icon/ozz-grey-256.png"
+   ]
+  },
+  {
+   "repo": "recastnavigation/recastnavigation",
+   "stars": 8305,
+   "license": "Zlib",
+   "desc": "Industry-standard navigation-mesh toolset for games",
+   "homepage": "http://recastnav.com/",
+   "topics": [
+    "ai",
+    "crowd-simulation",
+    "game",
+    "game-ai",
+    "game-dev",
+    "game-development",
+    "game-tool",
+    "gamedev"
+   ],
+   "pushed": "2026-02-27T07:17:13Z",
+   "created": "2013-09-15T18:12:45Z",
+   "lang": "C++",
+   "branch": "main",
+   "readme_chars": 4299,
+   "media": [
+    "/Docs/Images/screenshot.png",
+    "https://recastnav.s3.amazonaws.com/logo.png"
+   ]
+  },
+  {
+   "repo": "zeux/meshoptimizer",
+   "stars": 8986,
+   "license": "MIT",
+   "desc": "Mesh optimization library that makes meshes smaller and faster to render",
+   "homepage": "https://meshoptimizer.org/",
+   "topics": [
+    "compression",
+    "gltf",
+    "gpu",
+    "mesh-processing",
+    "optimization",
+    "simplification"
+   ],
+   "pushed": "2026-11-29T00:55:16Z",
+   "created": "2016-09-09T05:24:56Z",
+   "lang": "C++",
+   "branch": "master",
+   "readme_chars": 107227,
+   "media": [
+    "https://codecov.io/github/zeux/meshoptimizer/coverage.svg?branch=master"
+   ]
+  }
+ ]
+}

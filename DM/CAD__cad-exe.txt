@@ -1,0 +1,28 @@
+CAD__cad-exe  (reel: CAD.EXE, AI se engineering design · keyword CAD)
+Send in order. Each message < 1000 characters. Replace [DRIVE LINK] with the shared Google Drive link of post/CAD_EXE_Setup_Guide.docx (+ the 3 project folders) before sending.
+
+----- DM 1 -----
+Hey! CAD comment karne ke liye thanks 🙌
+Ye raha complete setup guide (FREE), Team Techpe Trek ki taraf se:
+[DRIVE LINK]
+
+Andar kya hai:
+1. Saare free tools + install steps (Windows): FreeCAD, build123d, CadQuery, OpenSCAD, LibreCAD, ezdxf, IfcOpenShell, Bonsai (Blender), Manifold, three.js
+2. Reel ke 3 beginner projects, step by step:
+   A) Shaft coupling: 20 mm → 30 mm ek number badal ke (ISO 286 H7, DIN 6885 key)
+   B) DXF floor plan → IFC BIM model, ek parameter file se
+   C) Electronics enclosure v1 → v2 (clearance + lid fit checks)
+3. Har project ka check script: interference, clearance, DXF ⇄ IFC match
+
+Yaad rakho: ye educational prototypes hain. Strength / FEA check nahi hua, manufacturing se pehle engineer ka review zaroori hai.
+
+----- DM 2 -----
+Ek honest baat: tools sab open-source aur free hain, lekin AI assistant (jo Python scripts likhta hai) ka plan paid hota hai. Guide mein free aur paid dono raaste likhe hain.
+
+Shuru kaise karein (30 min):
+1. Python install karo, phir: pip install ezdxf ifcopenshell manifold3d trimesh
+2. Guide ka Project A prompt apne AI assistant ko do
+3. Script chalao, phir check script chalao. Check fail ho to AI ko error do, fix karwao.
+
+Resume pe likho: "Parametric CAD + AI · 3 projects, checked by code" aur GitHub link do.
+Aur follow karo Tech pe Trek 🚀

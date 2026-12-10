@@ -19,6 +19,9 @@ SPEC = {
     "bc2": dict(seed=21600, kurta=K.CREAM, vest=K.RED, hat="cap", hat_c=K.RED, tache="handlebar", beard=False, glasses=False, wide=1.02),
     "mc1": dict(seed=21700, kurta=K.GREEN_LI, vest=None, hat=None, tache=None, beard=True, glasses=False, wide=0.98, hair="curl"),
     "mc2": dict(seed=21800, kurta=K.CREAM, vest=K.GREEN, hat="cap", hat_c=K.GREEN, tache="trim", beard=False, glasses=False, wide=1.0),
+    # SUPERSTAR (fictional; no real person): a gold sherwani with sparkles, a tall pompadour, dark shades, standing
+    "star": dict(seed=22000, kurta=K.GOLD, vest=None, hat=None, tache=None, beard=False, glasses=False, shades=True, wide=1.0,
+                 hair="pomp", standing=True, sparkle=True),
 }
 FORE_L = 230
 
@@ -62,6 +65,13 @@ def head(spec, expr="neutral", look=(0.0, 0.0), mouth_open=0.0) -> Pic:
             p.ink(np.vstack([G, G[:1]]), w=3.4, color=K.GOLD, taper=(0, 0), seed=seed + 24 + sx, smooth=False)
         p.ink([[-14, -296], [0, -304], [14, -296]], w=3.0, color=K.GOLD, taper=(0, 0), seed=seed + 27)
         kit.sparkle(p, 40, -312, 0.4)
+    if sp.get("shades"):
+        for sx in (-1, 1):
+            G = [[sx * 8, -320], [sx * 96, -326], [sx * 100, -282], [sx * 70, -262], [sx * 20, -268], [sx * 8, -296]]
+            p.shape(G, K.INK, w=3.0, seed=seed + 24 + sx, jit=0.4)
+            p.ink([[sx * 40, -312], [sx * 72, -314]], w=4, color=K.COBALT_L, alpha=200, taper=(0.2, 0.4), seed=seed + 26 + sx)
+        p.ink([[-8, -306], [8, -306]], w=4, taper=(0, 0), seed=seed + 28)
+        kit.sparkle(p, 78, -318, 0.7)
     face.brows(p, [-52, 52], -340, 0.86, ex, seed + 30, thick=1.0)
     face.nose(p, [[-14, -300], [-22, -242], [-40, -202], [-24, -186], [0, -190], [24, -186], [40, -202], [22, -242], [14, -300]],
               seed + 40, nostrils=(18, -194, 6), tip=(-14, -208, 12), split_x=6)
@@ -115,6 +125,11 @@ def head(spec, expr="neutral", look=(0.0, 0.0), mouth_open=0.0) -> Pic:
         T = [[-140, -378], [-120, -456], [0, -478], [120, -456], [140, -378], [0, -396]]
         p.shape(T, sp["hat_c"], w=3.4, seed=seed + 80, jit=1.0)
         p.ink([[-120, -400], [0, -414], [120, -400]], w=2.0, color=K.GOLD, taper=(0.1, 0.1), seed=seed + 81)
+    elif sp.get("hair") == "pomp":                                      # the superstar's pompadour
+        Hh = [[-160, -300], [-176, -400], [-150, -500], [-60, -560], [60, -590], [170, -560], [200, -480], [170, -420], [160, -300],
+              [120, -400], [40, -430], [-60, -420], [-120, -380]]
+        p.fill(Hh, K.INK, jit=1.6, seed=seed + 80)
+        p.ink([[-60, -520], [40, -556], [140, -530]], w=5, color=K.COBALT_L, alpha=180, taper=(0.2, 0.5), seed=seed + 81)
     else:                                                               # hair
         Hh = [[-160 * wd, -300], [-170 * wd, -380], [-120, -456], [0, -474], [120, -456], [170 * wd, -380], [160 * wd, -300],
               [120, -380], [40, -404], [-60, -400], [-120, -372]]
@@ -140,6 +155,11 @@ def _torso(sp):
                 p.shape(V, sp["vest"], w=3.4, seed=sd + 310 + sx)
                 kit.dash_rows(p, [[sx * 140, -360], [sx * 90, -300], [sx * 60, -200]], rows=2, gap=20, dash=5, step=20, w=2.0,
                               color=K.mix(sp["vest"], K.INK, 0.45), seed=sd + 312 + sx, tilt=0)
+        if sp.get("sparkle"):
+            r = rng(sd + 330)
+            for k in range(26):
+                x, y = r.uniform(-150, 150), r.uniform(-500, 0)
+                kit.sparkle(p, x, y, r.uniform(0.25, 0.5))
         # a garland of marigolds on the leads
         if sp.get("hat") in ("safa", "topi"):
             r = rng(sd + 320)
@@ -173,6 +193,25 @@ def _lap(sp):
     return fn
 
 
+def _legs_stand(sp):
+    def fn(**kw):
+        p = Pic()
+        sd = sp["seed"]
+        for sx in (-1, 1):
+            x = sx * 66
+            Lg = [[x - 62, 0], [x - 56, 380], [x - 50, 640], [x + 50, 640], [x + 56, 380], [x + 62, 0]]
+            F = p.fill(Lg, K.CREAM, jit=1.2, seed=sd + 400 + sx)
+            if sx > 0:
+                diag_shade(p, F, K.CREAM_SH, (x - 10, -10), (x + 20, 660))
+            p.outline(F, w=3.6, seed=sd + 401 + sx, breaks=2)
+            Sh = [[x - 54, 636], [x - 60, 672], [x + 70, 676], [x + 128, 640], [x + 60, 628]]
+            if sx < 0:
+                Sh = [[-q[0] + 2 * x, q[1]] for q in Sh]
+            p.shape(Sh, K.RED, w=3.0, seed=sd + 410 + sx)
+        return p
+    return fn
+
+
 _rigs = {}
 
 
@@ -180,7 +219,9 @@ def rig(name):
     if name not in _rigs:
         sp = SPEC[name]
         head_fn = lambda **kw: head(name, kw.get("expr", "neutral"), kw.get("look", (0, 0)), kw.get("mouth", 0.0))
-        _rigs[name] = face.humanoid(sp["seed"] + 600, _torso(sp), _lap(sp), head_fn, hips_y=-130, shoulder=(172, -476),
+        stand = sp.get("standing", False)
+        _rigs[name] = face.humanoid(sp["seed"] + 600, _torso(sp), _legs_stand(sp) if stand else _lap(sp), head_fn,
+                                    hips_y=-640 if stand else -130, shoulder=(172, -476),
                                     head_pivot=(0, -520),
                                     arm_kw=dict(upper=(250, 80, 70), fore=(FORE_L, 70, 58), sleeve=sp["kurta"], cuff=K.GOLD,
                                                 hand_scale=0.8, hand_pose="open"))

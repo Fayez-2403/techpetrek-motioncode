@@ -1,0 +1,396 @@
+{
+ "source": {
+  "repo": "github.com/patchy631/ai-software-factory",
+  "commit": "e7a7b67",
+  "license": "MIT",
+  "article": "Akshay Pachaar, 'Anatomy of an AI Software Factory', X, 6 Dec 2026"
+ },
+ "runs": {
+  "T-011": {
+   "title": "Backfill API tests for status updates",
+   "startedAt": "2026-12-02T20:48:54.222Z",
+   "finishedAt": "2026-12-02T20:52:32.833Z",
+   "outcome": "merged",
+   "events": [
+    {
+     "at": "2026-12-02T20:48:54.223Z",
+     "stage": "status",
+     "from": "ready",
+     "to": "specced",
+     "u": 54.223,
+     "clock": "20:48:54"
+    },
+    {
+     "at": "2026-12-02T20:49:43.895Z",
+     "stage": "status",
+     "from": "specced",
+     "to": "building",
+     "u": 103.895,
+     "clock": "20:49:43"
+    },
+    {
+     "at": "2026-12-02T20:51:03.179Z",
+     "stage": "build",
+     "round": 1,
+     "branch": "worktree-agent-ab01bdb8a399eae7c",
+     "u": 183.179,
+     "clock": "20:51:03"
+    },
+    {
+     "at": "2026-12-02T20:51:03.543Z",
+     "stage": "status",
+     "from": "building",
+     "to": "reviewing",
+     "u": 183.543,
+     "clock": "20:51:03"
+    },
+    {
+     "at": "2026-12-02T20:52:09.397Z",
+     "stage": "evaluate",
+     "round": 1,
+     "verdict": "PASS",
+     "feedback": "All 5 criteria met; check 24/24, e2e 30/30; diff only test/api.test.ts +41",
+     "u": 249.397,
+     "clock": "20:52:09"
+    },
+    {
+     "at": "2026-12-02T20:52:30.692Z",
+     "stage": "approve",
+     "decision": "MERGE",
+     "reason": "Only adds the four spec tests in test/api.test.ts against an in-memory DB; no source, migration or data touched",
+     "u": 270.692,
+     "clock": "20:52:30"
+    },
+    {
+     "at": "2026-12-02T20:52:30.953Z",
+     "stage": "status",
+     "from": "reviewing",
+     "to": "approved",
+     "u": 270.953,
+     "clock": "20:52:30"
+    },
+    {
+     "at": "2026-12-02T20:52:32.832Z",
+     "stage": "merge",
+     "result": "merged",
+     "branch": "worktree-agent-ab01bdb8a399eae7c",
+     "commit": "76e7710",
+     "u": 272.832,
+     "clock": "20:52:32"
+    }
+   ],
+   "ticket": "---\nid: T-011\ntitle: Backfill API tests for status updates\nstatus: merged\ntype: chore\npriority: 3\ndepends_on: []\nsource: seed\n---\n## Request\n\nAdd tests for PATCH /api/papers/:id covering an unknown paper id (404), a body that is not JSON (400), a missing status field (400), and that a successful update is visible in a following GET.\n",
+   "branch": "worktree-agent-ab01bdb8a399eae7c",
+   "ticket_ready": "---\nid: T-011\ntitle: Backfill API tests for status updates\nstatus: ready\ntype: chore\npriority: 3\ndepends_on: []\nsource: seed\n---\n## Request\n\nAdd tests for PATCH /api/papers/:id covering an unknown paper id (404), a body that is not JSON (400), a missing status field (400), and that a successful update is visible in a following GET.\n"
+  },
+  "T-002": {
+   "title": "Search papers by title or author",
+   "startedAt": "2026-12-02T20:49:28.782Z",
+   "finishedAt": "2026-12-02T20:58:40.398Z",
+   "outcome": "merged",
+   "events": [
+    {
+     "at": "2026-12-02T20:49:28.782Z",
+     "stage": "status",
+     "from": "ready",
+     "to": "specced",
+     "u": 88.782,
+     "clock": "20:49:28"
+    },
+    {
+     "at": "2026-12-02T20:49:43.646Z",
+     "stage": "status",
+     "from": "specced",
+     "to": "building",
+     "u": 103.646,
+     "clock": "20:49:43"
+    },
+    {
+     "at": "2026-12-02T20:54:19.604Z",
+     "stage": "build",
+     "round": 1,
+     "branch": "worktree-agent-ad561de7bc404e381",
+     "u": 379.604,
+     "clock": "20:54:19"
+    },
+    {
+     "at": "2026-12-02T20:54:19.898Z",
+     "stage": "status",
+     "from": "building",
+     "to": "reviewing",
+     "u": 379.898,
+     "clock": "20:54:19"
+    },
+    {
+     "at": "2026-12-02T20:57:26.121Z",
+     "stage": "evaluate",
+     "round": 1,
+     "verdict": "PASS",
+     "feedback": "All 6 criteria met; check 20/20, e2e 35/35; focus ring verified at both widths/themes",
+     "u": 566.121,
+     "clock": "20:57:26"
+    },
+    {
+     "at": "2026-12-02T20:58:38.005Z",
+     "stage": "approve",
+     "decision": "MERGE",
+     "reason": "Client-only search box within spec; escalation check passed; no server, data or security changes",
+     "u": 638.005,
+     "clock": "20:58:38"
+    },
+    {
+     "at": "2026-12-02T20:58:38.342Z",
+     "stage": "status",
+     "from": "reviewing",
+     "to": "approved",
+     "u": 638.342,
+     "clock": "20:58:38"
+    },
+    {
+     "at": "2026-12-02T20:58:40.397Z",
+     "stage": "merge",
+     "result": "merged",
+     "branch": "worktree-agent-ad561de7bc404e381",
+     "commit": "90c27f9",
+     "u": 640.397,
+     "clock": "20:58:40"
+    }
+   ],
+   "ticket": "---\nid: T-002\ntitle: Search papers by title or author\nstatus: merged\ntype: feature\npriority: 2\ndepends_on: []\nsource: seed\n---\n## Request\n\nAdd a search box above the list that filters papers as you type, matching the title or the authors, case-insensitive.\n",
+   "branch": "worktree-agent-ad561de7bc404e381",
+   "ticket_ready": "---\nid: T-002\ntitle: Search papers by title or author\nstatus: ready\ntype: feature\npriority: 2\ndepends_on: []\nsource: seed\n---\n## Request\n\nAdd a search box above the list that filters papers as you type, matching the title or the authors, case-insensitive.\n"
+  },
+  "T-006": {
+   "title": "Add a paper from a form",
+   "startedAt": "2026-12-02T20:49:43.072Z",
+   "finishedAt": "2026-12-02T21:12:36.744Z",
+   "outcome": "needs-human",
+   "events": [
+    {
+     "at": "2026-12-02T20:49:43.073Z",
+     "stage": "status",
+     "from": "ready",
+     "to": "specced",
+     "u": 103.073,
+     "clock": "20:49:43"
+    },
+    {
+     "at": "2026-12-02T20:49:44.168Z",
+     "stage": "status",
+     "from": "specced",
+     "to": "building",
+     "u": 104.168,
+     "clock": "20:49:44"
+    },
+    {
+     "at": "2026-12-02T20:53:19.217Z",
+     "stage": "build",
+     "round": 1,
+     "branch": "worktree-agent-af9d8b35c10347fa4",
+     "u": 319.217,
+     "clock": "20:53:19"
+    },
+    {
+     "at": "2026-12-02T20:53:19.629Z",
+     "stage": "status",
+     "from": "building",
+     "to": "reviewing",
+     "u": 319.629,
+     "clock": "20:53:19"
+    },
+    {
+     "at": "2026-12-02T20:54:46.870Z",
+     "stage": "evaluate",
+     "round": 1,
+     "verdict": "PASS",
+     "feedback": "All 6 criteria met; check 24/24, e2e 34/34; 4 screenshots verified",
+     "u": 406.87,
+     "clock": "20:54:46"
+    },
+    {
+     "at": "2026-12-02T20:55:47.272Z",
+     "stage": "approve",
+     "decision": "ESCALATE",
+     "reason": "Diff is 539 lines, over the 400-line limit",
+     "u": 467.272,
+     "clock": "20:55:47"
+    },
+    {
+     "at": "2026-12-02T20:55:47.556Z",
+     "stage": "needs-human",
+     "from": "reviewing",
+     "to": "needs-human",
+     "note": "diff 539 lines exceeds 400-line limit; passed inspection, review POST /api/papers validation and 409 handling",
+     "u": 467.556,
+     "clock": "20:55:47"
+    },
+    {
+     "at": "2026-12-02T21:09:18.834Z",
+     "stage": "status",
+     "from": "needs-human",
+     "to": "approved",
+     "note": "approved by human",
+     "u": 1278.834,
+     "clock": "21:09:18"
+    },
+    {
+     "at": "2026-12-02T21:09:19.312Z",
+     "stage": "merge",
+     "result": "conflict",
+     "branch": "worktree-agent-af9d8b35c10347fa4",
+     "u": 1279.312,
+     "clock": "21:09:19"
+    },
+    {
+     "at": "2026-12-02T21:09:27.813Z",
+     "stage": "status",
+     "from": "approved",
+     "to": "building",
+     "u": 1287.813,
+     "clock": "21:09:27"
+    },
+    {
+     "at": "2026-12-02T21:10:49.566Z",
+     "stage": "build",
+     "round": 2,
+     "branch": "worktree-agent-a847f852ee93cb609",
+     "u": 1369.566,
+     "clock": "21:10:49"
+    },
+    {
+     "at": "2026-12-02T21:10:49.815Z",
+     "stage": "status",
+     "from": "building",
+     "to": "reviewing",
+     "u": 1369.815,
+     "clock": "21:10:49"
+    },
+    {
+     "at": "2026-12-02T21:12:18.025Z",
+     "stage": "evaluate",
+     "round": 2,
+     "verdict": "PASS",
+     "feedback": "All 6 criteria met after merge resolution; check 28/28, e2e 39/39; no T-011/T-002 tests lost",
+     "u": 1458.025,
+     "clock": "21:12:18"
+    },
+    {
+     "at": "2026-12-02T21:12:36.488Z",
+     "stage": "approve",
+     "decision": "ESCALATE",
+     "reason": "Diff is 539 lines, over the 400-line limit (round 2, merge resolution only)",
+     "u": 1476.488,
+     "clock": "21:12:36"
+    },
+    {
+     "at": "2026-12-02T21:12:36.743Z",
+     "stage": "needs-human",
+     "from": "reviewing",
+     "to": "needs-human",
+     "note": "round 2 diff 539 lines exceeds 400-line limit; only change since human approval is the merge-conflict resolution",
+     "u": 1476.743,
+     "clock": "21:12:36"
+    }
+   ],
+   "ticket": "---\nid: T-006\ntitle: Add a paper from a form\nstatus: needs-human\ntype: feature\npriority: 4\ndepends_on: []\nsource: seed\n---\n## Request\n\nAdd a small form to add a paper by arXiv id, title, authors, year, summary and tags. It needs a new POST /api/papers endpoint that validates input and rejects duplicate ids.\n",
+   "branch": "worktree-agent-af9d8b35c10347fa4",
+   "ticket_ready": "---\nid: T-006\ntitle: Add a paper from a form\nstatus: ready\ntype: feature\npriority: 4\ndepends_on: []\nsource: seed\n---\n## Request\n\nAdd a small form to add a paper by arXiv id, title, authors, year, summary and tags. It needs a new POST /api/papers endpoint that validates input and rejects duplicate ids.\n"
+  }
+ },
+ "spec": {
+  "file": "factory/specs/T-002.md",
+  "checks": [
+   "e2e test",
+   "e2e test",
+   "e2e test",
+   "e2e test",
+   "e2e test",
+   "screenshot"
+  ],
+  "abridged": [
+   "search box above the list, keeps focus",
+   "`dao` shows exactly 3 papers",
+   "works with the view + tag filter",
+   "query lives in memory, not the URL",
+   "no match: \"0 papers\" + empty state",
+   "1280 & 390 px, light & dark, focus ring"
+  ]
+ },
+ "config": {
+  "maxDiffLines": 400,
+  "maxParallel": 3,
+  "cli303": "if (lines > config.maxDiffLines) reasons.push(`diff is ${lines} lines (limit ${config.maxDiffLines})`);"
+ },
+ "diff": {
+  "commit": "6746f16",
+  "files": [
+   {
+    "path": "e2e/search.spec.ts",
+    "n": 83
+   },
+   {
+    "path": "public/css/components.css",
+    "n": 32
+   },
+   {
+    "path": "public/css/tokens.css",
+    "n": 1
+   },
+   {
+    "path": "public/js/icons.js",
+    "n": 1
+   },
+   {
+    "path": "public/js/main.js",
+    "n": 3
+   },
+   {
+    "path": "public/js/state.js",
+    "n": 7
+   },
+   {
+    "path": "public/js/views/list.js",
+    "n": 33
+   },
+   {
+    "path": "public/js/views/states.js",
+    "n": 11
+   }
+  ],
+  "summary": "8 files changed, 163 insertions(+), 8 deletions(-)",
+  "lines": 171
+ },
+ "evaluator": {
+  "tools": "Read, Glob, Grep, Bash",
+  "disallowedTools": "Edit, Write, NotebookEdit"
+ },
+ "kaizen": "# Kaizen backlog\n\nImprovements to the factory itself, separate from the product backlog in\n`factory/tickets/`. Every rejected ticket, repeated evaluator failure, or\nescalation that should not have happened is a reason to add a line here.\nFix these by editing the agents, skills, hooks or config, then commit the\nchange like any other code.\n\n## Open\n\n- (example) Builders keep adding inline styles. Add a rule to `builder.md` that styles go in `public/styles.css`.\n\n## Done\n",
+ "merge_cli": [
+  "$ npm run factory -- merge T-002 worktree-agent-ad561de7bc404e381",
+  "{\"id\":\"T-002\",\"result\":\"merged\",\"branch\":\"worktree-agent-ad561de7bc404e381\"}"
+ ],
+ "lauren": {
+  "months": [
+   "mar",
+   "apr",
+   "may",
+   "jun",
+   "jul",
+   "aug",
+   "sep",
+   "oct"
+  ],
+  "prs": [
+   68,
+   254,
+   352,
+   685,
+   1113,
+   2401,
+   2732,
+   3127
+  ],
+  "total": 10732,
+  "credit": "Lauren Tan, 'All Code Is Slop (Except Mine)', AI Engineer Code Summit · slide via Akshay Pachaar's article"
+ }
+}

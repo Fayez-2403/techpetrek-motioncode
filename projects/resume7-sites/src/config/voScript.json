@@ -1,0 +1,92 @@
+{
+ "_doc": "Sirf resume? 7 sites, zero AI slop. cap = Roman Hinglish caption, tts = what Liam reads (Hindi in Devanagari, English words in English); phrase punctuation must match. Each line opens 'scene'. The hook is the user's own line (7 Dec 2026). Every claim: docs/factcheck.md (F1, F4, F6). The post owners are not named.",
+ "bpm": 120,
+ "lead": 0.06,
+ "voice": {
+  "provider": "elevenlabs",
+  "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+  "name": "Liam",
+  "model": "eleven_turbo_v2_5",
+  "language": "hi",
+  "stability": 0.34,
+  "similarity": 0.78,
+  "speed": 1.2,
+  "style": 0.3,
+  "boost": true,
+  "seed": 5
+ },
+ "reel": [
+  {
+   "id": "h01",
+   "scene": "hook",
+   "gap": 0.12,
+   "cap": "Sirf resume leke ghum rahe ho? Banao khud ka portfolio, blog aur website, aur flex karo apne projects, in GitHub tools ke saath. Woh bhi zero AI slop!",
+   "tts": "सिर्फ़ resume लेके घूम रहे हो? बनाओ खुद का portfolio, blog और website, और flex करो अपने projects, इन GitHub tools के साथ। वो भी zero AI slop!",
+   "min": 0.0
+  },
+  {
+   "id": "s01",
+   "scene": "folio",
+   "gap": 0.2,
+   "cap": "Portfolio ke liye Aceternity UI ke free components: scroll karo, aur project ki screen seedhi ho jaati hai.",
+   "tts": "Portfolio के लिए ऐस-इटर्निटी UI के free components: scroll करो, और project की screen सीधी हो जाती है।",
+   "min": 0.0
+  },
+  {
+   "id": "s02",
+   "scene": "relay",
+   "gap": 0.12,
+   "cap": "Startup ke liye Magic UI, 150 se zyada open-source components: terminal khud type karta hai, aur beams ek-ek tool tak jaati hain.",
+   "tts": "Startup के लिए Magic UI, one fifty से ज़्यादा open-source components: terminal खुद type करता है, और beams एक-एक tool तक जाती हैं।",
+   "min": 0.0
+  },
+  {
+   "id": "s03",
+   "scene": "ink",
+   "gap": 0.12,
+   "cap": "Blogs ke liye Meng To ki Skills repo, 274 skills: ink drawing scroll pe khud banti hai.",
+   "tts": "Blogs के लिए मेंग टो की Skills रिपो, two seventy four skills: ink drawing scroll पे खुद बनती है।",
+   "min": 0.0
+  },
+  {
+   "id": "s04",
+   "scene": "haveli",
+   "gap": 0.12,
+   "cap": "Hotel ke liye usi repo ka neoclassical skill: badi heading, kitaab jaise fonts, aur ledger jaisi booking.",
+   "tts": "Hotel के लिए उसी रिपो का neoclassical skill: बड़ी heading, किताब जैसे fonts, और ledger जैसी booking।",
+   "min": 0.0
+  },
+  {
+   "id": "s05",
+   "scene": "barish",
+   "gap": 0.12,
+   "cap": "Product page? Ye keyboard photo nahi, poora 3D mein bana hai, aur baarish ki boondein keys pe tikti hain, phir gir jaati hain.",
+   "tts": "Product page? ये keyboard photo नहीं, पूरा 3D में बना है, और बारिश की बूँदें keys पे टिकती हैं, फिर गिर जाती हैं।",
+   "min": 0.0
+  },
+  {
+   "id": "s06",
+   "scene": "ride",
+   "gap": 0.12,
+   "cap": "Travel ke liye endless ride: road kabhi khatam nahi hoti, aur scroll karo toh lens fisheye ban jaata hai.",
+   "tts": "Travel के लिए endless ride: road कभी ख़त्म नहीं होती, और scroll करो तो lens fisheye बन जाता है।",
+   "min": 0.0
+  },
+  {
+   "id": "s07",
+   "scene": "chai",
+   "gap": 0.12,
+   "cap": "Aur café ke liye particles: cursor ghumao, aur chai bhaap ban ke udd jaati hai.",
+   "tts": "और café के लिए particles: cursor घुमाओ, और chai भाप बन के उड़ जाती है।",
+   "min": 0.0
+  },
+  {
+   "id": "c01",
+   "scene": "cta",
+   "gap": 0.25,
+   "cap": "Saare tools ke links chahiye? Comment karo SITES, main DM mein bhej dunga. Aur follow karo Tech pe Trek.",
+   "tts": "सारे tools के links चाहिए? Comment करो SITES, मैं DM में भेज दूँगा। और follow करो Tech पे Trek।",
+   "min": 2.4
+  }
+ ]
+}

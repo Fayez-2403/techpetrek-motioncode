@@ -1,0 +1,31 @@
+=== DM 1: the 15 repos (send to everyone who comments CHALK) ===
+Hey! ☕ Ye rahe saare 15 repos, reel ke order mein:
+
+1. tldraw github.com/tldraw/tldraw
+2. hairline github.com/lucasmarkes/hairline
+3. p5.js github.com/processing/p5.js
+4. Manim github.com/3b1b/manim
+5. sculta github.com/wrong-nebula/sculta
+6. CADCraft github.com/storytold/cadcraft
+7. anatomy github.com/wheresryan22/anatomy
+8. logo-design-skill github.com/kaankiziltug/logo-design-skill
+9. awesome-design-md github.com/VoltAgent/awesome-design-md
+10. oil-ui github.com/oil-oil/oil-ui
+11. bang-motion github.com/bangtutorial/bang-motion
+12. matter-js github.com/liabru/matter-js
+13. FilmCraft github.com/storytold/filmcraft
+14. HyperFrames github.com/heygen-com/hyperframes
+15. Remotion github.com/remotion-dev/remotion
+
+Kaam ki baat next message 👇
+
+=== DM 2: what to know before you start ===
+Kaam ki baat:
+• Draw: tldraw (canvas), hairline, p5.js, Manim
+• Build: sculta (3D, AI agents ke liye), CADCraft, anatomy
+• Design: logo-design-skill, awesome-design-md, oil-ui, bang-motion (ye 4 AI agent skills / docs hain)
+• Animate + video: matter-js, FilmCraft, HyperFrames, Remotion
+• Licence check karo: tldraw aur Remotion ki apni terms hain (commercial use ke rules), p5.js LGPL-2.1, sculta GPL-3.0, baaki MIT ya Apache-2.0.
+• Stars 8 Dec 2026 ko GitHub API se padhe the; reel mein har repo ka asli page dikhaya hai.
+
+Follow Tech pe Trek ☕

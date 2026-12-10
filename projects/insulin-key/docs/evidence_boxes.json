@@ -1,0 +1,94 @@
+{
+ "ada_table": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690183/",
+  "title": "2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes—2026 - PMC",
+  "w": 1004,
+  "h": 779,
+  "marks": [
+   {
+    "text": "two abnormal results",
+    "x": 537.46875,
+    "y": 680,
+    "w": 165.53125,
+    "h": 21
+   },
+   {
+    "text": "FPG ≥126",
+    "x": 32.75,
+    "y": 285.25,
+    "w": 75,
+    "h": 21
+   },
+   {
+    "text": "2-h PG ≥200",
+    "x": 32.75,
+    "y": 360.25,
+    "w": 95,
+    "h": 21
+   },
+   {
+    "text": "A1C ≥6.5%",
+    "x": 32.75,
+    "y": 180.25,
+    "w": 85,
+    "h": 21
+   }
+  ],
+  "captured": "2026-12-01"
+ },
+ "icmr_table": {
+  "url": "https://nmji.in/lessons-learnt-from-the-icmrindiab-study",
+  "title": "Lessons Learnt from the ICMR–INDIAB Study - The National Medical Journal of India",
+  "w": 942,
+  "h": 361.28125,
+  "marks": [
+   {
+    "text": "101",
+    "x": 444.5,
+    "y": 146.21875,
+    "w": 26.984375,
+    "h": 19
+   },
+   {
+    "text": "136",
+    "x": 444.5,
+    "y": 181.0625,
+    "w": 26.984375,
+    "h": 19
+   }
+  ],
+  "captured": "2026-12-01"
+ },
+ "who_vessels": {
+  "url": "https://www.who.int/news-room/fact-sheets/detail/diabetes",
+  "title": "Diabetes",
+  "w": 974,
+  "h": 48,
+  "marks": [
+   {
+    "text": "damage blood vessels in the heart, eyes, kidneys and nerves",
+    "x": 193.875,
+    "y": 13,
+    "w": 452.609375,
+    "h": 22
+   }
+  ],
+  "captured": "2026-12-01"
+ },
+ "medline_a1c": {
+  "url": "https://medlineplus.gov/lab-tests/hemoglobin-a1c-hba1c-test/",
+  "title": "Hemoglobin A1C (HbA1c) Test: MedlinePlus Medical Test",
+  "w": 664.046875,
+  "h": 66,
+  "marks": [
+   {
+    "text": "over the past two to three months",
+    "x": 132.640625,
+    "y": 35,
+    "w": 207.78125,
+    "h": 16
+   }
+  ],
+  "captured": "2026-12-01"
+ }
+}

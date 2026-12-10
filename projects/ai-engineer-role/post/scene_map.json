@@ -1,0 +1,260 @@
+{
+ "fps": 60,
+ "frames": 4896,
+ "seconds": 81.595,
+ "voice": "ElevenLabs Liam eleven_turbo_v2_5 hi speed 1.2 seed 7 | tightened: pauses > 0.22s -> 0.14s, exact word times (tighten.py)",
+ "scenes": [
+  {
+   "scene": "hook",
+   "start": 0.0,
+   "end": 5.034,
+   "frames": [
+    0,
+    301
+   ],
+   "line": "h01",
+   "on_screen": "LinkedIn rank board: #2 AI Engineer",
+   "facts": "F1"
+  },
+  {
+   "scene": "chat",
+   "start": 5.034,
+   "end": 9.172,
+   "frames": [
+    302,
+    549
+   ],
+   "line": "h02",
+   "on_screen": "ChatGPT start page, typed prompt",
+   "facts": "-"
+  },
+  {
+   "scene": "nahi",
+   "start": 9.172,
+   "end": 10.465,
+   "frames": [
+    550,
+    627
+   ],
+   "line": "h03",
+   "on_screen": "@undefinedKi 9-concepts grid",
+   "facts": "F3"
+  },
+  {
+   "scene": "company",
+   "start": 10.465,
+   "end": 18.223,
+   "frames": [
+    628,
+    1092
+   ],
+   "line": "w01",
+   "on_screen": "AI assistant system: documents / customer question / actions",
+   "facts": "illustration"
+  },
+  {
+   "scene": "who",
+   "start": 18.223,
+   "end": 20.292,
+   "frames": [
+    1093,
+    1217
+   ],
+   "line": "w02",
+   "on_screen": "?",
+   "facts": "-"
+  },
+  {
+   "scene": "aieng",
+   "start": 20.292,
+   "end": 21.973,
+   "frames": [
+    1218,
+    1317
+   ],
+   "line": "w03",
+   "on_screen": "AI ENGINEER + LinkedIn definition",
+   "facts": "F2"
+  },
+  {
+   "scene": "layers",
+   "start": 21.973,
+   "end": 24.56,
+   "frames": [
+    1318,
+    1473
+   ],
+   "line": "l01",
+   "on_screen": "Knowledge / Action / Reliability",
+   "facts": "F3"
+  },
+  {
+   "scene": "knowledge",
+   "start": 24.56,
+   "end": 29.861,
+   "frames": [
+    1474,
+    1791
+   ],
+   "line": "l02",
+   "on_screen": "Context engineering · Embeddings · RAG",
+   "facts": "F3, F5, F6, F7"
+  },
+  {
+   "scene": "action",
+   "start": 29.861,
+   "end": 35.68,
+   "frames": [
+    1792,
+    2140
+   ],
+   "line": "l03",
+   "on_screen": "Tool calling · MCP · AI Agents",
+   "facts": "F3, F8, F9, F10"
+  },
+  {
+   "scene": "reliability",
+   "start": 35.68,
+   "end": 43.051,
+   "frames": [
+    2141,
+    2582
+   ],
+   "line": "l04",
+   "on_screen": "Guardrails · Evals · Observability",
+   "facts": "F3, F11, F12, F13"
+  },
+  {
+   "scene": "demo",
+   "start": 43.051,
+   "end": 46.284,
+   "frames": [
+    2583,
+    2776
+   ],
+   "line": "l05",
+   "on_screen": "DEMO / PRODUCT brackets + quote",
+   "facts": "F4"
+  },
+  {
+   "scene": "fresher",
+   "start": 46.284,
+   "end": 50.551,
+   "frames": [
+    2777,
+    3032
+   ],
+   "line": "f01",
+   "on_screen": "Fresher / College graduate / Software developer",
+   "facts": "-"
+  },
+  {
+   "scene": "where",
+   "start": 50.551,
+   "end": 52.62,
+   "frames": [
+    3033,
+    3156
+   ],
+   "line": "f02",
+   "on_screen": "? ? ?",
+   "facts": "-"
+  },
+  {
+   "scene": "stack",
+   "start": 52.62,
+   "end": 57.017,
+   "frames": [
+    3157,
+    3420
+   ],
+   "line": "f03",
+   "on_screen": "Python · LLM APIs · RAG · AI Agents · Deployment",
+   "facts": "F14"
+  },
+  {
+   "scene": "six",
+   "start": 57.017,
+   "end": 60.12,
+   "frames": [
+    3421,
+    3606
+   ],
+   "line": "f04",
+   "on_screen": "Month 1-6 path",
+   "facts": "F15"
+  },
+  {
+   "scene": "roadmap",
+   "start": 60.12,
+   "end": 64.517,
+   "frames": [
+    3607,
+    3870
+   ],
+   "line": "c01",
+   "on_screen": "@_avichawla roadmap + 6-month title",
+   "facts": "F14, F15"
+  },
+  {
+   "scene": "steps",
+   "start": 64.517,
+   "end": 68.137,
+   "frames": [
+    3871,
+    4087
+   ],
+   "line": "c02",
+   "on_screen": "Our 6-month grouping",
+   "facts": "F14, F15, F16"
+  },
+  {
+   "scene": "pdf",
+   "start": 68.137,
+   "end": 70.206,
+   "frames": [
+    4088,
+    4211
+   ],
+   "line": "c03",
+   "on_screen": "PDF cover",
+   "facts": "F16"
+  },
+  {
+   "scene": "comment",
+   "start": 70.206,
+   "end": 72.663,
+   "frames": [
+    4212,
+    4359
+   ],
+   "line": "c04",
+   "on_screen": "Comment ENGINEER",
+   "facts": "F16"
+  },
+  {
+   "scene": "share",
+   "start": 72.663,
+   "end": 77.06,
+   "frames": [
+    4360,
+    4623
+   ],
+   "line": "c05",
+   "on_screen": "share to a developer",
+   "facts": "-"
+  },
+  {
+   "scene": "follow",
+   "start": 77.06,
+   "end": 81.595,
+   "frames": [
+    4624,
+    4895
+   ],
+   "line": "c06",
+   "on_screen": "Tech पे Trek, @techpetrek, tagline",
+   "facts": "-"
+  }
+ ]
+}

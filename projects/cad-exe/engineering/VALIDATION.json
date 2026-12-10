@@ -1,0 +1,817 @@
+{
+  "files": [
+    {
+      "file": "A_coupling/exports/d20/bolt_1.stl",
+      "bytes": 10684,
+      "meshes": 1,
+      "tris": 212,
+      "watertight": true,
+      "bbox_mm": [
+        10.0,
+        11.55,
+        31.2
+      ]
+    },
+    {
+      "file": "A_coupling/exports/d20/bolt_2.stl",
+      "bytes": 10684,
+      "meshes": 1,
+      "tris": 212,
+      "watertight": true,
+      "bbox_mm": [
+        10.0,
+        11.55,
+        31.2
+      ]
+    },
+    {
+      "file": "A_coupling/exports/d20/bolt_3.stl",
+      "bytes": 10684,
+      "meshes": 1,
+      "tris": 212,
+      "watertight": true,
+      "bbox_mm": [
+        10.0,
+        11.55,
+        31.2
+      ]
+    },
+    {
+      "file": "A_coupling/exports/d20/bolt_4.stl",
+      "bytes": 10684,
+      "meshes": 1,
+      "tris": 212,
+      "watertight": true,
+      "bbox_mm": [
+        10.0,
+        11.55,
+        31.2
+      ]
+    },
+    {
+      "file": "A_coupling/exports/d20/coupling_d20.3mf",
+      "bytes": 79171,
+      "meshes": 14,
+      "tris": 8580,
+      "watertight": true,
+      "bbox_mm": [
+        80.0,
+        80.0,
+        121.0
+      ]
+    },
+    {
+      "file": "A_coupling/exports/d20/coupling_d20.glb",
+      "bytes": 144924,
+      "meshes": 14,
+      "tris": 8580,
+      "watertight": true,
+      "bbox_mm": [
+        80.0,
+        80.0,
+        121.0
+      ]
+    },
+    {
+      "file": "A_coupling/exports/d20/coupling_d20_exploded.glb",
+      "bytes": 145036,
+      "meshes": 14,
+      "tris": 8580,
+      "watertight": true,
+      "bbox_mm": [
+        80.0,
+        80.0,
+        242.6
+      ]
+    },
+    {
+      "file": "A_coupling/exports/d20/hub_left.stl",
+      "bytes": 140284,
+      "meshes": 1,
+      "tris": 2804,
+      "watertight": true,
+      "bbox_mm": [
+        80.0,
+        80.0,
+        30.0
+      ]
+    },
+    {
+      "file": "A_coupling/exports/d20/hub_right.stl",
+      "bytes": 144484,
+      "meshes": 1,
+      "tris": 2888,
+      "watertight": true,
+      "bbox_mm": [
+        80.0,
+        80.0,
+        32.0
+      ]
+    },
+    {
+      "file": "A_coupling/exports/d20/key_left.stl",
+      "bytes": 684,
+      "meshes": 1,
+      "tris": 12,
+      "watertight": true,
+      "bbox_mm": [
+        6.0,
+        6.0,
+        26.0
+      ]
+    },
+    {
+      "file": "A_coupling/exports/d20/key_right.stl",
+      "bytes": 684,
+      "meshes": 1,
+      "tris": 12,
+      "watertight": true,
+      "bbox_mm": [
+        6.0,
+        6.0,
+        26.0
+      ]
+    },
+    {
+      "file": "A_coupling/exports/d20/nut_1.stl",
+      "bytes": 10884,
+      "meshes": 1,
+      "tris": 216,
+      "watertight": true,
+      "bbox_mm": [
+        10.0,
+        11.55,
+        5.2
+      ]
+    },
+    {
+      "file": "A_coupling/exports/d20/nut_2.stl",
+      "bytes": 10884,
+      "meshes": 1,
+      "tris": 216,
+      "watertight": true,
+      "bbox_mm": [
+        10.0,
+        11.55,
+        5.2
+      ]
+    },
+    {
+      "file": "A_coupling/exports/d20/nut_3.stl",
+      "bytes": 10884,
+      "meshes": 1,
+      "tris": 216,
+      "watertight": true,
+      "bbox_mm": [
+        10.0,
+        11.55,
+        5.2
+      ]
+    },
+    {
+      "file": "A_coupling/exports/d20/nut_4.stl",
+      "bytes": 10884,
+      "meshes": 1,
+      "tris": 216,
+      "watertight": true,
+      "bbox_mm": [
+        10.0,
+        11.55,
+        5.2
+      ]
+    },
+    {
+      "file": "A_coupling/exports/d20/shaft_left.stl",
+      "bytes": 28884,
+      "meshes": 1,
+      "tris": 576,
+      "watertight": true,
+      "bbox_mm": [
+        20.0,
+        20.0,
+        60.0
+      ]
+    },
+    {
+      "file": "A_coupling/exports/d20/shaft_right.stl",
+      "bytes": 28884,
+      "meshes": 1,
+      "tris": 576,
+      "watertight": true,
+      "bbox_mm": [
+        20.0,
+        20.0,
+        60.0
+      ]
+    },
+    {
+      "file": "A_coupling/exports/d30/bolt_1.stl",
+      "bytes": 10684,
+      "meshes": 1,
+      "tris": 212,
+      "watertight": true,
+      "bbox_mm": [
+        13.0,
+        15.01,
+        44.1
+      ]
+    },
+    {
+      "file": "A_coupling/exports/d30/bolt_2.stl",
+      "bytes": 10684,
+      "meshes": 1,
+      "tris": 212,
+      "watertight": true,
+      "bbox_mm": [
+        13.0,
+        15.01,
+        44.1
+      ]
+    },
+    {
+      "file": "A_coupling/exports/d30/bolt_3.stl",
+      "bytes": 10684,
+      "meshes": 1,
+      "tris": 212,
+      "watertight": true,
+      "bbox_mm": [
+        13.0,
+        15.01,
+        44.1
+      ]
+    },
+    {
+      "file": "A_coupling/exports/d30/bolt_4.stl",
+      "bytes": 10684,
+      "meshes": 1,
+      "tris": 212,
+      "watertight": true,
+      "bbox_mm": [
+        13.0,
+        15.01,
+        44.1
+      ]
+    },
+    {
+      "file": "A_coupling/exports/d30/coupling_d30.3mf",
+      "bytes": 78903,
+      "meshes": 14,
+      "tris": 8580,
+      "watertight": true,
+      "bbox_mm": [
+        120.0,
+        120.0,
+        121.0
+      ]
+    },
+    {
+      "file": "A_coupling/exports/d30/coupling_d30.glb",
+      "bytes": 153036,
+      "meshes": 14,
+      "tris": 8580,
+      "watertight": true,
+      "bbox_mm": [
+        120.0,
+        120.0,
+        121.0
+      ]
+    },
+    {
+      "file": "A_coupling/exports/d30/coupling_d30_exploded.glb",
+      "bytes": 153080,
+      "meshes": 14,
+      "tris": 8580,
+      "watertight": true,
+      "bbox_mm": [
+        120.0,
+        120.0,
+        303.4
+      ]
+    },
+    {
+      "file": "A_coupling/exports/d30/hub_left.stl",
+      "bytes": 140684,
+      "meshes": 1,
+      "tris": 2812,
+      "watertight": true,
+      "bbox_mm": [
+        120.0,
+        120.0,
+        45.0
+      ]
+    },
+    {
+      "file": "A_coupling/exports/d30/hub_right.stl",
+      "bytes": 144884,
+      "meshes": 1,
+      "tris": 2896,
+      "watertight": true,
+      "bbox_mm": [
+        120.0,
+        120.0,
+        47.0
+      ]
+    },
+    {
+      "file": "A_coupling/exports/d30/key_left.stl",
+      "bytes": 684,
+      "meshes": 1,
+      "tris": 12,
+      "watertight": true,
+      "bbox_mm": [
+        8.0,
+        7.0,
+        39.0
+      ]
+    },
+    {
+      "file": "A_coupling/exports/d30/key_right.stl",
+      "bytes": 684,
+      "meshes": 1,
+      "tris": 12,
+      "watertight": true,
+      "bbox_mm": [
+        8.0,
+        7.0,
+        39.0
+      ]
+    },
+    {
+      "file": "A_coupling/exports/d30/nut_1.stl",
+      "bytes": 10884,
+      "meshes": 1,
+      "tris": 216,
+      "watertight": true,
+      "bbox_mm": [
+        13.0,
+        15.01,
+        6.8
+      ]
+    },
+    {
+      "file": "A_coupling/exports/d30/nut_2.stl",
+      "bytes": 10884,
+      "meshes": 1,
+      "tris": 216,
+      "watertight": true,
+      "bbox_mm": [
+        13.0,
+        15.01,
+        6.8
+      ]
+    },
+    {
+      "file": "A_coupling/exports/d30/nut_3.stl",
+      "bytes": 10884,
+      "meshes": 1,
+      "tris": 216,
+      "watertight": true,
+      "bbox_mm": [
+        13.0,
+        15.01,
+        6.8
+      ]
+    },
+    {
+      "file": "A_coupling/exports/d30/nut_4.stl",
+      "bytes": 10884,
+      "meshes": 1,
+      "tris": 216,
+      "watertight": true,
+      "bbox_mm": [
+        13.0,
+        15.01,
+        6.8
+      ]
+    },
+    {
+      "file": "A_coupling/exports/d30/shaft_left.stl",
+      "bytes": 28484,
+      "meshes": 1,
+      "tris": 568,
+      "watertight": true,
+      "bbox_mm": [
+        30.0,
+        30.0,
+        60.0
+      ]
+    },
+    {
+      "file": "A_coupling/exports/d30/shaft_right.stl",
+      "bytes": 28484,
+      "meshes": 1,
+      "tris": 568,
+      "watertight": true,
+      "bbox_mm": [
+        30.0,
+        30.0,
+        60.0
+      ]
+    },
+    {
+      "file": "B_plan_bim/exports/house.glb",
+      "bytes": 39272,
+      "meshes": 18,
+      "tris": 1504,
+      "watertight": true,
+      "bbox_m": [
+        9.23,
+        7.25,
+        3.15
+      ],
+      "watertight_note": "per-element solids (doors have glass panels)"
+    },
+    {
+      "file": "B_plan_bim/exports/house.ifc",
+      "bytes": 53989,
+      "schema": "IFC4",
+      "entities": 1053,
+      "IfcWall": 7,
+      "IfcDoor": 4,
+      "IfcWindow": 6,
+      "IfcSpace": 4,
+      "IfcSlab": 1,
+      "IfcOpeningElement": 10
+    },
+    {
+      "file": "B_plan_bim/exports/plan.dxf",
+      "bytes": 67567,
+      "dxfversion": "AC1024",
+      "entities": 89,
+      "audit_errors": 0,
+      "layers": [
+        "0",
+        "A-ANNO-DIMS",
+        "A-AREA-IDEN",
+        "A-DOOR",
+        "A-GLAZ",
+        "A-WALL",
+        "Defpoints"
+      ]
+    },
+    {
+      "file": "C_enclosure/exports/v1/base.stl",
+      "bytes": 130584,
+      "meshes": 1,
+      "tris": 2610,
+      "watertight": true,
+      "bbox_mm": [
+        76.0,
+        56.0,
+        22.6
+      ]
+    },
+    {
+      "file": "C_enclosure/exports/v1/board.stl",
+      "bytes": 52684,
+      "meshes": 1,
+      "tris": 1052,
+      "watertight": true,
+      "bbox_mm": [
+        70.0,
+        50.0,
+        1.6
+      ]
+    },
+    {
+      "file": "C_enclosure/exports/v1/enclosure_v1.glb",
+      "bytes": 102456,
+      "meshes": 6,
+      "tris": 5528,
+      "watertight": true,
+      "bbox_mm": [
+        76.0,
+        56.0,
+        25.6
+      ]
+    },
+    {
+      "file": "C_enclosure/exports/v1/enclosure_v1_exploded.glb",
+      "bytes": 102456,
+      "meshes": 6,
+      "tris": 5528,
+      "watertight": true,
+      "bbox_mm": [
+        76.0,
+        56.0,
+        76.6
+      ]
+    },
+    {
+      "file": "C_enclosure/exports/v1/enclosure_v1_print.3mf",
+      "bytes": 42250,
+      "meshes": 2,
+      "tris": 3944,
+      "watertight": true,
+      "bbox_mm": [
+        162.0,
+        56.0,
+        22.6
+      ]
+    },
+    {
+      "file": "C_enclosure/exports/v1/lid.stl",
+      "bytes": 66784,
+      "meshes": 1,
+      "tris": 1334,
+      "watertight": true,
+      "bbox_mm": [
+        76.0,
+        56.0,
+        5.0
+      ]
+    },
+    {
+      "file": "C_enclosure/exports/v2/base.stl",
+      "bytes": 143484,
+      "meshes": 1,
+      "tris": 2868,
+      "watertight": true,
+      "bbox_mm": [
+        86.8,
+        61.8,
+        23.6
+      ]
+    },
+    {
+      "file": "C_enclosure/exports/v2/board.stl",
+      "bytes": 52684,
+      "meshes": 1,
+      "tris": 1052,
+      "watertight": true,
+      "bbox_mm": [
+        80.0,
+        55.0,
+        1.6
+      ]
+    },
+    {
+      "file": "C_enclosure/exports/v2/enclosure_v2.glb",
+      "bytes": 142648,
+      "meshes": 8,
+      "tris": 7740,
+      "watertight": true,
+      "bbox_mm": [
+        86.8,
+        61.8,
+        26.6
+      ]
+    },
+    {
+      "file": "C_enclosure/exports/v2/enclosure_v2_exploded.glb",
+      "bytes": 142652,
+      "meshes": 8,
+      "tris": 7740,
+      "watertight": true,
+      "bbox_mm": [
+        86.8,
+        61.8,
+        77.6
+      ]
+    },
+    {
+      "file": "C_enclosure/exports/v2/enclosure_v2_print.3mf",
+      "bytes": 65771,
+      "meshes": 2,
+      "tris": 6132,
+      "watertight": true,
+      "bbox_mm": [
+        183.6,
+        61.8,
+        23.6
+      ]
+    },
+    {
+      "file": "C_enclosure/exports/v2/lid.stl",
+      "bytes": 163284,
+      "meshes": 1,
+      "tris": 3264,
+      "watertight": true,
+      "bbox_mm": [
+        86.8,
+        61.8,
+        5.0
+      ]
+    }
+  ],
+  "reports": {
+    "A_coupling/exports/d20/report.json": {
+      "bore_measured_d": 19.994,
+      "hub_od_measured": 40.0,
+      "bolt_holes_measured": [
+        {
+          "center_r": 30.0,
+          "d": 6.6
+        },
+        {
+          "center_r": 30.0,
+          "d": 6.6
+        },
+        {
+          "center_r": 30.0,
+          "d": 6.6
+        },
+        {
+          "center_r": 30.0,
+          "d": 6.6
+        }
+      ],
+      "interference_pairs": [],
+      "all_manifold": true,
+      "key_radial_clearance": 0.3,
+      "bolt_edge_distance": 6.7,
+      "bolt_head_to_hub_clearance": 4.226
+    },
+    "A_coupling/exports/d30/report.json": {
+      "bore_measured_d": 29.991,
+      "hub_od_measured": 60.0,
+      "bolt_holes_measured": [
+        {
+          "center_r": 45.0,
+          "d": 9.0
+        },
+        {
+          "center_r": 45.0,
+          "d": 9.0
+        },
+        {
+          "center_r": 45.0,
+          "d": 9.0
+        },
+        {
+          "center_r": 45.0,
+          "d": 9.0
+        }
+      ],
+      "interference_pairs": [],
+      "all_manifold": true,
+      "key_radial_clearance": 0.3,
+      "bolt_edge_distance": 10.5,
+      "bolt_head_to_hub_clearance": 7.494
+    },
+    "B_plan_bim/exports/dxf_report.json": {
+      "wall_segments": 17,
+      "doors": 4,
+      "windows": 6,
+      "rooms": 4,
+      "audit_errors": 0,
+      "audit_fixes": 0,
+      "dxfversion": "AC1024",
+      "units": "mm"
+    },
+    "B_plan_bim/exports/ifc_report.json": {
+      "walls": 7,
+      "openings": 10,
+      "doors": 4,
+      "windows": 6,
+      "spaces": 4,
+      "slabs": 1,
+      "schema": "IFC4",
+      "length_unit": "MILLIMETRE"
+    },
+    "C_enclosure/exports/v1/report.json": {
+      "interference_pairs": [],
+      "clear_paths": {
+        "usb_c": 0.0,
+        "led": 0.0,
+        "button": 0.0
+      },
+      "clear_paths_ok": true,
+      "wall_measured": {
+        "x_walls": [
+          2.0,
+          2.0
+        ],
+        "y_walls": [
+          2.0,
+          2.0
+        ]
+      },
+      "wall_ok": true,
+      "board_hole_centres": [
+        [
+          3.5,
+          3.5
+        ],
+        [
+          3.5,
+          46.5
+        ],
+        [
+          66.5,
+          3.5
+        ],
+        [
+          66.5,
+          46.5
+        ]
+      ],
+      "holes_on_standoffs": true,
+      "lid_lip_gap": 0.2,
+      "lid_rests_on_walls": true,
+      "all_manifold": true,
+      "print_volume_cm3": 28.58,
+      "all_pass": true
+    },
+    "C_enclosure/exports/v2/report.json": {
+      "interference_pairs": [],
+      "clear_paths": {
+        "usb_c": 0.0,
+        "jack_3p5": 0.0,
+        "led": 0.0,
+        "button": 0.0
+      },
+      "clear_paths_ok": true,
+      "wall_measured": {
+        "x_walls": [
+          2.4,
+          2.4
+        ],
+        "y_walls": [
+          2.4,
+          2.4
+        ]
+      },
+      "wall_ok": true,
+      "board_hole_centres": [
+        [
+          3.5,
+          3.5
+        ],
+        [
+          3.5,
+          51.5
+        ],
+        [
+          76.5,
+          3.5
+        ],
+        [
+          76.5,
+          51.5
+        ]
+      ],
+      "holes_on_standoffs": true,
+      "lid_lip_gap": 0.2,
+      "lid_rests_on_walls": true,
+      "all_manifold": true,
+      "print_volume_cm3": 36.83,
+      "all_pass": true
+    },
+    "B_plan_bim/exports/validation_b.json": {
+      "doors_dxf_eq_ifc": true,
+      "door_widths_dxf_eq_ifc": true,
+      "windows_dxf_eq_ifc": true,
+      "every_opening_filled": true,
+      "room_areas_dxf_eq_ifc": true,
+      "outer_footprint_mm": [
+        9230,
+        7230
+      ],
+      "ifc_long_wall_length_mm": [
+        9230.0,
+        9230.0
+      ],
+      "footprint_dxf_eq_ifc": true,
+      "ifc_wall_height_mm": 3000.0,
+      "wall_height_ok": true,
+      "wall_volume_m3_ifc": 23.8223,
+      "wall_volume_m3_hand": 23.8223,
+      "wall_volume_match": true,
+      "wall_wall_clash": [],
+      "no_wall_clash": true,
+      "door_window_vs_wall_clash_m3": [],
+      "no_filling_clash": true,
+      "all_solids_manifold": true,
+      "dxf_units_mm": true,
+      "total_room_area_m2": 57.83,
+      "all_pass": true
+    }
+  },
+  "negative_tests": {
+    "A_bolt_shifted_1.5mm_into_hole_wall": {
+      "good_mm3": -0.0,
+      "broken_mm3": 65.81,
+      "detected": true
+    },
+    "C_usb_cut_0.3mm_too_small": {
+      "broken_mm3": 14.04,
+      "detected": true
+    },
+    "C_lid_lip_0.2mm_oversize": {
+      "broken_mm3": 148.14,
+      "detected": true
+    },
+    "B_ifc_area_tampered_+0.5m2": {
+      "room": "Living + Dining",
+      "detected": true
+    }
+  },
+  "summary": {
+    "files": 49,
+    "mesh_files_watertight": true,
+    "dxf_audit_errors": 0,
+    "reports_all_pass": true,
+    "negative_tests_detected": true
+  }
+}

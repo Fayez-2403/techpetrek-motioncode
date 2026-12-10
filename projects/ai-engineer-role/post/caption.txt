@@ -1,0 +1,20 @@
+AI Engineer kya karta hai? 🤖 Sirf ChatGPT pe prompts likhna nahi.
+
+LinkedIn ki "Jobs on the Rise 2026" list (India) mein AI Engineer #2 fastest-growing job hai. Kaam teen layers mein hota hai:
+🟣 Knowledge: Context Engineering, Embeddings, RAG
+🟠 Action: Tool Calling, MCP, AI Agents
+🟢 Reliability: Guardrails, Evals, Observability
+
+Demo pehli do layers pe ruk jaata hai. Production teesri layer mein hota hai.
+
+Fresher ho, college graduate ho, ya already developer: next reel mein complete 6-month AI Engineering roadmap + detailed PDF guide 📄
+
+💬 Comment "ENGINEER" aur roadmap DM mein milega.
+📤 Us developer dost ko bhejo jo AI Engineering mein career banana chahta hai.
+
+Concepts: @undefinedKi · Roadmap stages: @_avichawla · Data: LinkedIn Jobs on the Rise 2026 (India) · Stock: Mixkit
+6-month grouping humari hai (Avi ke roadmap mein duration nahi hai).
+
+Follow @techpetrek: Complex Tech, Simple & Interesting!
+
+#AIEngineer #AIEngineering #TechPeTrek #RAG #AIAgents #MCP #LLM #Freshers #CareerInTech #SoftwareEngineer #Python #MachineLearning

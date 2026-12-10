@@ -1,0 +1,66 @@
+{
+ "fps": 60,
+ "variants": {
+  "reel": {
+   "durationInFrames": 1524,
+   "scenes": [
+    {
+     "id": "orbit",
+     "start": 0.0,
+     "end": 4.317,
+     "from": 0,
+     "durationInFrames": 259
+    },
+    {
+     "id": "earth",
+     "start": 4.317,
+     "end": 10.233,
+     "from": 259,
+     "durationInFrames": 355
+    },
+    {
+     "id": "earthrise",
+     "start": 10.233,
+     "end": 12.167,
+     "from": 614,
+     "durationInFrames": 116
+    },
+    {
+     "id": "saturn",
+     "start": 12.167,
+     "end": 14.517,
+     "from": 730,
+     "durationInFrames": 141
+    },
+    {
+     "id": "pillars",
+     "start": 14.517,
+     "end": 17.367,
+     "from": 871,
+     "durationInFrames": 171
+    },
+    {
+     "id": "m51",
+     "start": 17.367,
+     "end": 19.567,
+     "from": 1042,
+     "durationInFrames": 132
+    },
+    {
+     "id": "deepfield",
+     "start": 19.567,
+     "end": 23.017,
+     "from": 1174,
+     "durationInFrames": 207
+    },
+    {
+     "id": "return",
+     "start": 23.017,
+     "end": 25.4,
+     "from": 1381,
+     "durationInFrames": 143
+    }
+   ]
+  }
+ }
+}

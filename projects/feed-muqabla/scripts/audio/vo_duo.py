@@ -10,7 +10,8 @@ sys.path.insert(0, str(HERE))
 import numpy as np, soundfile as sf
 from vo import synth, char_times, phrases, spans, caption_words, decode, stt, SR, ROOT, VOUT, SCRIPT  # noqa: E402
 
-lines, voices = SCRIPT["reel"], SCRIPT["voices"]
+ALL = SCRIPT["reel"]
+lines, voices = [l for l in ALL if l.get("who") != "song"], SCRIPT["voices"]   # who="song": sung by the song, no TTS
 for l in lines:
     if len(phrases(l["cap"])) != len(phrases(l["tts"])):
         sys.exit(f"{l['id']}: caption has {len(phrases(l['cap']))} phrases, tts {len(phrases(l['tts']))}")
@@ -56,6 +57,9 @@ for g in groups:
         if l.get("trim"):   # cut a stray syllable after the last word (set per line in voScript, checked with STT)
             n = int(l["trim"] * SR); clip = clip[:n].copy(); fo = int(0.03 * SR); clip[-fo:] *= np.linspace(1, 0, fo)
             for q in pt: q[1] = min(q[1], l["trim"] - 0.03); q[0] = min(q[0], q[1] - 0.05)
+        if l.get("lead"):   # cut a false start before the first word (found with Scribe word times + a 10 ms energy trace)
+            n = int(l["lead"] * SR); clip = clip[n:].copy(); fi = int(0.01 * SR); clip[:fi] *= np.linspace(0, 1, fi)
+            for q in pt: q[0] = max(0.0, q[0] - l["lead"]); q[1] -= l["lead"]
         sf.write(O / f"{l['id']}.wav", clip, SR, subtype="PCM_16")
         ph = []
         for cap, (t0, t1) in zip(caps, pt):
@@ -64,8 +68,12 @@ for g in groups:
                         "chain": l.get("chain", False), "with": l.get("with"), "tek": l.get("tek", False),
                         "dur": round(len(clip) / SR, 3), "phrases": ph, "take": mp3p.name}
         off += len(tts) + len(seps[i])
-out = [res[l["id"]] for l in lines]
-for r in out: print(f"{r['id']} {r['who']:<4} {r['scene']:<8} {r['dur']:5.2f} s")
+for l in ALL:
+    if l.get("who") == "song":
+        res[l["id"]] = {"id": l["id"], "who": "song", "party": l.get("party"), "scene": l["scene"], "pre": l.get("pre", 0), "post": l.get("post", 0),
+                        "join": False, "chain": False, "with": None, "tek": False, "dur": l["dur"], "cap": l["cap"], "phrases": []}
+out = [res[l["id"]] for l in ALL]
+for r in out: print(f"{r['id']} {r['who']:<5} {r['scene']:<8} {r['dur']:5.2f} s")
 (VOUT / "lines_reel.json").write_text(json.dumps({"voices": {k: f"{v['name']} {v['model']} speed {v['speed']} seed {v['seed']}" for k, v in voices.items()},
                                                   "lines": out}, ensure_ascii=False, indent=1), encoding="utf-8")
 print(f"total speech {sum(r['dur'] for r in out):.1f} s")

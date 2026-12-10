@@ -1,0 +1,161 @@
+{
+ "fps": 60,
+ "duration": 74.862,
+ "beats": {
+  "hook": 0.12,
+  "h_ctx": 0.48,
+  "h_fit": 1.258,
+  "h_api": 2.21,
+  "h_429": 2.825,
+  "h_kyun": 4.485,
+  "hook_end": 4.95,
+  "turn": 5.2,
+  "t_ctx": 5.676,
+  "t_rate": 6.767,
+  "t_alag": 7.615,
+  "turn_end": 8.497,
+  "source": 8.697,
+  "s_diagram": 9.533,
+  "s_request": 10.636,
+  "s_chalo": 11.24,
+  "source_end": 11.716,
+  "identity": 11.916,
+  "i_key": 13.031,
+  "i_org": 14.795,
+  "i_project": 15.631,
+  "i_principal": 16.363,
+  "i_client": 17.036,
+  "i_bharosa": 17.849,
+  "identity_end": 18.603,
+  "estimate": 18.803,
+  "e_llm": 19.116,
+  "e_est": 20.266,
+  "e_input": 21.891,
+  "e_max": 23.122,
+  "e_3000": 24.712,
+  "e_reserve": 25.2,
+  "estimate_end": 25.815,
+  "limits": 26.015,
+  "l_rpm": 27.304,
+  "l_tpm": 28.082,
+  "l_conc": 28.836,
+  "l_10": 30.38,
+  "l_10k": 31.611,
+  "l_rpm2": 32.691,
+  "l_ek": 33.643,
+  "limits_end": 34.142,
+  "bucket": 34.342,
+  "b_token": 34.725,
+  "b_7000": 36.176,
+  "b_3000": 36.896,
+  "b_4000": 37.871,
+  "b_har": 39.102,
+  "b_2000": 39.601,
+  "bucket_end": 40.704,
+  "race": 40.954,
+  "r_gw": 41.221,
+  "r_3000": 42.289,
+  "r_dekha": 42.777,
+  "r_admit": 43.903,
+  "r_6000": 44.658,
+  "r_isliye": 46.016,
+  "r_atomic": 47.932,
+  "race_end": 48.849,
+  "decision": 49.099,
+  "d_scopes": 49.412,
+  "d_admit": 50.109,
+  "d_queue": 51.096,
+  "d_429": 51.932,
+  "d_retry": 52.791,
+  "decision_end": 54.068,
+  "slot": 54.268,
+  "sl_20": 55.139,
+  "sl_20th": 55.626,
+  "sl_conc": 56.009,
+  "sl_stream": 57.252,
+  "slot_end": 58.401,
+  "reconcile": 58.651,
+  "c_input": 59.231,
+  "c_output": 60.59,
+  "c_bache": 61.948,
+  "c_400": 62.215,
+  "c_quota": 62.923,
+  "reconcile_end": 63.62,
+  "thesis": 63.92,
+  "th_counter": 64.442,
+  "th_pipeline": 65.267,
+  "th_est": 66.497,
+  "th_res": 67.031,
+  "th_adm": 67.484,
+  "th_rec": 67.891,
+  "thesis_end": 68.657,
+  "cta": 68.957,
+  "c_link": 69.584,
+  "c_comment": 70.838,
+  "c_limit": 71.36,
+  "c_follow": 71.999,
+  "c_tech": 72.568,
+  "presses": [
+   71.999,
+   72.299,
+   72.599,
+   72.899
+  ],
+  "end": 74.862
+ },
+ "lines": {
+  "hook": [
+   0.12,
+   4.95
+  ],
+  "turn": [
+   5.2,
+   8.497
+  ],
+  "source": [
+   8.697,
+   11.716
+  ],
+  "identity": [
+   11.916,
+   18.603
+  ],
+  "estimate": [
+   18.803,
+   25.815
+  ],
+  "limits": [
+   26.015,
+   34.142
+  ],
+  "bucket": [
+   34.342,
+   40.704
+  ],
+  "race": [
+   40.954,
+   48.849
+  ],
+  "decision": [
+   49.099,
+   54.068
+  ],
+  "slot": [
+   54.268,
+   58.401
+  ],
+  "reconcile": [
+   58.651,
+   63.62
+  ],
+  "thesis": [
+   63.92,
+   68.657
+  ],
+  "cta": [
+   68.957,
+   74.112
+  ]
+ },
+ "note": "fitted to the voice by scripts/audio/fit_timeline.py"
+}

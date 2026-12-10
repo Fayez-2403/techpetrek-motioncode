@@ -1,0 +1,39 @@
+{
+ "_doc": "scene id -> [on-screen label, fact ids from docs/factcheck.md]; read by scripts/export_kit.py",
+ "hook": [
+  "resume → 7 demo sites; GitHub tools (real page grabs); zero AI slop",
+  "F1, F4, F6, F11"
+ ],
+ "folio": [
+  "Aceternity UI · container-scroll-animation · 3d-card · lens · free components",
+  "F6, F11, F13"
+ ],
+ "relay": [
+  "Magic UI · terminal · animated-beam · number-ticker · 150+ open-source components",
+  "F4, F11, F13"
+ ],
+ "ink": [
+  "MengTo/Skills · web-design/animate-ink-landscapes · 274 skills · MIT",
+  "F1, F2, F3, F11"
+ ],
+ "haveli": [
+  "MengTo/Skills · web-design/design-neoclassical-pages · neoclassical-ledger-ui",
+  "F3, F11"
+ ],
+ "barish": [
+  "MengTo/Skills · web-design/rain-on-controls · refract-rain-glass · Three.js",
+  "F3, F11"
+ ],
+ "ride": [
+  "MengTo/Skills · 3d/endless-riding-parallax · scroll-fisheye-dolly-zoom",
+  "F3, F11, F13"
+ ],
+ "chai": [
+  "MengTo/Skills · 3d/hover-particle-dissolve · Three.js particles",
+  "F3, F11, F13"
+ ],
+ "cta": [
+  "Comment SITES · DM: github.com/MengTo/Skills, magicui.design, ui.aceternity.com · Follow Tech pe Trek",
+  "F1, F4, F6"
+ ]
+}

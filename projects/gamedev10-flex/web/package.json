@@ -1,0 +1,7 @@
+{
+  "name": "gamedev10-web",
+  "private": true,
+  "type": "module",
+  "dependencies": { "three": "0.180.0", "jolt-physics": "1.1.2", "recast-navigation": "0.44.0", "@recast-navigation/three": "0.44.0", "meshoptimizer": "1.3.0" },
+  "devDependencies": { "vite": "6.3.5", "gltfpack": "1.3.0" }
+}

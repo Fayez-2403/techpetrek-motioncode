@@ -1,0 +1,31 @@
+=== DM 1 ===
+🏭 AI SOFTWARE FACTORY (Tech pe Trek)
+
+Repo (MIT, Claude Code plugin): github.com/patchy631/ai-software-factory
+Article: Akshay Pachaar, "Anatomy of an AI Software Factory": x.com/akshay_pachaar/status/2129640314420052121
+
+Line: ticket.md → spec-writer (criteria + saboot) → builder (apna git worktree) → evaluator (read-only, khud tests + screenshot) → approver (MERGE / ESCALATE) → merge queue (ek-ek branch) → main. Har run ka record factory/runs/ mein, galtiyan factory/kaizen.md mein.
+
+Demo app pe try karo (README ke steps):
+git clone https://github.com/patchy631/ai-software-factory.git
+cd ai-software-factory
+npm ci
+npx playwright install chromium
+npm run check && npm run e2e
+claude --plugin-dir plugins/factory
+> /factory:board
+> /factory:run 1
+
+Chahiye: Claude Code (login), Node 22.18+, git, jq.
+
+=== DM 2 ===
+⚙️ Apne repo mein lagao (README "Bring the factory to your own codebase"):
+
+claude plugin marketplace add patchy631/ai-software-factory --scope project
+claude plugin install factory@ai-software-factory --scope project
+
+Phir Claude Code mein ye SETUP PROMPT paste karo:
+
+"Is repo ko AI software factory ke liye ready karo. Pehle check karo: setup, check (lint + unit tests), e2e aur screenshot commands hain ya nahi; har ek chala ke batao green hai ya nahi. Tests offline aur stable hone chahiye. CLAUDE.md mein stack, commands, layout aur conventions likho. Jo missing hai uski list do, kuch bhi likhne se pehle mujhse poochho. Sab green ho jaaye tab /factory:init chalao aur alwaysEscalate paths (auth, payments, migrations) propose karo."
+
+Pehle 1 ticket se shuru karo: /factory:run 1. Har ESCALATE ko khud padho, wahi tumhara review hai.

@@ -1,0 +1,181 @@
+{
+ "url": "https://www.bbc.com/news/articles/cm9w9xrkqk5no",
+ "viewport": "540 css px @3x",
+ "boxes": {
+  "headline": {
+   "x": 4,
+   "y": 139,
+   "w": 532,
+   "h": 92,
+   "text": "Tech companies issue urgent call for advanced security over AI threat"
+  },
+  "lede": {
+   "x": 4,
+   "y": 674.390625,
+   "w": 532,
+   "h": 68,
+   "text": "A group of some of the world's biggest tech companies has urged organisations to update their security systems \"as soon as possible\".",
+   "marks": [
+    {
+     "x": 358.015625,
+     "y": 36,
+     "w": 150.640625,
+     "h": 19
+    }
+   ]
+  },
+  "eight": {
+   "x": 4,
+   "y": 738.390625,
+   "w": 532,
+   "h": 116,
+   "text": "OpenAI, Anthropic, Microsoft and Google are among eight major tech firms calling for stronger encryption standards - the technology used to keep data like bank transfers and WhatsApp conversations safe and private.",
+   "marks": [
+    {
+     "x": 406.109375,
+     "y": 12,
+     "w": 84.953125,
+     "h": 19
+    },
+    {
+     "x": 12,
+     "y": 36,
+     "w": 75.484375,
+     "h": 19
+    }
+   ]
+  },
+  "princeIntro": {
+   "x": 4,
+   "y": 1734.390625,
+   "w": 532,
+   "h": 92,
+   "text": "Matthew Prince, the chief executive of Cloudflare, a cybersecurity company, posted that organisations should \"not ignore\" or underestimate the warnings.",
+   "marks": [
+    {
+     "x": 166.78125,
+     "y": 12,
+     "w": 211.953125,
+     "h": 19
+    }
+   ]
+  },
+  "signers": {
+   "x": 4,
+   "y": 1026.390625,
+   "w": 532,
+   "h": 68,
+   "text": "Other signatories to the joint statement include Cloudflare, Amazon, Oracle and Apple.",
+   "marks": [
+    {
+     "x": 366.328125,
+     "y": 12,
+     "w": 152.5,
+     "h": 19
+    },
+    {
+     "x": 12,
+     "y": 36,
+     "w": 128.484375,
+     "h": 19
+    }
+   ]
+  },
+  "nsa": {
+   "x": 4,
+   "y": 850.390625,
+   "w": 532,
+   "h": 116,
+   "text": "The call comes after the US National Security Agency (NSA) warned recent, but undisclosed, discoveries by leading AI companies could pose \"a significant threat\" to encryption systems protecting sensitive information.",
+   "marks": [
+    {
+     "x": 50.046875,
+     "y": 60,
+     "w": 150.734375,
+     "h": 19
+    }
+   ]
+  },
+  "notimm": {
+   "x": 4,
+   "y": 962.390625,
+   "w": 532,
+   "h": 68,
+   "text": "The NSA said the findings do not pose an \"immediate and widespread threat\".",
+   "marks": [
+    {
+     "x": 320.640625,
+     "y": 12,
+     "w": 117.9375,
+     "h": 19
+    },
+    {
+     "x": 12,
+     "y": 36,
+     "w": 140.875,
+     "h": 19
+    }
+   ]
+  },
+  "prince": {
+   "x": 4,
+   "y": 1822.390625,
+   "w": 532,
+   "h": 116,
+   "text": "\"Yes, we were briefed on something. Yes, it's a big deal. No, we can't give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards.\"",
+   "marks": [
+    {
+     "x": 281.375,
+     "y": 12,
+     "w": 131.453125,
+     "h": 19
+    }
+   ]
+  },
+  "anthropic": {
+   "x": 4,
+   "y": 2819.390625,
+   "w": 532,
+   "h": 92,
+   "text": "On Monday, Anthropic said it had discovered that one of its latest models has found potential flaws in some of the world's most sophisticated encryption technology.",
+   "marks": [
+    {
+     "x": 99.53125,
+     "y": 36,
+     "w": 158.515625,
+     "h": 19
+    }
+   ]
+  },
+  "anthropic2": {
+   "x": 4,
+   "y": 2907.390625,
+   "w": 532,
+   "h": 68,
+   "text": "The company said it did not pose a practical threat for \"today's security systems\".",
+   "marks": [
+    {
+     "x": 165.71875,
+     "y": 12,
+     "w": 220.1875,
+     "h": 19
+    }
+   ]
+  },
+  "martin": {
+   "x": 4,
+   "y": 1998.390625,
+   "w": 532,
+   "h": 92,
+   "text": "Speaking to the BBC's Today programme, Ciaran Martin, former chief executive of the National Cyber Security Centre, called Prince's initial post on social media \"grotesquely irresponsible\".",
+   "marks": [
+    {
+     "x": 214.171875,
+     "y": 60,
+     "w": 199.125,
+     "h": 19
+    }
+   ]
+  }
+ }
+}

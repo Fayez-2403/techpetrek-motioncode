@@ -1,0 +1,105 @@
+{
+ "A_code": [
+  "H7 = [((10, 18), (0, 0.018)), ((18, 30), (0, 0.021)), ((30, 50), (0, 0.025))]                     # ISO 286-2, mm",
+  "KEYS = [((12, 17), (5, 5, 3.0, 2.3)), ((17, 22), (6, 6, 3.5, 2.8)), ((22, 30), (8, 7, 4.0, 3.3)), ((30, 38), (10, 8, 5.0, 3.3))]  # DIN 6885-1: b, h, t1, t2",
+  "BOLT = {'M6': dict(d=6, hole=6.6, k=4.0, s=10.0, m=5.2), 'M8': dict(d=8, hole=9.0, k=5.3, s=13.0, m=6.8),   # ISO 273 medium hole,",
+  "        'M10': dict(d=10, hole=11.0, k=6.4, s=16.0, m=8.4)}                                                # ISO 4017 k/s, ISO 4032 m",
+  "",
+  "def derive(p):",
+  "    \"\"\"Our sizing rules (not a standard): bolt size from the shaft, explode gap for the film. Only shaft_d differs between d20 and d30.\"\"\"",
+  "    d = p['shaft_d']; p = dict(p)",
+  "    p.setdefault('bolt_size', 'M6' if d <= 24 else 'M8' if d <= 36 else 'M10'); p.setdefault('explode_gap', round(1.9 * d, 1))",
+  "    return p",
+  "",
+  "def build(p):",
+  "    p = derive(p); d = p['shaft_d']; L = 1.5 * d; Dh = 2 * d; Df = 4 * d; tf = 0.5 * d; pcd = 3 * d",
+  "    b, h, t1, t2 = pick(KEYS, d); tol = pick(H7, d); bt = BOLT[p['bolt_size']]",
+  "    sp_d = 1.6 * d; sp_h = p['spigot_depth']; sp_c = p['spigot_clearance']; key_len = round(L - 0.2 * d)"
+ ],
+ "A_params": [
+  "{",
+  "  \"_note\": \"Educational prototype: rigid flanged shaft coupling. Proportions are our own parametric rules (see build.py), NOT a design standard. Requires engineering review before manufacture.\",",
+  "  \"units\": \"mm\",",
+  "  \"shaft_d\": 20.0,",
+  "  \"shaft_len\": 60.0,",
+  "  \"bore_fit\": \"H7\",",
+  "  \"bolt_count\": 4,",
+  "  \"spigot_depth\": 2.0,",
+  "  \"spigot_clearance\": 0.1",
+  "}"
+ ],
+ "A_run_d20": [
+  "$ python build.py params_d20.json",
+  "[A_coupling/build] OK in 0.249 s",
+  "bore      20 H7  limits 20.000-20.021",
+  "key       6x6  (DIN 6885-1)",
+  "bolts     4 x M6  holes 6.6 (ISO 273)",
+  "hub OD    40   flange 80   PCD 60",
+  "interference pairs: 0",
+  "all manifold: true"
+ ],
+ "A_run_d30": [
+  "$ python build.py params_d30.json",
+  "[A_coupling/build] OK in 0.28 s",
+  "bore      30 H7  limits 30.000-30.021",
+  "key       8x7  (DIN 6885-1)",
+  "bolts     4 x M8  holes 9.0 (ISO 273)",
+  "hub OD    60   flange 120   PCD 90",
+  "interference pairs: 0",
+  "all manifold: true"
+ ],
+ "B_run": [
+  "$ python validate_b.py",
+  "[B_plan_bim/validate] OK",
+  "doors  dxf 4  ifc 4   windows 6 / 6",
+  "Living + Dining  dxf  32.68  ifc  32.68 m2",
+  "Bedroom          dxf  14.65  ifc  14.65 m2",
+  "Kitchen          dxf   5.90  ifc   5.90 m2",
+  "Bath             dxf   4.60  ifc   4.60 m2",
+  "wall volume  23.8223 m3 = hand 23.8223",
+  "all pass: true"
+ ],
+ "B_bug": [
+  "IfcDoor \"Main door\"",
+  "  OverallWidth   1000 mm",
+  "  body width       99 mm   <- 10x small",
+  "cause: add_door_representation takes mm,",
+  "       the script passed metres"
+ ],
+ "C_run_v1": [
+  "$ python build.py params_v1.json",
+  "outer 76 x 56 x 24.6 mm",
+  "walls measured 2.0 mm",
+  "path usb_c     clear (0.0 mm3)",
+  "path led       clear (0.0 mm3)",
+  "path button    clear (0.0 mm3)",
+  "interference pairs: 0",
+  "all pass: true"
+ ],
+ "C_run_v2": [
+  "$ python build.py params_v2.json",
+  "outer 86.8 x 61.8 x 25.6 mm",
+  "walls measured 2.4 mm",
+  "path usb_c     clear (0.0 mm3)",
+  "path jack_3p5  clear (0.0 mm3)",
+  "path led       clear (0.0 mm3)",
+  "path button    clear (0.0 mm3)",
+  "interference pairs: 0",
+  "all pass: true"
+ ],
+ "C_diff": [
+  "params_v1.json -> params_v2.json",
+  "board   70 x 50  ->  80 x 55",
+  "wall    2.0  ->  2.4",
+  "standoff 5.0  ->  6.0",
+  "+ ['jack_3p5', 'header']",
+  "+ vents x 7"
+ ],
+ "neg": [
+  "negative tests (broken on purpose):",
+  "A_bolt_shifted_1.5mm_into_hole_wal caught",
+  "C_usb_cut_0.3mm_too_small          caught",
+  "C_lid_lip_0.2mm_oversize           caught",
+  "B_ifc_area_tampered_+0.5m2         caught"
+ ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "ai30-model-web",
+  "private": true,
+  "type": "module",
+  "dependencies": { "three": "0.180.0" },
+  "devDependencies": { "vite": "6.3.5" }
+}

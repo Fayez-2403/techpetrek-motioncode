@@ -1,0 +1,42 @@
+{
+ "note": "Liam (eleven_turbo_v2_5, hi, speed 1.2, seed 5). Devanagari for the voice (English words in English, numbers spelled as Liam should say them), Roman for captions. Every claim is a row in docs/factcheck.md.",
+ "lines": [
+  {
+   "id": "hook",
+   "gap": 0.1,
+   "text": "Amazon का नया open model एर्गो: एक prompt, सिर्फ़ इकत्तीस words, और इसने पूरा chess game बना दिया।",
+   "roman": "Amazon ka naya open model Ergo: ek prompt, sirf 31 words, aur isne poora chess game bana diya."
+  },
+  {
+   "id": "demos",
+   "gap": 0.2,
+   "text": "चौबीस words में black hole की bending light, और Fourier circles जो तुम्हारी drawing redraw करते हैं।",
+   "roman": "24 words mein black hole ki bending light, aur Fourier circles jo tumhari drawing redraw karte hain."
+  },
+  {
+   "id": "arch",
+   "gap": 0.25,
+   "text": "वन पॉइंट वन trillion parameters, पर हर token पे सिर्फ़ पचपन billion active, और Bedrock पे चार सौ से ज़्यादा tokens per second।",
+   "roman": "1.1 trillion parameters, par har token pe sirf 55 billion active, aur Bedrock pe 400 se zyada tokens per second.",
+   "spans": {
+    "1.1": 3,
+    "400": 2
+   }
+  },
+  {
+   "id": "price",
+   "gap": 0.2,
+   "text": "एक dollar per million input tokens, weights free, commercial use के साथ, और सातों coding benchmarks पे US के open-weights models में नंबर वन।",
+   "roman": "1 dollar per million input tokens, weights free, commercial use ke saath, aur saaton coding benchmarks pe US ke open-weights models mein number one.",
+   "spans": {
+    "1": 1
+   }
+  },
+  {
+   "id": "cta",
+   "gap": 0.3,
+   "text": "Use करने के चार रास्ते: Bedrock API, Hugging Face से अपने servers पे, Claude Code या कीरो में, और SageMaker पे fine-tuning। Setup चाहिए? Comment करो एर्गो।",
+   "roman": "Use karne ke 4 raaste: Bedrock API, Hugging Face se apne servers pe, Claude Code ya Kiro mein, aur SageMaker pe fine-tuning. Setup chahiye? Comment karo ERGO."
+  }
+ ]
+}

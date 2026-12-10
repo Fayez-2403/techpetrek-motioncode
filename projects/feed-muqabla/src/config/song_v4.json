@@ -1,0 +1,283 @@
+{
+ "_doc": "Feed ka Muqabla v4: the whole reel is a sung qawwali duet. Each piece is generated on its own by ElevenLabs Music (scripts/audio/pieces_v4.py), every piece in F# minor at 99 bpm, then joined on the beat (assemble_v4.py). 'sing' = the lyric as sung (Devanagari; English loanwords in Devanagari); 'cap' = the Roman caption lines; 'pills' = the keyword shown in a pill per line; 'board' = the diagram step on the top panel. Facts from docs/factcheck.md: F1 (Lady Gaga 31 million, up to 5 minutes), F2 (300K reads vs 6,000 writes per second), F3-F6 (push/pull/hybrid concepts, the Twitter plan).",
+ "key": "in F sharp minor",
+ "bpm": 99,
+ "order": [
+  "intro",
+  "ch_b",
+  "ch_m",
+  "vA",
+  "vB",
+  "ch_b",
+  "ch_m",
+  "vA2",
+  "vB2",
+  "bridge",
+  {
+   "id": "ch_b",
+   "board": "answer"
+  },
+  {
+   "id": "ch_m",
+   "board": "answer"
+  },
+  "tag"
+ ],
+ "pieces": {
+  "intro": {
+   "singer": "group",
+   "board": "title",
+   "sing": [
+    "सुनो जी हुज़ूर, इंटरव्यू में पूछा,",
+    "करोड़ों की फ़ीड बनाओगे कैसे? भेजोगे या माँगोगे?"
+   ],
+   "cap": [
+    "Suno ji huzoor, interview mein poocha,",
+    "croron ki feed banaoge kaise? Bhejoge ya maangoge?"
+   ],
+   "pills": [
+    "interview",
+    "feed"
+   ]
+  },
+  "ch_b": {
+   "singer": "bhejo",
+   "board": "push",
+   "sing": [
+    "मैं भेजो का उस्ताद, पोस्ट आते ही भेजूँ,",
+    "सबकी डाक में पहले से रख दूँ!"
+   ],
+   "cap": [
+    "Main Bhejo ka ustad, post aate hi bhejoon,",
+    "sabki daak mein pehle se rakh doon!"
+   ],
+   "pills": [
+    "bhejoon",
+    "daak"
+   ],
+   "must": [
+    [
+     "उस्ताद"
+    ],
+    [
+     "डाक"
+    ],
+    [
+     "भेजूँ",
+     "भेजूं",
+     "भेजू"
+    ]
+   ]
+  },
+  "ch_m": {
+   "singer": "maango",
+   "board": "pull",
+   "sing": [
+    "मैं माँगो का उस्ताद, मैं कुछ न भेजूँ,",
+    "जब तुम खोलो, तब सबसे माँगूँ!"
+   ],
+   "cap": [
+    "Main Maango ka ustad, main kuch na bhejoon,",
+    "jab tum kholo, tab sabse maangoon!"
+   ],
+   "pills": [
+    "Maango",
+    "maangoon"
+   ],
+   "must": [
+    [
+     "उस्ताद"
+    ],
+    [
+     "माँगो",
+     "मांगो"
+    ],
+    [
+     "खोलो"
+    ]
+   ],
+   "dur": 7000
+  },
+  "vA": {
+   "singer": "bhejo",
+   "board": "qps",
+   "sing": [
+    "ट्विटर पे हर सेकंड तीन लाख रीड्स, और राइट्स सिर्फ़ छह हज़ार,",
+    "तो मेहनत लिखते वक़्त करो, पढ़ने वाले की फ़ीड तैयार!"
+   ],
+   "cap": [
+    "Twitter pe har second 3 lakh reads, aur writes sirf 6,000,",
+    "toh mehnat likhte waqt karo, padhne wale ki feed taiyaar!"
+   ],
+   "pills": [
+    "3 lakh",
+    "likhte waqt"
+   ],
+   "must": [
+    [
+     "तीन लाख",
+     "3 लाख",
+     "3 lakh"
+    ],
+    [
+     "छह हज़ार",
+     "छः हज़ार",
+     "6,000",
+     "6000",
+     "छह हजार"
+    ]
+   ]
+  },
+  "vB": {
+   "singer": "maango",
+   "board": "pull_detail",
+   "sing": [
+    "पोस्ट रहे बस लिखने वाले के पास, एक ही कॉपी, सस्ता हर काम,",
+    "जब कोई खोले, तब सबसे माँगो, लिखना सस्ता, यही मेरा नाम!"
+   ],
+   "cap": [
+    "Post rahe bas likhne wale ke paas, ek hi copy, sasta har kaam,",
+    "jab koi khole, tab sabse maango, likhna sasta, yahi mera naam!"
+   ],
+   "pills": [
+    "ek hi copy",
+    "likhna sasta"
+   ]
+  },
+  "vA2": {
+   "singer": "maango",
+   "board": "gaga",
+   "sing": [
+    "लेडी गागा के इकतीस मिलियन, एक ट्वीट को पाँच मिनट तक,",
+    "इतने इनबॉक्स भरते-भरते, ठंडी हो गई चाय, उस्ताद जी!"
+   ],
+   "cap": [
+    "Lady Gaga ke 31 million, ek tweet ko 5 minute tak,",
+    "itne inbox bharte-bharte, thandi ho gayi chai, ustad ji!"
+   ],
+   "pills": [
+    "31 million",
+    "thandi"
+   ],
+   "must": [
+    [
+     "गागा",
+     "Gaga"
+    ],
+    [
+     "इकतीस",
+     "31"
+    ],
+    [
+     "पाँच मिनट",
+     "पांच मिनट",
+     "5 मिनट",
+     "5 minute",
+     "five minute",
+     "पाँच minute",
+     "पांच minute"
+    ]
+   ]
+  },
+  "vB2": {
+   "singer": "bhejo",
+   "board": "follow500",
+   "sing": [
+    "और तेरा यूज़र जो पाँच सौ को फ़ॉलो करे, हर बार पाँच सौ जगह से माँगे,",
+    "फ़ीड घूमती रहे, यूज़र बैठा रहे, ऐसी धीमी फ़ीड कौन माँगे?"
+   ],
+   "cap": [
+    "Aur tera user jo 500 ko follow kare, har baar 500 jagah se maange,",
+    "feed ghoomti rahe, user baitha rahe, aisi dheemi feed kaun maange?"
+   ],
+   "pills": [
+    "500",
+    "dheemi feed"
+   ],
+   "must": [
+    [
+     "पाँच सौ",
+     "पांच सौ",
+     "500"
+    ]
+   ]
+  },
+  "bridge": {
+   "singer": "group",
+   "board": "tradeoff",
+   "sing": [
+    "सच तो ये है, पुश में पढ़ना तेज़, लिखना महँगा, पुल में लिखना सस्ता, पढ़ना धीमा,",
+    "तो मिलन करो, आम लोग भेजो, सुपरस्टार माँगो, फ़ीड खुले तो दोनों मिलाओ!"
+   ],
+   "cap": [
+    "Sach toh ye hai: push mein padhna tez, likhna mehnga, pull mein likhna sasta, padhna dheema,",
+    "toh milan karo: aam log bhejo, superstar maango, feed khule toh dono milao!"
+   ],
+   "pills": [
+    "push / pull",
+    "milan"
+   ],
+   "spoken_after": {
+    "src": "j3",
+    "phrase": 1,
+    "who": "amogh",
+    "board": "answer",
+    "pill": "Twitter ka plan"
+   }
+  },
+  "tag": {
+   "singer": "group",
+   "board": "answer",
+   "sing": [
+    "दोनों का मिलन,",
+    "यही है जवाब!"
+   ],
+   "cap": [
+    "Dono ka milan,",
+    "yahi hai jawaab!"
+   ],
+   "pills": [
+    "milan",
+    "jawaab"
+   ],
+   "must": [
+    [
+     "मिलन"
+    ],
+    [
+     "जवाब"
+    ]
+   ],
+   "spoken_after": {
+    "src": "u_l",
+    "phrase": null,
+    "who": "liam",
+    "board": "answer",
+    "pill": "trade-off"
+   }
+  }
+ },
+ "voices": {
+  "bhejo": [
+   "a deep, bold male lead qawwal singing these Hindi words clearly",
+   "confident, powerful",
+   "hand claps",
+   "tabla and dholak",
+   "harmonium"
+  ],
+  "maango": [
+   "a higher, bright, playful male lead qawwal singing these Hindi words clearly",
+   "witty, teasing",
+   "hand claps",
+   "tabla",
+   "harmonium"
+  ],
+  "group": [
+   "male qawwali chorus singing these Hindi words clearly together",
+   "joyful",
+   "big hand claps on every beat",
+   "full tabla",
+   "harmonium"
+  ]
+ }
+}

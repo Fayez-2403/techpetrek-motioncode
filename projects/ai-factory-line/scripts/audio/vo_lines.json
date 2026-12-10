@@ -1,0 +1,86 @@
+{
+ "note": "Liam (eleven_turbo_v2_5, hi). Devanagari Hindi for the voice, English words in English, numbers spelled; Roman for captions (one Roman word per spoken token, spans for spelled numbers). Every fact: docs/factcheck.md. fit_timeline.py turns the word times into the picture's beats.",
+ "lines": [
+  {
+   "id": "hook",
+   "gap": 0.12,
+   "text": "एक engineer ने सिर्फ़ एक महीने में तीन हज़ार एक सौ सत्ताईस pull requests ship किए, वो भी बिना हर diff पढ़े।",
+   "roman": "Ek engineer ne sirf ek mahine mein 3,127 pull requests ship kiye, wo bhi bina har diff padhe.",
+   "spans": {
+    "3,127": 5
+   }
+  },
+  {
+   "id": "pain",
+   "gap": 0.3,
+   "text": "और हम तीन Claude Code sessions खोलते हैं, तो दो एक ही file पे लड़ पड़ते हैं, और हर session बोलता है, done।",
+   "roman": "Aur hum teen Claude Code sessions kholte hain, toh do ek hi file pe lad padte hain, aur har session bolta hai, done."
+  },
+  {
+   "id": "turn",
+   "gap": 0.35,
+   "text": "Model वही है। फ़र्क है process का, जिसे कहते हैं AI software factory।",
+   "roman": "Model wahi hai. Fark hai process ka, jise kehte hain AI software factory."
+  },
+  {
+   "id": "source",
+   "gap": 0.3,
+   "text": "अक्षय पचार ने ये factory open source बनाई है। एक ticket के साथ चलो।",
+   "roman": "Akshay Pachaar ne ye factory open source banayi hai. Ek ticket ke saath chalo."
+  },
+  {
+   "id": "spec",
+   "gap": 0.28,
+   "text": "Ticket एक Markdown file है। Code से पहले spec-writer लिखता है कि done क्या है: छह criteria, हर एक का सबूत।",
+   "roman": "Ticket ek Markdown file hai. Code se pehle spec-writer likhta hai ki done kya hai: chhe criteria, har ek ka saboot."
+  },
+  {
+   "id": "worktree",
+   "gap": 0.28,
+   "text": "हर builder अपने अलग git worktree में काम करता है, तो कोई किसी का अधूरा काम नहीं छूता।",
+   "roman": "Har builder apne alag git worktree mein kaam karta hai, toh koi kisi ka adhoora kaam nahi chhoota."
+  },
+  {
+   "id": "inspect",
+   "gap": 0.28,
+   "text": "फिर एक अलग evaluator check करता है, जिसके पास edit tools ही नहीं। वो ख़ुद tests चलाता है, ख़ुद screenshots लेता है।",
+   "roman": "Phir ek alag evaluator check karta hai, jiske paas edit tools hi nahi. Wo khud tests chalata hai, khud screenshots leta hai."
+  },
+  {
+   "id": "merge",
+   "gap": 0.28,
+   "text": "Pass हुआ, तो merge queue एक-एक करके merge करती है। Spec से main तक, नौ मिनट।",
+   "roman": "Pass hua, toh merge queue ek-ek karke merge karti hai. Spec se main tak, nau minute."
+  },
+  {
+   "id": "andon",
+   "gap": 0.45,
+   "text": "लेकिन तीसरा ticket सब pass करके भी रुक गया: diff पाँच सौ उनतालीस lines का था, और rule है, चार सौ से ऊपर, इंसान देखेगा।",
+   "roman": "Lekin teesra ticket sab pass karke bhi ruk gaya: diff 539 lines ka tha, aur rule hai, 400 se upar, insaan dekhega.",
+   "spans": {
+    "539": 3,
+    "400": 2
+   }
+  },
+  {
+   "id": "kaizen",
+   "gap": 0.3,
+   "text": "हर run का record बचता है, ताकि line ख़ुद बेहतर होती रहे।",
+   "roman": "Har run ka record bachta hai, taaki line khud behtar hoti rahe.",
+   "seed": 9
+  },
+  {
+   "id": "thesis",
+   "gap": 0.32,
+   "text": "Factory कोई smarter agent नहीं है, ये agents के around एक process है।",
+   "roman": "Factory koi smarter agent nahi hai, ye agents ke around ek process hai."
+  },
+  {
+   "id": "cta",
+   "gap": 0.4,
+   "text": "Repo और setup prompt चाहिए? Comment करो FACTORY, और follow करो, Tech पे Trek।",
+   "roman": "Repo aur setup prompt chahiye? Comment karo FACTORY, aur follow karo, Tech pe Trek.",
+   "seed": 7
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+=== DM 1: the 10 repos (send to everyone who comments GAME) ===
+Hey! 🎮 Ye rahe saare 10 repos, reel ke order mein:
+
+1. GameFactory-3A (requirement → game) github.com/OpenDCAI/GameFactory-3A
+2. Unity MCP github.com/IvanMurzak/Unity-MCP
+3. Godot AI github.com/hi-godot/godot-ai
+4. Unreal MCP (experimental) github.com/chongdashu/unreal-mcp
+5. Scenario Agent Skills github.com/scenario-labs/skills
+6. Terrain3D (Godot) github.com/TokisanGames/Terrain3D
+7. Jolt Physics github.com/jrouwe/JoltPhysics
+8. ozz-animation github.com/guillaumeblanc/ozz-animation
+9. Recast Navigation github.com/recastnavigation/recastnavigation
+10. meshoptimizer (gltfpack) github.com/zeux/meshoptimizer
+
+Kaam ki baat next message 👇
+
+=== DM 2: what to know before you start ===
+Kaam ki baat:
+• 1-5 seedha coding agent ke saath kaam karte hain. Unreal MCP abhi experimental hai.
+• 6-10 libraries/plugins hain: Codex inhe tumhare project mein integrate karne mein help karta hai.
+• Scenario skills ke liye Scenario account chahiye, aur har generation credits leta hai.
+• GameFactory-3A ke README ke hisaab se kuch characters, scenes aur motion Mixamo / Unity asset library se hain, aur uske last 4 videos CG demos hain.
+• Reel mein Jolt (official WASM) aur Recast (community WASM port) browser mein sach mein chale, aur gltfpack ne hamare 4 models 8.47 MB se 4.62 MB kar diye (−46%, sirf geometry).
+• Post ka apna note: setup, testing aur polish ab bhi lagta hai, aur AI services ka paisa lag sakta hai.
+
+List credit: @heyrimsha. Follow Tech pe Trek 🎮

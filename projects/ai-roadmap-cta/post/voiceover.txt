@@ -1,0 +1,70 @@
+# Voiceover: ai-roadmap-cta (72.0 s)
+# Voice: ElevenLabs Liam eleven_turbo_v2_5 hi speed 1.2 seed 7 | tightened: pauses > 0.22s -> 0.14s, exact word times (tighten.py)
+
+[ 0.05- 4.68] h01
+  Roman : 2027 aa raha hai, aur aap log abhi bhi decide kar rahe ho ki agle saal kaun sa role boom karega?
+  TTS   : twenty-twenty-seven आ रहा है, और आप लोग अभी भी decide कर रहे हो कि अगले साल कौन सा role boom करेगा?
+
+[ 4.85- 9.76] h02
+  Roman : Freshers aur graduates, ab high time hai ki hiring season se pehle aap ye skills seekh lo, wo bhi free mein!
+  TTS   : Freshers और graduates, अब high time है कि hiring season से पहले आप ये skills सीख लो, वो भी free में!
+
+[10.03-13.30] r00
+  Roman : Ye raha poora roadmap, beginner se full-stack AI engineer tak.
+  TTS   : ये रहा पूरा roadmap, beginner से full-stack ए-आई engineer तक.
+
+[13.52-17.39] r01
+  Roman : Shuru karo coding fundamentals se: Python, Bash, Git aur testing.
+  TTS   : शुरू करो coding fundamentals से: Python, Bash, Git और testing.
+
+[17.66-21.77] r02
+  Roman : Phir LLM APIs: structured outputs, caching aur system prompts.
+  TTS   : फिर एल-एल-एम एपीआईज़: structured outputs, caching और system prompts.
+
+[21.92-26.72] r03
+  Roman : Phir LLM augmentation: fine-tuning, RAG ke basics, prompt aur context engineering.
+  TTS   : फिर एल-एल-एम augmentation: fine-tuning, रैग के basics, prompt और context engineering.
+
+[26.97-30.88] r04
+  Roman : Retrieval techniques: vector databases, hybrid retrieval aur indexing.
+  TTS   : Retrieval techniques: vector databases, hybrid retrieval और indexing.
+
+[31.10-35.39] r05
+  Roman : Phir RAG: retrieval aur generation pipelines, reranking aur multi-step retrieval.
+  TTS   : फिर रैग: retrieval और generation pipelines, reranking और multi-step retrieval.
+
+[35.63-41.75] r06
+  Roman : Phir AI Agents, jahan AI answering se acting tak jaata hai: memory, multi-agent systems aur human-in-the-loop.
+  TTS   : फिर ए-आई Agents, जहाँ ए-आई answering से acting तक जाता है: memory, multi-agent systems और human-in-the-loop.
+
+[41.97-45.68] r07
+  Roman : Infrastructure: CI/CD, containers, Kubernetes aur deployment.
+  TTS   : Infrastructure: सीआई सीडी, containers, Kubernetes और deployment.
+
+[45.85-50.11] r08
+  Roman : Observability aur evaluation: LLM-as-a-judge aur multi-turn evals.
+  TTS   : Observability और evaluation: एल-एल-एम-as-a-judge और multi-turn evals.
+
+[50.37-54.05] r09
+  Roman : Security: guardrails, sandboxing aur prompt injection defenses.
+  TTS   : Security: guardrails, sandboxing और prompt injection defenses.
+
+[54.25-59.14] r10
+  Roman : Aur aakhir mein advanced steps: voice aur vision agents, CLI agents, agent swarms.
+  TTS   : और आख़िर में advanced steps: voice और vision agents, सी-एल-आई agents, agent swarms.
+
+[59.29-62.24] r11
+  Roman : Yahi hai asli journey, full-stack AI engineer banne ki.
+  TTS   : यही है असली journey, full-stack ए-आई engineer बनने की.
+
+[62.40-65.33] c01
+  Roman : Poora roadmap chahiye? Comment karo ROADMAP, main DM kar dunga!
+  TTS   : पूरा roadmap चाहिए? Comment करो roadmap, मैं डी-एम कर दूँगा!
+
+[65.50-68.02] c02
+  Roman : Aur us dost ko bhejo, jo abhi bhi decide kar raha hai.
+  TTS   : और उस दोस्त को भेजो, जो अभी भी decide कर रहा है.
+
+[68.22-71.09] c03
+  Roman : Follow karo Tech Pe Trek, Complex Tech, Simple & Interesting!
+  TTS   : Follow करो Tech पे Trek, Complex Tech, Simple and Interesting!

@@ -1,0 +1,25 @@
+Ek engineer ne ek mahine mein 3,127 PRs ship kiye. Har diff padhe bina. 🏭
+
+Model wahi hai jo tum use karte ho. Fark process ka hai: AI SOFTWARE FACTORY.
+
+Ek real ticket (T-002, "Search papers by title or author") ko line pe chalte dekho:
+📄 Ticket ek Markdown file
+🧾 spec-writer: 6 acceptance criteria, har ek ka saboot (5 e2e test + 1 screenshot)
+🌳 Har builder apne git worktree mein, koi kisi ka kaam nahi todta
+🔍 Evaluator ke paas edit tools hi nahi: khud tests chalata hai (check 20/20, e2e 35/35), khud screenshot leta hai
+✅ Merge queue ek-ek branch merge karti hai: spec → main, 9 minute
+🚨 Teesra ticket (T-006) sab pass karke bhi ruka: diff 539 lines, rule hai 400 se upar = insaan dekhega
+📒 Har run ka record + kaizen.md, taaki line khud behtar ho
+
+Factory koi smarter agent nahi. Ordinary agents ke around ek process hai.
+
+💬 Comment karo FACTORY: repo + setup prompt DM mein aa jayega.
+➕ Follow karo Tech पे Trek
+
+Credits:
+• Article: Akshay Pachaar (@akshay_pachaar), "Anatomy of an AI Software Factory" (X, 6 Dec 2026)
+• Repo: github.com/patchy631/ai-software-factory (MIT). Run records, specs, config aur diffs isi repo ki files se, 2 Dec 2026 ke real runs
+• Slide: Lauren Tan, "All Code Is Slop (Except Mine)", AI Engineer Code Summit (via Akshay ka article)
+• Factory, camera, score: code mein banaya (Three.js + numpy). Voice: ElevenLabs
+
+#ClaudeCode #AIagents #SoftwareEngineering #AIcoding #GitWorktree #DevTools #OpenSource #TechPeTrek #Hinglish #CodingReels

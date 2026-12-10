@@ -1,0 +1,20 @@
+{
+  "name": "repo17-flex-scene",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 54250 --strictPort",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^4.7.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "roughjs": "^4.6.6",
+    "three": "^0.180.0",
+    "tldraw": "^3.15.6",
+    "tweakpane": "^4.0.5",
+    "vite": "^6.3.5"
+  }
+}

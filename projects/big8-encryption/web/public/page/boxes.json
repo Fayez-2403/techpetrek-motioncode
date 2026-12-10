@@ -1,0 +1,193 @@
+{
+ "url": "https://www.bbc.com/news/articles/cm9w9xrkqk5no",
+ "viewport": "380 css px @4x",
+ "boxes": {
+  "headline": {
+   "x": 4,
+   "y": 139,
+   "w": 372,
+   "h": 126,
+   "text": "Tech companies issue urgent call for advanced security over AI threat"
+  },
+  "lede": {
+   "x": 4,
+   "y": 636.171875,
+   "w": 372,
+   "h": 92,
+   "text": "A group of some of the world's biggest tech companies has urged organisations to update their security systems \"as soon as possible\".",
+   "marks": [
+    {
+     "x": 179.3125,
+     "y": 60,
+     "w": 150.65625,
+     "h": 19
+    }
+   ]
+  },
+  "eight": {
+   "x": 4,
+   "y": 724.171875,
+   "w": 372,
+   "h": 164,
+   "text": "OpenAI, Anthropic, Microsoft and Google are among eight major tech firms calling for stronger encryption standards - the technology used to keep data like bank transfers and WhatsApp conversations safe and private.",
+   "marks": [
+    {
+     "x": 66.875,
+     "y": 36,
+     "w": 164,
+     "h": 19
+    }
+   ]
+  },
+  "princeIntro": {
+   "x": 4,
+   "y": 1984.171875,
+   "w": 372,
+   "h": 116,
+   "text": "Matthew Prince, the chief executive of Cloudflare, a cybersecurity company, posted that organisations should \"not ignore\" or underestimate the warnings.",
+   "marks": [
+    {
+     "x": 166.78125,
+     "y": 12,
+     "w": 130.03125,
+     "h": 19
+    },
+    {
+     "x": 12,
+     "y": 36,
+     "w": 78.359375,
+     "h": 19
+    }
+   ]
+  },
+  "signers": {
+   "x": 4,
+   "y": 1084.171875,
+   "w": 372,
+   "h": 68,
+   "text": "Other signatories to the joint statement include Cloudflare, Amazon, Oracle and Apple.",
+   "marks": [
+    {
+     "x": 70.890625,
+     "y": 36,
+     "w": 284.546875,
+     "h": 19
+    }
+   ]
+  },
+  "nsa": {
+   "x": 4,
+   "y": 884.171875,
+   "w": 372,
+   "h": 140,
+   "text": "The call comes after the US National Security Agency (NSA) warned recent, but undisclosed, discoveries by leading AI companies could pose \"a significant threat\" to encryption systems protecting sensitive information.",
+   "marks": [
+    {
+     "x": 50.046875,
+     "y": 84,
+     "w": 150.734375,
+     "h": 19
+    }
+   ]
+  },
+  "notimm": {
+   "x": 4,
+   "y": 1020.171875,
+   "w": 372,
+   "h": 68,
+   "text": "The NSA said the findings do not pose an \"immediate and widespread threat\".",
+   "marks": [
+    {
+     "x": 12,
+     "y": 36,
+     "w": 262.359375,
+     "h": 19
+    }
+   ]
+  },
+  "prince": {
+   "x": 4,
+   "y": 2096.171875,
+   "w": 372,
+   "h": 140,
+   "text": "\"Yes, we were briefed on something. Yes, it's a big deal. No, we can't give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards.\"",
+   "marks": [
+    {
+     "x": 281.375,
+     "y": 12,
+     "w": 66.5625,
+     "h": 19
+    },
+    {
+     "x": 12,
+     "y": 36,
+     "w": 61.3125,
+     "h": 19
+    }
+   ]
+  },
+  "anthropic": {
+   "x": 4,
+   "y": 3293.171875,
+   "w": 372,
+   "h": 116,
+   "text": "On Monday, Anthropic said it had discovered that one of its latest models has found potential flaws in some of the world's most sophisticated encryption technology.",
+   "marks": [
+    {
+     "x": 249.421875,
+     "y": 36,
+     "w": 44.109375,
+     "h": 19
+    },
+    {
+     "x": 12,
+     "y": 60,
+     "w": 110.84375,
+     "h": 19
+    }
+   ]
+  },
+  "anthropic2": {
+   "x": 4,
+   "y": 3405.171875,
+   "w": 372,
+   "h": 68,
+   "text": "The company said it did not pose a practical threat for \"today's security systems\".",
+   "marks": [
+    {
+     "x": 165.71875,
+     "y": 12,
+     "w": 171.359375,
+     "h": 19
+    },
+    {
+     "x": 12,
+     "y": 36,
+     "w": 45.265625,
+     "h": 19
+    }
+   ]
+  },
+  "martin": {
+   "x": 4,
+   "y": 2681.171875,
+   "w": 372,
+   "h": 140,
+   "text": "Speaking to the BBC's Today programme, Ciaran Martin, former chief executive of the National Cyber Security Centre, called Prince's initial post on social media \"grotesquely irresponsible\".",
+   "marks": [
+    {
+     "x": 214.171875,
+     "y": 84,
+     "w": 92.75,
+     "h": 19
+    },
+    {
+     "x": 12,
+     "y": 108,
+     "w": 102.828125,
+     "h": 19
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "ai-factory-line-web",
+  "private": true,
+  "type": "module",
+  "scripts": { "dev": "vite --port 54360 --strictPort" },
+  "dependencies": { "three": "0.180.0" },
+  "devDependencies": { "vite": "6.3.5" }
+}

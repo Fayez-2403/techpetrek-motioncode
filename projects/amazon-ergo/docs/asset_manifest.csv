@@ -1,0 +1,10 @@
+chapter,asset,post_url,creator,file_path,start,end,rights,credit,screenshot,verified_label
+hook,"Chess game Ergo wrote (31-word prompt), our recorded play",https://www.aboutamazon.com/amazon-ergo,Amazon FMR (file written by Ergo),assets/originals/demos/00_chess.html,,,"news-commentary: the launch page's own demo file, run unchanged, credited",the actual file Ergo wrote · Amazon's launch page,web/public/seq/chess/0000.jpg,real demo
+demos,"Black-hole ray tracer Ergo wrote (24 words), slider fly-in",https://www.aboutamazon.com/amazon-ergo,Amazon FMR,assets/originals/demos/01_blackhole.html,,,news-commentary,same,web/public/seq/blackhole/0000.jpg,real demo
+demos,"Fourier sketch Ergo wrote (42 words), our drawn star",https://www.aboutamazon.com/amazon-ergo,Amazon FMR,assets/originals/demos/02_fourier.html,,,news-commentary,same,web/public/seq/fourier/0000.jpg,real demo
+numbers,"Launch page section captures (architecture, Bedrock banner, licence, stats, the 4 ways)",https://www.aboutamazon.com/amazon-ergo,Amazon,assets/screenshots/,,,news-commentary: page captures with credit,aboutamazon.com/amazon-ergo · 1 Dec 2026,,real page capture; rings from DOM boxes
+all,Exact prompts + numbers (article text),https://www.aboutamazon.com/amazon-ergo,Amazon,assets/originals/page/page.txt,,,facts,,,quoted
+all,"The studio, tiles, flips, rings, CTA cards (our build)",,ours,web/src/main.js,,,owned,,,our illustration
+cta,Tech pe Trek logo,,channel owner,web/public/brand/techpe-trek.jpg,,,owned,,,owned
+all,Liam voice (ElevenLabs),,ElevenLabs Liam via the channel owner's account,audio/vo/,,,licensed: ElevenLabs terms,ElevenLabs,,STT-checked (Scribe)
+all,Score + SFX (original numpy synthesis),,"scripts/audio/score.py, car_score.py",audio/,,,owned,,,original

@@ -1,0 +1,20 @@
+ChatGPT aur Codex se AAA-style game? 🎮 Ye 10 GitHub repos milke ek poora game studio banate hain.
+
+01 GameFactory-3A: requirement → game (Unity, Unreal, Godot, three.js)
+02 Unity MCP · 03 Godot AI · 04 Unreal MCP (experimental): agent editor chalata hai
+05 Scenario Agent Skills: textures, skyboxes, 3D models
+06 Terrain3D: Godot terrains up to 65.5 × 65.5 km
+07 Jolt Physics: Horizon Forbidden West aur Death Stranding 2 wala engine
+08 ozz-animation: skeleton, blending, foot IK
+09 Recast Navigation: navmesh + crowd
+10 meshoptimizer: gltfpack ne hamare models 46% chhote kiye
+
+Comment "GAME" aur saare 10 links DM mein aa jayenge 📩
+
+Jo reel mein sach mein chala: Jolt (official WASM) ke crates, Recast (community WASM port) ka navmesh aur crowd, ozz-animation ke live samples, aur hamare 4 models pe asli gltfpack run (8.47 → 4.62 MB, sirf geometry). Island, screens aur beams hamari illustration hain.
+Screens pe: 3AGameFactory ki recorded gameplay (unke README se), Unity MCP aur Godot AI ke apne demos, Unreal MCP ka README.
+Post ka apna note: setup, testing aur polish ab bhi lagta hai, aur optional AI services ka paisa lag sakta hai.
+
+List: @heyrimsha · 3D models: Scenario (CC BY 4.0) · Repos ke credits unke authors ko.
+
+#gamedev #github #opensource #indiegame #unity #godot #unrealengine #threejs #aitools #techpetrek

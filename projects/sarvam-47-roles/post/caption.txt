@@ -1,0 +1,20 @@
+India ki leading AI company mein khule 47 roles! 🚨 Sarvam AI, India ki apni AI company, aur sirf coders nahi: Motion Designer aur Technical Writer bhi chahiye. 🎬✍️
+
+Sarvam ka apna careers page, 7 Dec 2026:
+🚉 47 Open Positions, aur unmein se 22 engineering teams ke bahar
+🛠️ Engineering 14: backend, frontend, API platform, ML Ops, data scientists, staff engineers
+⚙️ Infrastructure 5 (inference + kernels performance engineers, SRE - HPC) · Security 5 (DevSecOps se GRC tak)
+📣 Bahar wale 22: Marketing 7 · Sales/GTM 6 · Partnership 3 · Product 2 · Business & HR 4
+📍 Bengaluru 35 · Delhi 9 · Mumbai 3 (har role ki main city)
+🏢 Sab Full Time, sab On-Site. Remote nahi.
+🎞️ Motion Designer posting: "3+ years in motion design", ek reel, aur "We will notice your easing curves."
+
+💬 Comment karo SARVAM: saare 47 roles ki list + apply links DM mein aa jayenge.
+➕ Follow karo Tech पे Trek
+
+Credits:
+• Roles, departments, cities: sarvam.ai/careers + jobs.ashbyhq.com/sarvam, as of 7 Dec 2026. List roz badalti hai, apply se pehle check karo
+• Kisi posting pe pay published nahi hai. Tech pe Trek, Sarvam AI se affiliated nahi hai
+• Departure board, station, score: code mein banaya (Three.js + numpy). Voice: ElevenLabs
+
+#SarvamAI #AIJobs #Hiring #TechJobs #Bengaluru #MotionDesign #TechnicalWriter #CareersInAI #TechPeTrek #Hinglish

@@ -1,0 +1,16 @@
+chapter,asset,post_url,creator,file_path,start,end,rights,credit,screenshot,verified_label
+hook,fictional resume (Kabir Rao),,ours,src/components/Resume.tsx,0,2.4,owned,,,illustrative
+hook,MengTo/Skills GitHub page grab,https://github.com/MengTo/Skills,MengTo,public/receipts/mengto_skills.png,5.62,9.0,"public page screen grab, credited",MengTo/Skills (MIT),yes,real
+hook,magicui.design homepage grab,https://magicui.design/,Magic UI,public/receipts/magicui.png,5.92,9.0,"public page screen grab, credited",Magic UI,yes,real
+hook,ui.aceternity.com homepage grab,https://ui.aceternity.com/,Aceternity UI,public/receipts/aceternity.png,6.19,9.0,"public page screen grab, credited",Aceternity UI,yes,real
+all,AI-slop before pages x7,,ours,out/sites/slop_niche_*.mp4,,,owned,,,our example (labelled in the address bar)
+folio,folio demo site capture,,ours (built with the credited tools),out/sites/folio.mp4,9.25,15.5,owned; inner pictures CC0/PD per sites/src/sites/folio/ASSETS.md,see docs/credits.md,,"demo site, fictional brand (address bar)"
+relay,relay demo site capture,,ours (built with the credited tools),out/sites/relay.mp4,15.5,23.5,owned; inner pictures CC0/PD per sites/src/sites/relay/ASSETS.md,see docs/credits.md,,"demo site, fictional brand (address bar)"
+ink,ink demo site capture,,ours (built with the credited tools),out/sites/ink.mp4,23.5,30.0,owned; inner pictures CC0/PD per sites/src/sites/ink/ASSETS.md,see docs/credits.md,,"demo site, fictional brand (address bar)"
+haveli,haveli demo site capture,,ours (built with the credited tools),out/sites/haveli.mp4,30.0,36.5,owned; inner pictures CC0/PD per sites/src/sites/haveli/ASSETS.md,see docs/credits.md,,"demo site, fictional brand (address bar)"
+barish,barish demo site capture,,ours (built with the credited tools),out/sites/barish.mp4,36.5,43.75,owned; inner pictures CC0/PD per sites/src/sites/barish/ASSETS.md,see docs/credits.md,,"demo site, fictional brand (address bar)"
+ride,ride demo site capture,,ours (built with the credited tools),out/sites/ride.mp4,43.75,49.5,owned; inner pictures CC0/PD per sites/src/sites/ride/ASSETS.md,see docs/credits.md,,"demo site, fictional brand (address bar)"
+chai,chai demo site capture,,ours (built with the credited tools),out/sites/chai.mp4,49.5,54.25,owned; inner pictures CC0/PD per sites/src/sites/chai/ASSETS.md,see docs/credits.md,,"demo site, fictional brand (address bar)"
+cta,Tech pe Trek avatar,,channel owner,public/brand/techpe-trek.jpg,54.25,61.75,owned,,,
+all,Liam voice,,ElevenLabs (owner account),public/audio/vo_reel.wav,0,61.75,ElevenLabs terms,,,
+all,score + sfx,,ours,public/audio/mix_reel.wav,0,61.75,owned (synthesized),,,

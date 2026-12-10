@@ -1,0 +1,504 @@
+{
+ "_doc": "Cue sheet for scripts/audio/score.py (resume7-sites). Every hit keyed to a spoken word. silence {until: word} carves the bed up to that word (the dry open before the first rip). SFX kinds added for this reel: rip slam marker pop pluck flutter keytap.",
+ "energy": {
+  "hook": {
+   "pad": 0.5,
+   "bass": 0.9,
+   "arp": 0.3,
+   "kick": 1,
+   "hat": 0.6,
+   "clap": 0.6,
+   "drone": 0.4,
+   "dhol": 0
+  },
+  "folio": {
+   "pad": 0.6,
+   "bass": 0.8,
+   "arp": 0.55,
+   "kick": 1,
+   "hat": 1,
+   "clap": 0.5,
+   "drone": 0.2,
+   "dhol": 0
+  },
+  "relay": {
+   "pad": 0.6,
+   "bass": 0.8,
+   "arp": 0.55,
+   "kick": 1,
+   "hat": 1,
+   "clap": 0.5,
+   "drone": 0.2,
+   "dhol": 0
+  },
+  "ink": {
+   "pad": 0.6,
+   "bass": 0.8,
+   "arp": 0.55,
+   "kick": 1,
+   "hat": 1,
+   "clap": 0.5,
+   "drone": 0.2,
+   "dhol": 0
+  },
+  "haveli": {
+   "pad": 0.6,
+   "bass": 0.8,
+   "arp": 0.55,
+   "kick": 1,
+   "hat": 1,
+   "clap": 0.5,
+   "drone": 0.2,
+   "dhol": 0
+  },
+  "barish": {
+   "pad": 0.6,
+   "bass": 0.8,
+   "arp": 0.55,
+   "kick": 1,
+   "hat": 1,
+   "clap": 0.5,
+   "drone": 0.2,
+   "dhol": 0
+  },
+  "ride": {
+   "pad": 0.6,
+   "bass": 0.8,
+   "arp": 0.55,
+   "kick": 1,
+   "hat": 1,
+   "clap": 0.5,
+   "drone": 0.2,
+   "dhol": 0
+  },
+  "chai": {
+   "pad": 0.6,
+   "bass": 0.8,
+   "arp": 0.55,
+   "kick": 1,
+   "hat": 1,
+   "clap": 0.5,
+   "drone": 0.2,
+   "dhol": 0
+  },
+  "cta": {
+   "pad": 0.7,
+   "bass": 0.5,
+   "arp": 0.4,
+   "kick": 0.6,
+   "hat": 0.4,
+   "clap": 0,
+   "drone": 0.2,
+   "dhol": 0,
+   "maj": 1
+  }
+ },
+ "scenes": {
+  "hook": [
+   {
+    "s": 0,
+    "kind": "silence",
+    "until": "Banao"
+   },
+   {
+    "s": 0,
+    "kind": "paper",
+    "gain": 0.6
+   },
+   {
+    "w": "ghum",
+    "kind": "paper",
+    "gain": 0.45
+   },
+   {
+    "w": "ho",
+    "offset": -0.05,
+    "kind": "marker",
+    "len": 0.34,
+    "gain": 0.5
+   },
+   {
+    "w": "Banao",
+    "kind": "rip",
+    "gain": 0.95
+   },
+   {
+    "w": "Banao",
+    "kind": "subImpact",
+    "gain": 0.7
+   },
+   {
+    "w": "blog",
+    "offset": -0.12,
+    "kind": "whoosh",
+    "len": 0.3,
+    "gain": 0.5
+   },
+   {
+    "w": "website",
+    "offset": -0.12,
+    "kind": "whoosh",
+    "len": 0.3,
+    "gain": 0.5
+   },
+   {
+    "w": "aur",
+    "nth": 1,
+    "kind": "flutter",
+    "len": 0.5,
+    "gain": 0.55
+   },
+   {
+    "w": "GitHub",
+    "kind": "slam",
+    "gain": 0.7
+   },
+   {
+    "w": "tools",
+    "kind": "slam",
+    "gain": 0.6
+   },
+   {
+    "w": "ke",
+    "kind": "slam",
+    "gain": 0.6
+   },
+   {
+    "w": "Woh",
+    "kind": "slam",
+    "gain": 0.6
+   },
+   {
+    "w": "bhi",
+    "kind": "slam",
+    "gain": 0.6
+   },
+   {
+    "w": "zero",
+    "kind": "slam",
+    "gain": 0.75
+   },
+   {
+    "w": "slop",
+    "offset": -0.05,
+    "kind": "marker",
+    "len": 0.3,
+    "gain": 0.7
+   },
+   {
+    "w": "slop",
+    "offset": 0.3,
+    "kind": "whoosh",
+    "len": 0.5,
+    "gain": 0.35
+   }
+  ],
+  "folio": [
+   {
+    "w": "Aceternity",
+    "offset": -0.2,
+    "kind": "silence",
+    "len": 0.18
+   },
+   {
+    "w": "Aceternity",
+    "kind": "rip",
+    "gain": 0.85
+   },
+   {
+    "w": "Aceternity",
+    "kind": "pluck",
+    "pitch": 1.0,
+    "gain": 0.55
+   },
+   {
+    "w": "Aceternity",
+    "offset": 0.03,
+    "kind": "impact",
+    "gain": 0.35
+   },
+   {
+    "w": "scroll",
+    "kind": "whoosh",
+    "len": 0.4,
+    "gain": 0.3
+   },
+   {
+    "w": "seedhi",
+    "kind": "magLock",
+    "gain": 0.35
+   }
+  ],
+  "relay": [
+   {
+    "s": 0,
+    "kind": "slam",
+    "gain": 0.7
+   },
+   {
+    "w": "Magic",
+    "kind": "rip",
+    "gain": 0.85
+   },
+   {
+    "w": "Magic",
+    "kind": "pluck",
+    "pitch": 1.189,
+    "gain": 0.55
+   },
+   {
+    "w": "Magic",
+    "offset": 0.03,
+    "kind": "impact",
+    "gain": 0.35
+   },
+   {
+    "w": "terminal",
+    "kind": "typing",
+    "len": 1.2,
+    "gain": 0.35
+   },
+   {
+    "w": "beams",
+    "kind": "dataBurst",
+    "len": 1.0,
+    "gain": 0.3
+   }
+  ],
+  "ink": [
+   {
+    "s": 0,
+    "kind": "slam",
+    "gain": 0.7
+   },
+   {
+    "w": "Meng",
+    "kind": "rip",
+    "gain": 0.85
+   },
+   {
+    "w": "Meng",
+    "kind": "pluck",
+    "pitch": 1.335,
+    "gain": 0.55
+   },
+   {
+    "w": "Meng",
+    "offset": 0.03,
+    "kind": "impact",
+    "gain": 0.35
+   },
+   {
+    "w": "ink",
+    "kind": "shimmer",
+    "len": 1.2,
+    "gain": 0.4
+   }
+  ],
+  "haveli": [
+   {
+    "s": 0,
+    "kind": "slam",
+    "gain": 0.7
+   },
+   {
+    "w": "usi",
+    "kind": "rip",
+    "gain": 0.85
+   },
+   {
+    "w": "usi",
+    "kind": "pluck",
+    "pitch": 1.498,
+    "gain": 0.55
+   },
+   {
+    "w": "usi",
+    "offset": 0.03,
+    "kind": "impact",
+    "gain": 0.35
+   },
+   {
+    "w": "ledger",
+    "kind": "mechClick",
+    "gain": 0.4
+   }
+  ],
+  "barish": [
+   {
+    "s": 0,
+    "kind": "slam",
+    "gain": 0.7
+   },
+   {
+    "w": "Ye",
+    "offset": -0.2,
+    "kind": "silence",
+    "len": 0.18
+   },
+   {
+    "w": "Ye",
+    "kind": "rip",
+    "gain": 0.85
+   },
+   {
+    "w": "Ye",
+    "kind": "pluck",
+    "pitch": 1.782,
+    "gain": 0.55
+   },
+   {
+    "w": "Ye",
+    "offset": 0.03,
+    "kind": "impact",
+    "gain": 0.35
+   },
+   {
+    "w": "Ye",
+    "kind": "subImpact",
+    "gain": 0.45
+   },
+   {
+    "w": "boondein",
+    "kind": "glass",
+    "pitch": 1.5,
+    "gain": 0.35
+   },
+   {
+    "w": "gir",
+    "kind": "glass",
+    "pitch": 1.2,
+    "gain": 0.3
+   }
+  ],
+  "ride": [
+   {
+    "s": 0,
+    "kind": "slam",
+    "gain": 0.7
+   },
+   {
+    "w": "endless",
+    "kind": "rip",
+    "gain": 0.85
+   },
+   {
+    "w": "endless",
+    "kind": "pluck",
+    "pitch": 2.0,
+    "gain": 0.55
+   },
+   {
+    "w": "endless",
+    "offset": 0.03,
+    "kind": "impact",
+    "gain": 0.35
+   },
+   {
+    "w": "fisheye",
+    "kind": "whoosh",
+    "len": 0.6,
+    "gain": 0.4
+   }
+  ],
+  "chai": [
+   {
+    "s": 0,
+    "kind": "slam",
+    "gain": 0.7
+   },
+   {
+    "w": "particles",
+    "kind": "rip",
+    "gain": 0.85
+   },
+   {
+    "w": "particles",
+    "kind": "pluck",
+    "pitch": 2.378,
+    "gain": 0.55
+   },
+   {
+    "w": "particles",
+    "offset": 0.03,
+    "kind": "impact",
+    "gain": 0.35
+   },
+   {
+    "w": "bhaap",
+    "kind": "shimmer",
+    "len": 1.0,
+    "gain": 0.4
+   }
+  ],
+  "cta": [
+   {
+    "s": 0,
+    "kind": "whoosh",
+    "len": 0.4,
+    "gain": 0.4
+   },
+   {
+    "w": "SITES",
+    "offset": -0.12,
+    "kind": "keytap",
+    "gain": 0.55
+   },
+   {
+    "w": "SITES",
+    "offset": -0.05,
+    "kind": "keytap",
+    "gain": 0.55
+   },
+   {
+    "w": "SITES",
+    "offset": 0.03,
+    "kind": "keytap",
+    "gain": 0.55
+   },
+   {
+    "w": "SITES",
+    "offset": 0.08,
+    "kind": "keytap",
+    "gain": 0.55
+   },
+   {
+    "w": "SITES",
+    "offset": 0.17,
+    "kind": "keytap",
+    "gain": 0.55
+   },
+   {
+    "w": "SITES",
+    "offset": 0.5,
+    "kind": "whoosh",
+    "len": 0.3,
+    "gain": 0.4
+   },
+   {
+    "w": "bhej",
+    "offset": -0.12,
+    "kind": "pop",
+    "gain": 0.6
+   },
+   {
+    "w": "karo",
+    "nth": 1,
+    "offset": 0.05,
+    "kind": "mechClick",
+    "gain": 0.5
+   },
+   {
+    "w": "Trek",
+    "offset": 0.1,
+    "kind": "silence",
+    "len": 1.3
+   },
+   {
+    "w": "Trek",
+    "kind": "resolve",
+    "gain": 0.6
+   }
+  ]
+ }
+}

@@ -1,0 +1,16 @@
+Ek tweet, 31 million followers, aur sab tak pahunchne mein 5 minute! 😳 Ye Twitter ke engineers ka asli case hai.
+
+Feed banane ke do gharane, aur aaj mehfil mein gaa ke muqabla 🎶 (poori qawwali, upar diagram ke saath)
+
+🧡 Bhejo party = PUSH (fan-out on write): post aate hi har inbox mein copy. Padhna fast, likhna mehnga.
+💚 Maango party = PULL (fan-out on read): feed khule tab sabse maango. Likhna sasta, padhna slow.
+⭐ Superstar aaya toh push thak gaya. 500 logon ko follow karne wala aaya toh pull ghoomta reh gaya.
+⚖️ Faisla: milan! Aam log = push, superstar = pull, aur feed khulte hi dono merge. Twitter ka plan bhi yahi tha.
+
+Usool: gharana nahi, trade-off chuno!
+
+Comment FEED 👉 poora feed design DM mein 📩
+
+Real screens: High Scalability (summary of Twitter's "Timelines at Scale" talk by Raffi Krikorian, 2012-13): 31 million followers / up to 5 minutes; 300K QPS reads vs 6000 writes per second; the plan to merge high-follower timelines at read time. Captured 28 Nov 2026. Original qawwali song made with ElevenLabs Music. Mehfil, qawwal aur superstar fictional hain; Instagram/X aaj apni feed kaise banate hain, hum nahi bata rahe.
+
+#systemdesign #backend #newsfeed #fanout #twitter #interviewprep #techpetrek #hinglish #qawwali #animation

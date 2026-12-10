@@ -1,0 +1,284 @@
+{
+  "params": {
+    "_note": "FICTIONAL demo board. Connector and component envelopes are OUR simplified boxes; replace them with your parts' datasheet dimensions before printing. Educational prototype, not a certified product enclosure.",
+    "rev": "v2",
+    "board": {
+      "w": 80.0,
+      "d": 55.0,
+      "t": 1.6,
+      "hole_inset": 3.5,
+      "hole_d": 3.2
+    },
+    "wall": 2.4,
+    "floor": 2.0,
+    "lid_t": 2.0,
+    "corner_r": 3.0,
+    "board_gap": 1.0,
+    "standoff_h": 6.0,
+    "standoff_od": 6.5,
+    "insert_hole_d": 4.0,
+    "comp_h": 12.0,
+    "top_clear": 2.0,
+    "lip_h": 3.0,
+    "lip_t": 1.2,
+    "lip_clear": 0.2,
+    "cut_clear": 0.5,
+    "components": [
+      {
+        "id": "usb_c",
+        "kind": "connector",
+        "x": 0.0,
+        "y": 27.5,
+        "w": 7.4,
+        "d": 9.0,
+        "h": 3.3,
+        "overhang": 1.0,
+        "wall": "-x"
+      },
+      {
+        "id": "jack_3p5",
+        "kind": "connector",
+        "x": 80.0,
+        "y": 20.0,
+        "w": 12.0,
+        "d": 6.0,
+        "h": 6.0,
+        "overhang": 1.0,
+        "wall": "+x",
+        "round_cut_d": 6.0
+      },
+      {
+        "id": "led",
+        "kind": "led",
+        "x": 70.0,
+        "y": 45.0,
+        "dia": 3.0,
+        "h": 5.0,
+        "lid_hole_d": 3.4
+      },
+      {
+        "id": "button",
+        "kind": "button",
+        "x": 70.0,
+        "y": 12.0,
+        "w": 6.0,
+        "d": 6.0,
+        "h": 9.5,
+        "cap_d": 4.0,
+        "lid_hole_d": 5.0
+      },
+      {
+        "id": "header",
+        "kind": "block",
+        "x": 30.0,
+        "y": 49.0,
+        "w": 25.4,
+        "d": 2.5,
+        "h": 8.5
+      }
+    ],
+    "vents": {
+      "n": 7,
+      "slot_w": 2.0,
+      "slot_l": 22.0,
+      "pitch": 4.5,
+      "cx": 32.0,
+      "cy": 22.0
+    },
+    "explode": 26.0,
+    "_change": "v2 (our design change, no physical test done): board grows to 80 x 55 for a sensor header, a 3.5 mm audio jack on the +x wall, 7 vent slots in the lid, wall 2.0 -> 2.4 mm and standoffs 5 -> 6 mm."
+  },
+  "derived": {
+    "outer_mm": [
+      86.8,
+      61.8,
+      25.6
+    ],
+    "interior_mm": [
+      82.0,
+      57.0,
+      21.6
+    ],
+    "base_h": 23.6,
+    "board_top_z": 9.6,
+    "holes": [
+      [
+        3.5,
+        3.5
+      ],
+      [
+        3.5,
+        51.5
+      ],
+      [
+        76.5,
+        3.5
+      ],
+      [
+        76.5,
+        51.5
+      ]
+    ],
+    "cuts": [
+      {
+        "id": "usb_c",
+        "wall": "-x",
+        "body_mm": [
+          9.0,
+          3.3
+        ],
+        "cut_mm": [
+          10.0,
+          4.3
+        ],
+        "clearance_per_side": 0.5
+      },
+      {
+        "id": "jack_3p5",
+        "wall": "+x",
+        "body_mm": [
+          6.0
+        ],
+        "cut_mm": [
+          7.0
+        ],
+        "clearance_per_side": 0.5
+      }
+    ]
+  },
+  "parts": {
+    "base": {
+      "status": "NoError",
+      "watertight": true,
+      "genus": 2,
+      "volume_mm3": 25800.2,
+      "bbox_mm": [
+        86.8,
+        61.8,
+        23.6
+      ]
+    },
+    "lid": {
+      "status": "NoError",
+      "watertight": true,
+      "genus": 9,
+      "volume_mm3": 11029.0,
+      "bbox_mm": [
+        86.8,
+        61.8,
+        5.0
+      ]
+    },
+    "board": {
+      "status": "NoError",
+      "watertight": true,
+      "genus": 4,
+      "volume_mm3": 6988.6,
+      "bbox_mm": [
+        80.0,
+        55.0,
+        1.6
+      ]
+    },
+    "usb_c": {
+      "status": "NoError",
+      "watertight": true,
+      "genus": 0,
+      "volume_mm3": 219.8,
+      "bbox_mm": [
+        7.4,
+        9.0,
+        3.3
+      ]
+    },
+    "jack_3p5": {
+      "status": "NoError",
+      "watertight": true,
+      "genus": 0,
+      "volume_mm3": 432.0,
+      "bbox_mm": [
+        12.0,
+        6.0,
+        6.0
+      ]
+    },
+    "led": {
+      "status": "NoError",
+      "watertight": true,
+      "genus": 0,
+      "volume_mm3": 35.3,
+      "bbox_mm": [
+        3.0,
+        3.0,
+        5.0
+      ]
+    },
+    "button": {
+      "status": "NoError",
+      "watertight": true,
+      "genus": 0,
+      "volume_mm3": 436.1,
+      "bbox_mm": [
+        6.0,
+        6.0,
+        17.0
+      ]
+    },
+    "header": {
+      "status": "NoError",
+      "watertight": true,
+      "genus": 0,
+      "volume_mm3": 539.8,
+      "bbox_mm": [
+        25.4,
+        2.5,
+        8.5
+      ]
+    }
+  },
+  "checks": {
+    "interference_pairs": [],
+    "clear_paths": {
+      "usb_c": 0.0,
+      "jack_3p5": 0.0,
+      "led": 0.0,
+      "button": 0.0
+    },
+    "clear_paths_ok": true,
+    "wall_measured": {
+      "x_walls": [
+        2.4,
+        2.4
+      ],
+      "y_walls": [
+        2.4,
+        2.4
+      ]
+    },
+    "wall_ok": true,
+    "board_hole_centres": [
+      [
+        3.5,
+        3.5
+      ],
+      [
+        3.5,
+        51.5
+      ],
+      [
+        76.5,
+        3.5
+      ],
+      [
+        76.5,
+        51.5
+      ]
+    ],
+    "holes_on_standoffs": true,
+    "lid_lip_gap": 0.2,
+    "lid_rests_on_walls": true,
+    "all_manifold": true,
+    "print_volume_cm3": 36.83,
+    "all_pass": true
+  }
+}

@@ -1,0 +1,442 @@
+{
+ "p1": {
+  "words": [
+   {
+    "w": "Amazon's",
+    "start": 0.0,
+    "end": 0.511
+   },
+   {
+    "w": "new",
+    "start": 0.58,
+    "end": 0.743
+   },
+   {
+    "w": "open",
+    "start": 0.824,
+    "end": 1.08
+   },
+   {
+    "w": "model",
+    "start": 1.138,
+    "end": 1.533
+   },
+   {
+    "w": "Ergo",
+    "start": 1.591,
+    "end": 2.067
+   },
+   {
+    "w": "One",
+    "start": 2.415,
+    "end": 2.601
+   },
+   {
+    "w": "prompt",
+    "start": 2.635,
+    "end": 3.1
+   },
+   {
+    "w": "thirty-one",
+    "start": 3.262,
+    "end": 3.727
+   },
+   {
+    "w": "words",
+    "start": 3.773,
+    "end": 4.133
+   },
+   {
+    "w": "and",
+    "start": 4.296,
+    "end": 4.435
+   },
+   {
+    "w": "it",
+    "start": 4.481,
+    "end": 4.551
+   },
+   {
+    "w": "built",
+    "start": 4.609,
+    "end": 4.83
+   },
+   {
+    "w": "a",
+    "start": 4.888,
+    "end": 4.946
+   },
+   {
+    "w": "full",
+    "start": 5.05,
+    "end": 5.294
+   },
+   {
+    "w": "chess",
+    "start": 5.352,
+    "end": 5.596
+   },
+   {
+    "w": "game",
+    "start": 5.642,
+    "end": 5.968
+   },
+   {
+    "w": "No",
+    "start": 6.223,
+    "end": 6.397
+   },
+   {
+    "w": "human",
+    "start": 6.455,
+    "end": 6.711
+   },
+   {
+    "w": "input",
+    "start": 6.757,
+    "end": 7.338
+   }
+  ],
+  "dur": 7.338
+ },
+ "p2": {
+  "words": [
+   {
+    "w": "One",
+    "start": 0.0,
+    "end": 0.163
+   },
+   {
+    "w": "point",
+    "start": 0.221,
+    "end": 0.488
+   },
+   {
+    "w": "one",
+    "start": 0.546,
+    "end": 0.731
+   },
+   {
+    "w": "trillion",
+    "start": 0.766,
+    "end": 1.115
+   },
+   {
+    "w": "parameters",
+    "start": 1.173,
+    "end": 1.776
+   },
+   {
+    "w": "only",
+    "start": 1.939,
+    "end": 2.148
+   },
+   {
+    "w": "fifty-five",
+    "start": 2.206,
+    "end": 2.786
+   },
+   {
+    "w": "billion",
+    "start": 2.844,
+    "end": 3.146
+   },
+   {
+    "w": "active",
+    "start": 3.204,
+    "end": 3.622
+   },
+   {
+    "w": "Over",
+    "start": 3.971,
+    "end": 4.214
+   },
+   {
+    "w": "four",
+    "start": 4.272,
+    "end": 4.505
+   },
+   {
+    "w": "hundred",
+    "start": 4.563,
+    "end": 4.795
+   },
+   {
+    "w": "tokens",
+    "start": 4.83,
+    "end": 5.155
+   },
+   {
+    "w": "a",
+    "start": 5.19,
+    "end": 5.224
+   },
+   {
+    "w": "second",
+    "start": 5.283,
+    "end": 5.677
+   },
+   {
+    "w": "Free",
+    "start": 6.316,
+    "end": 6.56
+   },
+   {
+    "w": "weights",
+    "start": 6.606,
+    "end": 7.105
+   },
+   {
+    "w": "And",
+    "start": 7.291,
+    "end": 7.442
+   },
+   {
+    "w": "number",
+    "start": 7.546,
+    "end": 7.825
+   },
+   {
+    "w": "one",
+    "start": 7.906,
+    "end": 8.104
+   },
+   {
+    "w": "among",
+    "start": 8.139,
+    "end": 8.348
+   },
+   {
+    "w": "U.S",
+    "start": 8.452,
+    "end": 8.847
+   },
+   {
+    "w": "open-weights",
+    "start": 8.893,
+    "end": 9.427
+   },
+   {
+    "w": "models",
+    "start": 9.485,
+    "end": 9.764
+   },
+   {
+    "w": "for",
+    "start": 9.81,
+    "end": 9.903
+   },
+   {
+    "w": "coding",
+    "start": 9.95,
+    "end": 10.588
+   }
+  ],
+  "dur": 10.588
+ },
+ "p3": {
+  "words": [
+   {
+    "w": "Four",
+    "start": 0.0,
+    "end": 0.255
+   },
+   {
+    "w": "ways",
+    "start": 0.302,
+    "end": 0.499
+   },
+   {
+    "w": "to",
+    "start": 0.557,
+    "end": 0.615
+   },
+   {
+    "w": "use",
+    "start": 0.685,
+    "end": 0.848
+   },
+   {
+    "w": "it",
+    "start": 0.894,
+    "end": 1.138
+   },
+   {
+    "w": "the",
+    "start": 1.776,
+    "end": 1.881
+   },
+   {
+    "w": "Bedrock",
+    "start": 1.927,
+    "end": 2.276
+   },
+   {
+    "w": "API",
+    "start": 2.334,
+    "end": 2.879
+   },
+   {
+    "w": "open",
+    "start": 3.065,
+    "end": 3.286
+   },
+   {
+    "w": "weights",
+    "start": 3.344,
+    "end": 3.576
+   },
+   {
+    "w": "on",
+    "start": 3.622,
+    "end": 3.692
+   },
+   {
+    "w": "your",
+    "start": 3.727,
+    "end": 3.831
+   },
+   {
+    "w": "own",
+    "start": 3.889,
+    "end": 4.04
+   },
+   {
+    "w": "servers",
+    "start": 4.098,
+    "end": 4.644
+   },
+   {
+    "w": "inside",
+    "start": 4.807,
+    "end": 5.19
+   },
+   {
+    "w": "Claude",
+    "start": 5.236,
+    "end": 5.526
+   },
+   {
+    "w": "Code",
+    "start": 5.561,
+    "end": 5.84
+   },
+   {
+    "w": "or",
+    "start": 5.886,
+    "end": 5.979
+   },
+   {
+    "w": "Keero",
+    "start": 6.049,
+    "end": 6.571
+   },
+   {
+    "w": "or",
+    "start": 6.861,
+    "end": 6.978
+   },
+   {
+    "w": "fine-tune",
+    "start": 7.047,
+    "end": 7.477
+   },
+   {
+    "w": "it",
+    "start": 7.5,
+    "end": 7.558
+   },
+   {
+    "w": "on",
+    "start": 7.605,
+    "end": 7.686
+   },
+   {
+    "w": "SageMaker",
+    "start": 7.755,
+    "end": 8.591
+   }
+  ],
+  "dur": 8.591
+ },
+ "p4": {
+  "words": [
+   {
+    "w": "Follow",
+    "start": 0.0,
+    "end": 0.406
+   },
+   {
+    "w": "Tech",
+    "start": 0.511,
+    "end": 0.743
+   },
+   {
+    "w": "pay",
+    "start": 0.789,
+    "end": 0.94
+   },
+   {
+    "w": "Trek",
+    "start": 0.998,
+    "end": 1.196
+   },
+   {
+    "w": "for",
+    "start": 1.254,
+    "end": 1.358
+   },
+   {
+    "w": "daily",
+    "start": 1.416,
+    "end": 1.66
+   },
+   {
+    "w": "AI",
+    "start": 1.718,
+    "end": 1.974
+   },
+   {
+    "w": "drops",
+    "start": 2.032,
+    "end": 2.415
+   },
+   {
+    "w": "and",
+    "start": 2.485,
+    "end": 2.624
+   },
+   {
+    "w": "comment",
+    "start": 2.682,
+    "end": 3.03
+   },
+   {
+    "w": "ERGO",
+    "start": 3.111,
+    "end": 3.471
+   },
+   {
+    "w": "for",
+    "start": 3.529,
+    "end": 3.622
+   },
+   {
+    "w": "the",
+    "start": 3.657,
+    "end": 3.727
+   },
+   {
+    "w": "setup",
+    "start": 3.762,
+    "end": 3.994
+   },
+   {
+    "w": "guide",
+    "start": 4.052,
+    "end": 4.598
+   }
+  ],
+  "dur": 4.598
+ }
+}

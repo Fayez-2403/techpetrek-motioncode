@@ -1,0 +1,87 @@
+{
+ "_doc": "scene id -> [on-screen label, fact ids from docs/factcheck.md]; read by scripts/export_kit.py",
+ "hook": [
+  "LinkedIn rank board: #2 AI Engineer",
+  "F1"
+ ],
+ "chat": [
+  "ChatGPT start page, typed prompt",
+  "-"
+ ],
+ "nahi": [
+  "@undefinedKi 9-concepts grid",
+  "F3"
+ ],
+ "company": [
+  "AI assistant system: documents / customer question / actions",
+  "illustration"
+ ],
+ "who": [
+  "?",
+  "-"
+ ],
+ "aieng": [
+  "AI ENGINEER + LinkedIn definition",
+  "F2"
+ ],
+ "layers": [
+  "Knowledge / Action / Reliability",
+  "F3"
+ ],
+ "knowledge": [
+  "Context engineering · Embeddings · RAG",
+  "F3, F5, F6, F7"
+ ],
+ "action": [
+  "Tool calling · MCP · AI Agents",
+  "F3, F8, F9, F10"
+ ],
+ "reliability": [
+  "Guardrails · Evals · Observability",
+  "F3, F11, F12, F13"
+ ],
+ "demo": [
+  "DEMO / PRODUCT brackets + quote",
+  "F4"
+ ],
+ "fresher": [
+  "Fresher / College graduate / Software developer",
+  "-"
+ ],
+ "where": [
+  "? ? ?",
+  "-"
+ ],
+ "stack": [
+  "Python · LLM APIs · RAG · AI Agents · Deployment",
+  "F14"
+ ],
+ "six": [
+  "Month 1-6 path",
+  "F15"
+ ],
+ "roadmap": [
+  "@_avichawla roadmap + 6-month title",
+  "F14, F15"
+ ],
+ "steps": [
+  "Our 6-month grouping",
+  "F14, F15, F16"
+ ],
+ "pdf": [
+  "PDF cover",
+  "F16"
+ ],
+ "comment": [
+  "Comment ENGINEER",
+  "F16"
+ ],
+ "share": [
+  "share to a developer",
+  "-"
+ ],
+ "follow": [
+  "Tech पे Trek, @techpetrek, tagline",
+  "-"
+ ]
+}

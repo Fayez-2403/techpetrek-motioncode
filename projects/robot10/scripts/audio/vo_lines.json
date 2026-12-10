@@ -1,0 +1,104 @@
+{
+ "note": "Robot kholo v1 (2026-12-09). Liam (eleven_turbo_v2_5, hi, speed 1.2, seed 5). Devanagari for the voice, English words in English, repo names spelled for the ear. 'roman' = caption, token for token with 'text'. Claims: docs/factcheck.md.",
+ "lines": [
+  {
+   "id": "hook",
+   "gap": 0.2,
+   "facts": "F1-F12",
+   "text": "इस robot को खोलो… इसके हर part के पीछे एक free GitHub repo है, पूरे दस।",
+   "roman": "Is robot ko kholo… iske har part ke peeche ek free GitHub repo hai, poore 10."
+  },
+  {
+   "id": "turn",
+   "gap": 0.12,
+   "facts": "F2 F5 F10 F11",
+   "text": "और viral list की चार बातें पुरानी हो चुकी हैं, वो भी आज check करके बताऊँगा।",
+   "roman": "Aur viral list ki 4 baatein purani ho chuki hain, wo bhi aaj check karke bataunga."
+  },
+  {
+   "id": "r01",
+   "gap": 0.12,
+   "facts": "F1 F2",
+   "text": "शुरुआत terminal से: जेमिनाय सी-एल-आई। पर ध्यान दो, अब ये Enterprise के लिए है, free access ऐंटी-ग्रैविटी सी-एल-आई पे चला गया।",
+   "roman": "Shuruaat terminal se: Gemini CLI. Par dhyaan do, ab ye Enterprise ke liye hai, free access Antigravity CLI pe chala gaya."
+  },
+  {
+   "id": "r02",
+   "gap": 0.12,
+   "facts": "F3",
+   "text": "बनाने से पहले test करो: म्यू-जो-को, DeepMind का physics simulator।",
+   "roman": "Banane se pehle test karo: MuJoCo, DeepMind ka physics simulator."
+  },
+  {
+   "id": "r03",
+   "gap": 0.12,
+   "facts": "F4",
+   "text": "Body zero से नहीं बनानी: म्यू-जो-को Menagerie में तिहत्तर ready robot models हैं।",
+   "roman": "Body zero se nahi banani: MuJoCo Menagerie mein 73 ready robot models hain."
+  },
+  {
+   "id": "r04",
+   "gap": 0.12,
+   "facts": "F5",
+   "text": "अब chip का firmware: पिगवीड, microcontrollers के लिए libraries, जिसका repo अब पिगवीड-प्रोजेक्ट पे है।",
+   "roman": "Ab chip ka firmware: Pigweed, microcontrollers ke liye libraries, jiska repo ab pigweed-project pe hai."
+  },
+  {
+   "id": "r05",
+   "gap": 0.12,
+   "facts": "F6",
+   "text": "ई-एस-पी-थर्टी-टू chip पे Wi-Fi और Bluetooth दोनों। Arduino-ESP32 लगाओ, और Arduino IDE में program करो।",
+   "roman": "ESP32 chip pe Wi-Fi aur Bluetooth dono. Arduino-ESP32 lagao, aur Arduino IDE mein program karo."
+  },
+  {
+   "id": "r06",
+   "gap": 0.12,
+   "facts": "F7",
+   "text": "उसी छोटे chip पे AI: टी-एफ-लाइट माइक्रो, बस kilobytes वाली memory में deep learning models चलाता है।",
+   "roman": "Usi chhote chip pe AI: TFLite Micro, bas kilobytes wali memory mein deep learning models chalata hai."
+  },
+  {
+   "id": "r07",
+   "gap": 0.12,
+   "facts": "F8 + docs/receipts.md",
+   "text": "आँखें: मीडिया-पाइप। हमने इसे इसी robot की आँख वाली photo पे चलाया, और इसने laptop और cup पहचान लिए।",
+   "roman": "Aankhen: MediaPipe. Humne ise isi robot ki aankh wali photo pe chalaya, aur isne laptop aur cup pehchaan liye."
+  },
+  {
+   "id": "r08",
+   "gap": 0.12,
+   "facts": "F9",
+   "text": "रॉस टू: drivers से लेकर algorithms तक, robot बनाने की libraries और tools।",
+   "roman": "ROS 2: drivers se lekar algorithms tak, robot banane ki libraries aur tools."
+  },
+  {
+   "id": "r09",
+   "gap": 0.12,
+   "facts": "F10",
+   "text": "कार्टोग्राफ़र चलते-चलते टू-डी और थ्री-डी map बनाता है, पर ये अब actively maintained नहीं है।",
+   "roman": "Cartographer chalte-chalte 2D aur 3D map banata hai, par ye ab actively maintained nahi hai."
+  },
+  {
+   "id": "r10",
+   "gap": 0.12,
+   "facts": "F11",
+   "text": "और दिमाग: जेमिनाय रोबोटिक्स ई-आर टू। इसकी guide cookbook से हट के अब रोबोटिक्स-सैंपल्स repo में है।",
+   "roman": "Aur dimaag: Gemini Robotics ER 2. Iski guide cookbook se hat ke ab robotics-samples repo mein hai.",
+   "seed": 6
+  },
+  {
+   "id": "wrap",
+   "gap": 0.28,
+   "facts": "F12",
+   "text": "सब वापस जोड़ो, और robot पूरा। दस में से छह repos Google और DeepMind की teams के हैं।",
+   "roman": "Sab wapas jodo, aur robot poora. 10 mein se 6 repos Google aur DeepMind ki teams ke hain."
+  },
+  {
+   "id": "cta",
+   "gap": 0.25,
+   "facts": "-",
+   "text": "Comment करो ROBOT, मैं सारे दस links, check करके, सीखने के order में डी-एम करूँगा।",
+   "roman": "Comment karo ROBOT, main saare 10 links, check karke, seekhne ke order mein DM karunga."
+  }
+ ]
+}

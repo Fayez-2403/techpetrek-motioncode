@@ -1,0 +1,22 @@
+=== DM 1: the doc (send to everyone who comments AI) ===
+Hey! 👋 Tumne AI comment kiya tha. Ye rahe saare 30 free AI videos aur courses, direct links ke saath:
+https://docs.google.com/document/d/13QTeDO7q1IIv6BfLqmLxhTQtkyOO4pVQ4jVZx3KFOCo/edit?usp=drivesdk
+
+Andar kya hai: Stanford (CS336, CS25, CS224N, CS229, CME295, CS329A), MIT 6.S191, Andrej Karpathy, 3Blue1Brown, Umar Jamil aur Ilya Sutskever. Total 126 videos, ~151.7 ghante, fees ₹0 (sab YouTube pe public).
+
+Coding nahi aati? Karpathy ki "General Audience" playlist (#01) se shuru karo: "no programming experience necessary".
+
+=== DM 2: the order from the reel (neeche se upar) ===
+Reel wala order, doc ke numbers se:
+🧠 Neurons: 02 → 05 → 13 → 03
+🔤 Tokens: 14
+👀 Attention: 19 → 21 → 26 → 06 → 23
+🧱 GPT block: 22 → 09 → 15 → 27 → 20 → 28 → 24
+🏋️ Training: 04 → 07 → 16
+💬 Using LLMs: 11 → 08 → 12 → 01
+🤖 Agents: 18 → 10 → 30 → 25
+🔭 Big picture: 17 → 29
+
+#04 (Stanford CS336) ka sahi link:
+https://www.youtube.com/playlist?list=PLoROMvodv4rOY23Y0BoGoBGgQ1zmU_MT_
+Save kar lo 🔖

@@ -1,0 +1,212 @@
+{
+ "fps": 60,
+ "frames": 4322,
+ "seconds": 72.026,
+ "voice": "ElevenLabs Liam eleven_turbo_v2_5 hi speed 1.2 seed 7 | tightened: pauses > 0.22s -> 0.14s, exact word times (tighten.py)",
+ "scenes": [
+  {
+   "scene": "hook",
+   "start": 0.0,
+   "end": 4.904,
+   "frames": [
+    0,
+    293
+   ],
+   "line": "h01",
+   "on_screen": "[HOOK LABEL]",
+   "facts": "F1"
+  },
+  {
+   "scene": "fresh",
+   "start": 4.904,
+   "end": 10.077,
+   "frames": [
+    294,
+    604
+   ],
+   "line": "h02",
+   "on_screen": "(label missing)",
+   "facts": "(facts missing)"
+  },
+  {
+   "scene": "intro",
+   "start": 10.077,
+   "end": 13.568,
+   "frames": [
+    605,
+    813
+   ],
+   "line": "r00",
+   "on_screen": "(label missing)",
+   "facts": "(facts missing)"
+  },
+  {
+   "scene": "s1",
+   "start": 13.568,
+   "end": 17.706,
+   "frames": [
+    814,
+    1061
+   ],
+   "line": "r01",
+   "on_screen": "(label missing)",
+   "facts": "(facts missing)"
+  },
+  {
+   "scene": "s2",
+   "start": 17.706,
+   "end": 21.973,
+   "frames": [
+    1062,
+    1317
+   ],
+   "line": "r02",
+   "on_screen": "(label missing)",
+   "facts": "(facts missing)"
+  },
+  {
+   "scene": "s3",
+   "start": 21.973,
+   "end": 27.017,
+   "frames": [
+    1318,
+    1620
+   ],
+   "line": "r03",
+   "on_screen": "(label missing)",
+   "facts": "(facts missing)"
+  },
+  {
+   "scene": "s4",
+   "start": 27.017,
+   "end": 31.154,
+   "frames": [
+    1621,
+    1868
+   ],
+   "line": "r04",
+   "on_screen": "(label missing)",
+   "facts": "(facts missing)"
+  },
+  {
+   "scene": "s5",
+   "start": 31.154,
+   "end": 35.68,
+   "frames": [
+    1869,
+    2140
+   ],
+   "line": "r05",
+   "on_screen": "(label missing)",
+   "facts": "(facts missing)"
+  },
+  {
+   "scene": "s6",
+   "start": 35.68,
+   "end": 42.017,
+   "frames": [
+    2141,
+    2520
+   ],
+   "line": "r06",
+   "on_screen": "(label missing)",
+   "facts": "(facts missing)"
+  },
+  {
+   "scene": "s7",
+   "start": 42.017,
+   "end": 45.896,
+   "frames": [
+    2521,
+    2753
+   ],
+   "line": "r07",
+   "on_screen": "(label missing)",
+   "facts": "(facts missing)"
+  },
+  {
+   "scene": "s8",
+   "start": 45.896,
+   "end": 50.422,
+   "frames": [
+    2754,
+    3024
+   ],
+   "line": "r08",
+   "on_screen": "(label missing)",
+   "facts": "(facts missing)"
+  },
+  {
+   "scene": "s9",
+   "start": 50.422,
+   "end": 54.301,
+   "frames": [
+    3025,
+    3257
+   ],
+   "line": "r09",
+   "on_screen": "(label missing)",
+   "facts": "(facts missing)"
+  },
+  {
+   "scene": "s10",
+   "start": 54.301,
+   "end": 59.344,
+   "frames": [
+    3258,
+    3560
+   ],
+   "line": "r10",
+   "on_screen": "(label missing)",
+   "facts": "(facts missing)"
+  },
+  {
+   "scene": "journey",
+   "start": 59.344,
+   "end": 62.448,
+   "frames": [
+    3561,
+    3746
+   ],
+   "line": "r11",
+   "on_screen": "(label missing)",
+   "facts": "(facts missing)"
+  },
+  {
+   "scene": "comment",
+   "start": 62.448,
+   "end": 65.551,
+   "frames": [
+    3747,
+    3932
+   ],
+   "line": "c01",
+   "on_screen": "(label missing)",
+   "facts": "(facts missing)"
+  },
+  {
+   "scene": "share",
+   "start": 65.551,
+   "end": 68.267,
+   "frames": [
+    3933,
+    4095
+   ],
+   "line": "c02",
+   "on_screen": "(label missing)",
+   "facts": "(facts missing)"
+  },
+  {
+   "scene": "follow",
+   "start": 68.267,
+   "end": 72.026,
+   "frames": [
+    4096,
+    4321
+   ],
+   "line": "c03",
+   "on_screen": "(label missing)",
+   "facts": "(facts missing)"
+  }
+ ]
+}

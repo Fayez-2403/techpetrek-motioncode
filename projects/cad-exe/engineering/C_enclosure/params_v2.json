@@ -1,0 +1,89 @@
+{
+  "_note": "FICTIONAL demo board. Connector and component envelopes are OUR simplified boxes; replace them with your parts' datasheet dimensions before printing. Educational prototype, not a certified product enclosure.",
+  "rev": "v2",
+  "board": {
+    "w": 80.0,
+    "d": 55.0,
+    "t": 1.6,
+    "hole_inset": 3.5,
+    "hole_d": 3.2
+  },
+  "wall": 2.4,
+  "floor": 2.0,
+  "lid_t": 2.0,
+  "corner_r": 3.0,
+  "board_gap": 1.0,
+  "standoff_h": 6.0,
+  "standoff_od": 6.5,
+  "insert_hole_d": 4.0,
+  "comp_h": 12.0,
+  "top_clear": 2.0,
+  "lip_h": 3.0,
+  "lip_t": 1.2,
+  "lip_clear": 0.2,
+  "cut_clear": 0.5,
+  "components": [
+    {
+      "id": "usb_c",
+      "kind": "connector",
+      "x": 0.0,
+      "y": 27.5,
+      "w": 7.4,
+      "d": 9.0,
+      "h": 3.3,
+      "overhang": 1.0,
+      "wall": "-x"
+    },
+    {
+      "id": "jack_3p5",
+      "kind": "connector",
+      "x": 80.0,
+      "y": 20.0,
+      "w": 12.0,
+      "d": 6.0,
+      "h": 6.0,
+      "overhang": 1.0,
+      "wall": "+x",
+      "round_cut_d": 6.0
+    },
+    {
+      "id": "led",
+      "kind": "led",
+      "x": 70.0,
+      "y": 45.0,
+      "dia": 3.0,
+      "h": 5.0,
+      "lid_hole_d": 3.4
+    },
+    {
+      "id": "button",
+      "kind": "button",
+      "x": 70.0,
+      "y": 12.0,
+      "w": 6.0,
+      "d": 6.0,
+      "h": 9.5,
+      "cap_d": 4.0,
+      "lid_hole_d": 5.0
+    },
+    {
+      "id": "header",
+      "kind": "block",
+      "x": 30.0,
+      "y": 49.0,
+      "w": 25.4,
+      "d": 2.5,
+      "h": 8.5
+    }
+  ],
+  "vents": {
+    "n": 7,
+    "slot_w": 2.0,
+    "slot_l": 22.0,
+    "pitch": 4.5,
+    "cx": 32.0,
+    "cy": 22.0
+  },
+  "explode": 26.0,
+  "_change": "v2 (our design change, no physical test done): board grows to 80 x 55 for a sensor header, a 3.5 mm audio jack on the +x wall, 7 vent slots in the lid, wall 2.0 -> 2.4 mm and standoffs 5 -> 6 mm."
+}

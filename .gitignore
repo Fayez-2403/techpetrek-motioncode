@@ -199,3 +199,151 @@ projects/paper-sajan/public/sketch/
 
 # lemo-opuscar: LemoLab film-style library (its own git repo, 267 MB; code MIT, docs CC BY-NC 4.0 + film-making permission). Re-clone: git clone --depth 1 https://github.com/lemomo-ai/lemo-opuscar.git tools/lemo-opuscar
 tools/lemo-opuscar/
+
+# repo17-flex reel: tools installed here (re-create: see projects/repo17-flex/README.md)
+tools/repos17/
+tools/blender/
+projects/repo17-flex/web/node_modules/
+projects/repo17-flex/web/dist/
+# third-party captures packed for the scene (rebuild: scripts/capture/*.mjs then pack_assets.py)
+projects/repo17-flex/web/public/seq/
+projects/repo17-flex/web/public/img/
+# the @flxrnc reference video, its frames and post text (study only, someone else's work)
+projects/_refs/flxrnc_17/
+tools/ComfyUI/
+# the @anstapnever reference video + post (study only)
+projects/_refs/anstapnever/
+# studio10-teardown: scene deps + third-party packed media
+projects/studio10-teardown/web/node_modules/
+projects/studio10-teardown/web/public/seq/
+projects/studio10-teardown/web/public/img/
+projects/studio10-teardown/web/public/models/
+projects/studio10-teardown/docs/pages/
+# the @heyrimsha reference post (study only)
+projects/_refs/heyrimsha/
+tools/gltfpack/
+# gamedev10-flex: scene deps + third-party packed media + receipts
+projects/gamedev10-flex/web/node_modules/
+projects/gamedev10-flex/web/public/seq/
+projects/gamedev10-flex/web/public/img/
+projects/gamedev10-flex/web/public/models/
+projects/gamedev10-flex/docs/pages/
+# ai30-model: the lecture clips + thumbnails are third-party (re-fetch: python -X utf8 -P scripts/capture/fetch_clips.py, then pack.py)
+projects/ai30-model/web/public/seq/
+projects/ai30-model/web/public/tile/
+projects/ai30-model/web/public/thumbs/
+# amazon-ergo: Amazon's page captures + the recorded demo files (third-party; re-create: scripts/capture/*.mjs, then pack.py)
+projects/amazon-ergo/web/public/seq/
+projects/amazon-ergo/web/public/img/
+
+# insulin-key: third-party page captures (evidence crops)
+projects/insulin-key/web/evidence/*.png
+
+# 8 COMPANIES (big8-encryption): voice takes (re-made by scripts/audio/vo_liam.py, cached by text), mp3 copies of the lines
+projects/big8-encryption/audio/takes/
+projects/big8-encryption/audio/vo/*.mp3
+projects/fod-30-sunnahs/audio/takes/
+projects/fod-30-sunnahs/audio/takes_ur/
+projects/fod-30-sunnahs/audio/voice/clone_source_speech.wav
+
+# third-party downloads used only as references (other creators' reels, stock catalogs): never pushed
+projects/_dl_*/
+
+# ai-engineer-role: third-party page captures + the creators' post frames (re-capture: node scripts/grab_pages.mjs), voice takes
+projects/ai-engineer-role/public/grabs/
+projects/ai-engineer-role/audio/takes/*.json
+
+# ai-roadmap-cta: voice takes (cached per text; re-make with scripts/audio/vo.py), the m4503 freeze still + avatar crop (Mixkit, re-cut from assets/licensed)
+projects/ai-roadmap-cta/audio/takes/*.json
+projects/ai-roadmap-cta/public/brand/m4503_f3.jpg
+projects/ai-roadmap-cta/public/brand/avatar.jpg
+
+# jos-iman: the reference reel's audio + its transcripts (another creator's; review only), the Pexels sources and the cut
+# shot clips (re-download by id from assets/licensed/shots.json, re-cut with scripts/prep_clips.py), the shared node_modules junction
+projects/jos-iman/audio/ref/
+projects/jos-iman/assets/licensed/*.mp4
+projects/jos-iman/public/clips/
+projects/jos-iman/node_modules
+
+# jos-watawakkal: the reference reel's audio (another creator's; review only), the Pexels originals and their 9:16 crops
+# (re-download by id from assets/licensed/photos.json, re-crop with scripts/prep_images.py), the shared node_modules junction
+projects/jos-watawakkal/audio/ref/
+projects/jos-watawakkal/assets/licensed/*.jpg
+projects/jos-watawakkal/public/img/
+projects/jos-watawakkal/node_modules
+
+# jos-walidain: the reference reel's audio (another creator's; review only), the shared node_modules junction
+projects/jos-walidain/audio/ref/
+projects/jos-walidain/node_modules
+
+# jos-mominun: the reference reel's audio (another creator's; review only), the textures and photo plates made from the
+# NASA / ESA downloads (re-make with python -I scripts/prep_assets.py from projects/_dl_space_mominun), the node_modules junction
+projects/jos-mominun/audio/ref/
+projects/jos-mominun/web/public/tex/
+projects/jos-mominun/web/public/img/
+projects/jos-mominun/web/node_modules
+projects/jos-mominun/node_modules
+
+# jos-yateem: the shared node_modules junction (the reference reel's audio and the Qur'an/hadith sources stay in projects/_dl_*)
+projects/jos-yateem/node_modules
+
+# ai-factory-line: the article's images + repo page captures (third-party; listed in docs/asset_manifest.csv), voice takes (re-made by scripts/audio/vo_liam.py)
+projects/ai-factory-line/web/public/img/
+projects/ai-factory-line/audio/takes/*.json
+# llm-rate-limit: Akshay Shinde's 3 sheets + their box crops (third-party; re-create: python -I scripts/build_data.py from projects/_dl_llm-rate-limit), voice takes
+projects/llm-rate-limit/web/public/img/
+projects/llm-rate-limit/audio/takes/*.json
+# sarvam-47-roles: sarvam.ai/careers + Ashby posting captures (third-party; re-create: node scripts/capture/grab_careers.mjs), voice takes
+projects/sarvam-47-roles/web/public/img/
+projects/sarvam-47-roles/audio/takes/*.json
+# sarvam-47-roles v1 backups name the post's owner (user: never name him): kept on disk, never pushed
+projects/sarvam-47-roles/**/*_v1-old.*
+projects/sarvam-47-roles/**/*_v1-old/
+projects/sarvam-47-roles/post/v1-old/
+projects/sarvam-47-roles/audio/vo_scratch/
+# resume7-sites: voice takes; Fontshare fonts in the demo sites (ITF Free Font License: re-download from fontshare.com, see each
+# sites/src/sites/<id>/ASSETS.md); the CC0/PD originals (re-fetch from the URLs in ASSETS.md); deck stills (node scripts/sync_clips.mjs)
+projects/resume7-sites/audio/takes/*.json
+projects/resume7-sites/sites/public/**/fonts/[Cc]lash*
+projects/resume7-sites/sites/public/**/fonts/[Ss]atoshi*
+projects/resume7-sites/sites/public/**/fonts/[Ss]witzer*
+projects/resume7-sites/sites/public/**/fonts/[Gg]ambetta*
+projects/resume7-sites/sites/public/**/fonts/[Gg]eneral*
+projects/resume7-sites/assets/originals/
+projects/resume7-sites/public/stills/
+
+# chalk15 (Mera AI, ek chalk: 15 repos): voice takes (re-make: scripts/audio/vo_liam.py), the GitHub page captures
+# (third-party pages; re-capture: node scripts/capture/grab_repos.mjs), frames + previews in out/ (covered above)
+projects/chalk15/audio/takes/*.json
+projects/chalk15/web/public/shots/
+
+# shared node_modules installs that every Remotion / web reel links to (2026-12-08; see docs/PROJECT_ARCHIVE.md)
+projects/_shared/
+
+# cad-exe (CAD.EXE, AI engineering factory): voice takes (re-make: scripts/audio/vo_liam.py), third-party page captures
+# (re-capture: node scripts/capture/grab_pages.mjs), web copies of our own exports (re-make: python -P scripts/prep_web.py)
+projects/cad-exe/audio/takes/*.json
+projects/cad-exe/assets/screenshots/
+projects/cad-exe/web/public/shots/
+projects/cad-exe/web/public/models/
+projects/cad-exe/web/node_modules
+
+# robot10 (renders, takes, captures, deps)
+projects/robot10/out/
+projects/robot10/audio/takes/
+projects/robot10/assets/screenshots/
+projects/robot10/web/public/shots/
+projects/robot10/web/node_modules
+projects/robot10/node_modules
+projects/_dl_mediapipe/
+projects/_dl_menagerie/
+
+# heavy per-project copies (2026-12-10): regenerable or duplicated
+projects/*/audio/takes/*
+!projects/*/audio/takes/.gitkeep
+projects/*/post/*.png
+projects/**/*.ttf
+projects/**/*.woff2
+projects/**/.hyperframes/
+projects/**/.waveform-cache/
+projects/**/.openai/

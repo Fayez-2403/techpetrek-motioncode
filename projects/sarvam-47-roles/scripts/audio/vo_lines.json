@@ -1,0 +1,60 @@
+{
+ "note": "Liam (eleven_turbo_v2_5, hi). Devanagari Hindi for the voice, English words in English, numbers as Hindi words; Roman for captions (one Roman word per spoken token). Every fact: docs/factcheck.md (counts as of 7 Dec 2026). fit_timeline.py turns the word times into the picture's beats. v2 (2026-12-07): the user's 5 s intro first, then the real page grabs; the post's owner is not named anywhere (user).",
+ "lines": [
+  {
+   "id": "hook",
+   "gap": 0.1,
+   "text": "India की leading AI company में खुले सैंतालीस roles! Sarvam, India की अपनी AI company।",
+   "roman": "India ki leading AI company mein khule 47 roles! Sarvam, India ki apni AI company."
+  },
+  {
+   "id": "source",
+   "gap": 0.18,
+   "text": "ये देखो, Sarvam का अपना careers page, सात December का: पूरी सैंतालीस Open Positions!",
+   "roman": "Ye dekho, Sarvam ka apna careers page, 7 December ka: poori 47 Open Positions!"
+  },
+  {
+   "id": "reveal",
+   "gap": 0.18,
+   "text": "और सिर्फ़ coders नहीं, Motion Designer और Technical Writer भी चाहिए! बाईस roles तो engineering teams के बाहर हैं।",
+   "roman": "Aur sirf coders nahi, Motion Designer aur Technical Writer bhi chahiye! 22 roles toh engineering teams ke bahar hain."
+  },
+  {
+   "id": "eng",
+   "gap": 0.18,
+   "text": "Engineering में चौदह roles हैं: backend, frontend, API platform, ML Ops, data scientists और staff engineers।",
+   "roman": "Engineering mein 14 roles hain: backend, frontend, API platform, ML Ops, data scientists aur staff engineers."
+  },
+  {
+   "id": "infra",
+   "gap": 0.18,
+   "text": "Infrastructure में पाँच, inference और kernels वाले performance engineers, और security में भी पाँच, DevSecOps से GRC तक।",
+   "roman": "Infrastructure mein 5, inference aur kernels wale performance engineers, aur security mein bhi 5, DevSecOps se GRC tak."
+  },
+  {
+   "id": "beyond",
+   "gap": 0.2,
+   "text": "अब बाहर वाले बाईस: Marketing में सात, Sales और GTM में छह, partnerships में तीन, product में दो, और बाकी चार business और HR में।",
+   "roman": "Ab bahar wale 22: Marketing mein 7, Sales aur GTM mein 6, partnerships mein 3, product mein 2, aur baaki 4 business aur HR mein."
+  },
+  {
+   "id": "cities",
+   "gap": 0.18,
+   "text": "Bengaluru में पैंतीस, Delhi में नौ, Mumbai में तीन। सब full-time, सब on-site, तो remote मत सोचो।",
+   "roman": "Bengaluru mein 35, Delhi mein 9, Mumbai mein 3. Sab full-time, sab on-site, toh remote mat socho."
+  },
+  {
+   "id": "tip",
+   "gap": 0.2,
+   "text": "Motion Designer की posting में साफ़ लिखा है: कम से कम तीन साल, एक reel, और We will notice your easing curves।",
+   "roman": "Motion Designer ki posting mein saaf likha hai: kam se kam 3 saal, ek reel, aur We will notice your easing curves."
+  },
+  {
+   "id": "cta",
+   "gap": 0.22,
+   "text": "सारे सैंतालीस roles की list और apply links चाहिए? Comment करो Sarvam, मैं DM में भेज दूँगा। और follow करो Tech पे Trek।",
+   "roman": "Saare 47 roles ki list aur apply links chahiye? Comment karo SARVAM, main DM mein bhej dunga. Aur follow karo Tech pe Trek.",
+   "seed": 7
+  }
+ ]
+}

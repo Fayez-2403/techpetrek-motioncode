@@ -1,0 +1,15 @@
+Amazon ka naya open model Ergo: ek prompt, sirf 31 words, aur poora chess game 🤯
+Black hole ka ray tracer 24 words mein. Fourier drawing 42 mein. Bina kisi human input ke.
+
+• 1.1T parameters, har token pe sirf 55B active
+• Bedrock pe 400+ tokens/s, $1 / $3 per million tokens
+• Weights free, commercial use bhi (acceptable use policy ke saath)
+• US ke open-weights models mein 7 coding benchmarks pe #1 (Amazon ke reported results)
+
+Use karne ke 4 raaste: Bedrock API · Hugging Face (apne servers) · Claude Code / Codex / OpenCode / Kiro · SageMaker fine-tune
+
+Comment "ERGO" aur setup guide + saare links DM mein 📩
+
+Source: aboutamazon.com/amazon-ergo (1 Dec 2026). Demos = Amazon ke launch page wali actual files Ergo ne likhi; humne unhe chala ke record kiya.
+
+#amazon #aws #ai #openweights #llm #coding #agents #techpetrek

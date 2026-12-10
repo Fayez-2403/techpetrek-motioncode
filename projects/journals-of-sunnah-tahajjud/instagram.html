@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ur-Latn">
+<head>
+  <meta charset="utf-8">
+  <title>Tahajjud · Journals of Sunnah</title>
+  <script src="assets/gsap.min.js"></script>
+  <style>
+    * { box-sizing:border-box }
+    html,body { margin:0; background:#0a0b0c }
+    #film { position:relative; width:1080px; height:1920px; overflow:hidden }
+    #pictures,#instagram-words { position:absolute; inset:0; width:100%; height:100% }
+    #pictures { object-fit:cover; z-index:0 }
+    #instagram-words { z-index:1 }
+  </style>
+</head>
+<body>
+  <main id="film" data-composition-id="film" data-start="0" data-duration="32.4" data-width="1080" data-height="1920" data-fps="30">
+    <video id="pictures" class="clip" muted playsinline data-start="0" data-duration="32.4" data-track-index="0" src="assets/night-sequence.mp4"></video>
+    <div id="instagram-words" class="clip" data-composition-id="instagram-words" data-composition-src="compositions/instagram-words.html" data-width="1080" data-height="1920" data-start="0" data-duration="32.4" data-track-kind="captions" data-track-index="1"></div>
+  </main>
+  <script>window.__timelines = window.__timelines || {}; window.__timelines.film = gsap.timeline({paused:true});</script>
+</body>
+</html>

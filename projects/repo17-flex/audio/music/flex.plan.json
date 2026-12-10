@@ -1,0 +1,78 @@
+{
+ "positive_global_styles": [
+  "cinematic electronic",
+  "tech product flex",
+  "punchy modern drums",
+  "glossy synth arps",
+  "deep sub bass",
+  "hype but polished",
+  "120 bpm",
+  "instrumental",
+  "clean mix for voice-over"
+ ],
+ "negative_global_styles": [
+  "vocals",
+  "singing",
+  "lyrics",
+  "lo-fi",
+  "acoustic guitar",
+  "orchestra only",
+  "dubstep wobble"
+ ],
+ "sections": [
+  {
+   "section_name": "Hook",
+   "positive_local_styles": [
+    "a tense riser",
+    "filtered synth pulse",
+    "a big hit at the end of the section"
+   ],
+   "negative_local_styles": [
+    "vocals"
+   ],
+   "duration_ms": 4000,
+   "lines": []
+  },
+  {
+   "section_name": "Run",
+   "positive_local_styles": [
+    "driving four-on-the-floor groove",
+    "a fresh synth accent on every bar",
+    "energy lifting every 8 bars",
+    "tight and bright"
+   ],
+   "negative_local_styles": [
+    "vocals",
+    "breakdown"
+   ],
+   "duration_ms": 34000,
+   "lines": []
+  },
+  {
+   "section_name": "Finale",
+   "positive_local_styles": [
+    "the biggest drop",
+    "wide anthemic synth chords",
+    "triumphant"
+   ],
+   "negative_local_styles": [
+    "vocals"
+   ],
+   "duration_ms": 8000,
+   "lines": []
+  },
+  {
+   "section_name": "Outro",
+   "positive_local_styles": [
+    "a confident button ending",
+    "a final hit then a short tail"
+   ],
+   "negative_local_styles": [
+    "vocals",
+    "fade-out"
+   ],
+   "duration_ms": 4000,
+   "lines": []
+  }
+ ]
+}

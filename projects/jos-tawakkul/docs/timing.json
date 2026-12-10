@@ -1,0 +1,80 @@
+{
+ "source": "ElevenLabs Scribe on the reference reel audio",
+ "words": [
+  {
+   "text": "ومش",
+   "start": 0.14,
+   "end": 0.64
+  },
+  {
+   "text": "قادر",
+   "start": 0.8,
+   "end": 1.64
+  },
+  {
+   "text": "على",
+   "start": 1.76,
+   "end": 2.2
+  },
+  {
+   "text": "الأيام.",
+   "start": 2.24,
+   "end": 3.5
+  },
+  {
+   "text": "ولا",
+   "start": 3.62,
+   "end": 4.16
+  },
+  {
+   "text": "يوصف",
+   "start": 4.26,
+   "end": 5.02
+  },
+  {
+   "text": "هواك",
+   "start": 5.16,
+   "end": 6.2
+  },
+  {
+   "text": "كلام.",
+   "start": 6.2,
+   "end": 6.74
+  },
+  {
+   "text": "يطل",
+   "start": 7.04,
+   "end": 7.56
+  },
+  {
+   "text": "لي",
+   "start": 7.66,
+   "end": 8.2
+  },
+  {
+   "text": "ولما",
+   "start": 8.66,
+   "end": 9.48
+  },
+  {
+   "text": "بنام",
+   "start": 9.56,
+   "end": 10.18
+  },
+  {
+   "text": "قصاد",
+   "start": 10.42,
+   "end": 10.98
+  },
+  {
+   "text": "عيني.",
+   "start": 11.06,
+   "end": 11.94
+  }
+ ],
+ "cuts": [
+  3.62,
+  6.95,
+  10.42
+ ]
+}

@@ -3,6 +3,23 @@
 A Tech पे Trek reel, made from the motion-studio reel template on 2026-11-28. The rules come from
 `docs/TECHPETREK_MASTER_REEL_STUDIO.md` (repo root) and the `reel-pipeline`, `motion-studio` and `motionmaxxing` skills.
 
+## What this reel is
+A qawwali muqabla about feed design: Party Bhejo (push, fan-out on write) vs Party Maango (pull, fan-out on read), the
+trade-off on a brass taraazu, and the hybrid "milan" Twitter described for celebrities. Built in the Python/Pillow ink-cel
+engine (copied from projects/film-prints and re-dressed: new world, palette, cast, jharokha grab window).
+
+## Commands (this reel)
+```sh
+python scripts/audio/vo_duo.py --stt          # two voices (Liam = Bhejo, Amogh = Maango), cut into lines, Scribe STT
+python scripts/audio/timing_reel.py           # 100 BPM grid -> SCENE_TIMINGS.json + public/audio/vo.wav
+python scripts/audio/mix_reel.py              # qawwali score + chorus + SFX from film.shots.events() -> public/audio/mix.wav
+node scripts/grab_focus.mjs                   # the real page captures (public/receipts/)
+python -m film.render stills 10.0,20.0        # look-dev stills -> out/wip/
+python -m film.render sheet                   # one still per shot -> out/wip/shots_sheet.jpg
+python -m film.render preview                 # 540x960 motion check (resumable)
+python -m film.render full                    # 1080x1920: ASK FIRST
+```
+
 ## Folder (master studio §15)
 | Path | What |
 |---|---|

@@ -1,19 +1,11 @@
-// Focused real screen grabs: the page scrolled so the key sentence sits at 42% height; its box saved for the highlight.
+// Feed ka Muqabla: focused real screen grabs: the page scrolled so the key sentence sits at 42% height; its box saved for the highlight.
 import {createRequire} from 'node:module'; import os from 'node:os'; import path from 'node:path'; import fs from 'node:fs';
 const {chromium} = createRequire(path.join(os.homedir(), '.claude/skills/teardown/x.js'))('playwright');
 const S = [
-  ['afaqs_55', 'https://www.afaqs.com/news/media/tata-ipl-2025-achieved-record-viewership-jiostar-9378356', '55 million peak', 0.42],
-  ['blinkit_stores', 'https://eternal.com/our-businesses/blinkit', '2,700+', 0.42],
-  ['bt_dark', 'https://www.businesstoday.in/amp/magazine/deep-dive/story/why-start-ups-are-going-big-on-dark-stores-517751-2026-02-24', 'Dark stores are taking', 0.30],
-  ['cf_def', 'https://www.cloudflare.com/learning/cdn/what-is-a-cdn/', 'geographically distributed group', 0.40],
-  ['mdn_maxage', 'https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cache-Control', 'max-age=180', 0.42],
-];
-const _OLD = [
-  ['paytm_head', 'https://paytm.com/support/paytm-travel/paytm-money-deducted-train-booking-failed', 'Money Deducted But No', 0.30],
-  ['paytm_common', 'https://paytm.com/support/paytm-travel/paytm-money-deducted-train-booking-failed', "It's a common issue", 0.42],
-  ['paytm_rebook', 'https://paytm.com/support/paytm-travel/paytm-money-deducted-train-booking-failed', 'Do not rebook', 0.45],
-  ['gpay_progress', 'https://support.google.com/pay/india/answer/9494510?hl=en-GB', 'in progress, wait for five', 0.45],
-  ['phonepe_head', 'https://business.phonepe.com/articles/upi-transaction-failed-but-money-deducted-complete-resolution-guide', 'UPI Transaction Failed but Money Deducted: Complete', 0.40],
+  ['hs_gaga', 'https://highscalability.com/the-architecture-twitter-uses-to-deal-with-150m-active-users/', 'up to 5 minutes for a tweet to flow', 0.42],
+  ['hs_qps', 'https://highscalability.com/the-architecture-twitter-uses-to-deal-with-150m-active-users/', '300K QPS are spent reading', 0.42],
+  ['hs_swift', 'https://highscalability.com/the-architecture-twitter-uses-to-deal-with-150m-active-users/', "bother with fanout anymore", 0.42],
+  ['sdp_avoid', 'https://github.com/donnemartin/system-design-primer/blob/master/solutions/system_design/twitter/README.md', 'avoid fanning out tweets from highly-followed users', 0.42],
 ];
 const b = await chromium.launch(); const out = {};
 for (const [id, url, phrase, at] of S) {

@@ -1,0 +1,7 @@
+chapter,asset,post_url,creator,file_path,start,end,rights,credit,screenshot,verified_label
+proof,BBC article crops,https://www.bbc.com/news/articles/cm9w9xrkqk5no,BBC News,web/public/page/*.png,,,news quotation for reporting (credited on every card),BBC News · 3 Dec 2026,yes,real
+hook,official logos x8,svgl.app / simple-icons,the 8 companies,web/public/logos/*.svg,,,nominative use (identify the signatories); unmodified marks (single-colour ones in white),-,yes,real
+all,Tech pe Trek logo,-,Tech pe Trek,web/public/brand/techpe-trek.jpg,,,owned,-,yes,real
+all,vault / cracks / lattice,-,this reel,web/src/main.js,,,original code,-,yes,illustration
+audio,score + sfx,-,this reel,scripts/audio/sound.py,,,original synthesis,-,-,original
+audio,Liam VO,-,ElevenLabs,audio/vo/*.wav,,,ElevenLabs plan,-,-,TTS

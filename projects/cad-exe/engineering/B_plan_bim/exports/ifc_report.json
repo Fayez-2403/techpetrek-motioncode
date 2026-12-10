@@ -1,0 +1,10 @@
+{
+  "walls": 7,
+  "openings": 10,
+  "doors": 4,
+  "windows": 6,
+  "spaces": 4,
+  "slabs": 1,
+  "schema": "IFC4",
+  "length_unit": "MILLIMETRE"
+}

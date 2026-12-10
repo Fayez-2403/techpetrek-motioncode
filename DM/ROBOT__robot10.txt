@@ -1,0 +1,25 @@
+ROBOT: reply for "Robot kholo: 10 repos" (projects/robot10). Send in order. Each message < 1000 characters. Links checked 9 Dec 2026.
+
+--- DM 1 ---
+Hey! ROBOT comment karne ke liye thanks 🤖
+Ye rahe saare 10 repos, seekhne ke order mein (sab check kiye, 9 Dec 2026):
+
+1. Gemini CLI: github.com/google-gemini/gemini-cli
+   ⚠️ Ab Enterprise (Code Assist) ke liye. Free individual access Antigravity CLI pe shift ho gaya (18 June 2026).
+2. MuJoCo (physics simulator): github.com/google-deepmind/mujoco
+3. MuJoCo Menagerie (73 ready robot models): github.com/google-deepmind/mujoco_menagerie
+4. Pigweed (microcontroller libraries): github.com/pigweed-project/pigweed
+   ⚠️ Purana google/pigweed link ab yahan redirect hota hai.
+5. Arduino-ESP32: github.com/espressif/arduino-esp32
+
+--- DM 2 ---
+6. TFLite Micro (AI on microcontrollers): github.com/tensorflow/tflite-micro
+7. MediaPipe (on-device ML, camera vision): github.com/google-ai-edge/mediapipe
+8. ROS 2: github.com/ros2/ros2
+9. Cartographer (2D/3D SLAM): github.com/cartographer-project/cartographer
+   ⚠️ README khud kehta hai: "no longer actively maintained". Seekhne ke liye theek, naye project se pehle soch lo.
+10. Gemini Robotics ER 2: github.com/google-gemini/robotics-samples
+   ⚠️ Cookbook wala Robotics-ER notebook ab yahan move ho gaya hai.
+
+Shuru kaise karein: pehle MuJoCo + Menagerie se laptop pe simulation, phir ESP32 board (Arduino IDE), phir MediaPipe se camera.
+Follow karo Tech pe Trek 🚀

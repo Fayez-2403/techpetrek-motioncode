@@ -1,0 +1,239 @@
+{
+ "cuts": [
+  0.0,
+  6.598,
+  10.198,
+  17.463,
+  25.063,
+  35.444,
+  43.044,
+  54.025,
+  60.667,
+  71.999,
+  77.688
+ ],
+ "plan": {
+  "positive_global_styles": [
+   "qawwali",
+   "sufi qawwali mehfil",
+   "harmonium lead",
+   "tabla",
+   "dholak",
+   "group hand claps (taali)",
+   "male chorus",
+   "warm, smooth and joyful",
+   "acoustic live room",
+   "100 bpm"
+  ],
+  "negative_global_styles": [
+   "electronic drums",
+   "edm",
+   "trap",
+   "rock",
+   "electric guitar",
+   "western pop",
+   "autotune",
+   "synth bass"
+  ],
+  "sections": [
+   {
+    "section_name": "Hook",
+    "positive_local_styles": [
+     "instrumental",
+     "soft harmonium aalap opening",
+     "light tabla taps",
+     "slowly building"
+    ],
+    "negative_local_styles": [
+     "vocals",
+     "singing",
+     "humming",
+     "choir",
+     "lyrics",
+     "voice",
+     "chanting",
+     "aalap vocals"
+    ],
+    "duration_ms": 6598,
+    "lines": []
+   },
+   {
+    "section_name": "Chorus: Aaj ki mehfil",
+    "positive_local_styles": [
+     "male qawwali chorus singing these Hindi words clearly together",
+     "bold and joyful",
+     "big hand claps on every beat",
+     "full tabla"
+    ],
+    "negative_local_styles": [],
+    "duration_ms": 3600,
+    "lines": [
+     "आज की महफ़िल में, मुक़ाबला!"
+    ]
+   },
+   {
+    "section_name": "Under the question",
+    "positive_local_styles": [
+     "instrumental",
+     "steady qawwali groove under spoken dialogue",
+     "harmonium riffs",
+     "tabla",
+     "hand claps"
+    ],
+    "negative_local_styles": [
+     "vocals",
+     "singing",
+     "humming",
+     "choir",
+     "lyrics",
+     "voice",
+     "chanting",
+     "aalap vocals"
+    ],
+    "duration_ms": 7265,
+    "lines": []
+   },
+   {
+    "section_name": "Verse: Party Bhejo",
+    "positive_local_styles": [
+     "a deep, bold male lead qawwal singing these Hindi words clearly",
+     "chorus answers the last words",
+     "hand claps",
+     "tabla and dholak",
+     "confident"
+    ],
+    "negative_local_styles": [],
+    "duration_ms": 7600,
+    "lines": [
+     "पोस्ट आते ही भेज दो, सबकी डाक में रख दो,",
+     "खोलो तो सब तैयार, पहले से तैयार!"
+    ]
+   },
+   {
+    "section_name": "Under the reason",
+    "positive_local_styles": [
+     "instrumental",
+     "steady groove under spoken dialogue",
+     "harmonium",
+     "tabla and dholak",
+     "hand claps"
+    ],
+    "negative_local_styles": [
+     "vocals",
+     "singing",
+     "humming",
+     "choir",
+     "lyrics",
+     "voice",
+     "chanting",
+     "aalap vocals"
+    ],
+    "duration_ms": 10381,
+    "lines": []
+   },
+   {
+    "section_name": "Verse: Party Maango",
+    "positive_local_styles": [
+     "a higher, bright, playful male lead qawwal singing these Hindi words clearly",
+     "chorus answers the last words",
+     "hand claps",
+     "lighter tabla",
+     "a reply"
+    ],
+    "negative_local_styles": [],
+    "duration_ms": 7600,
+    "lines": [
+     "कुछ मत भेजो, कुछ मत भेजो, खोलो तब माँग लो,",
+     "लिखना सस्ता, लिखना सस्ता, जब चाहो माँगो!"
+    ]
+   },
+   {
+    "section_name": "Taunts",
+    "positive_local_styles": [
+     "instrumental",
+     "dramatic, more intense tabla",
+     "rising harmonium",
+     "tension"
+    ],
+    "negative_local_styles": [
+     "vocals",
+     "singing",
+     "humming",
+     "choir",
+     "lyrics",
+     "voice",
+     "chanting",
+     "aalap vocals"
+    ],
+    "duration_ms": 10981,
+    "lines": []
+   },
+   {
+    "section_name": "Taraazu",
+    "positive_local_styles": [
+     "instrumental",
+     "soft and thoughtful",
+     "gentle harmonium chords",
+     "light tabla",
+     "no claps"
+    ],
+    "negative_local_styles": [
+     "vocals",
+     "singing",
+     "humming",
+     "choir",
+     "lyrics",
+     "voice",
+     "chanting",
+     "aalap vocals"
+    ],
+    "duration_ms": 6642,
+    "lines": []
+   },
+   {
+    "section_name": "Milan",
+    "positive_local_styles": [
+     "instrumental",
+     "joyful full qawwali band",
+     "fast hand claps",
+     "harmonium and tabla together",
+     "celebration"
+    ],
+    "negative_local_styles": [
+     "vocals",
+     "singing",
+     "humming",
+     "choir",
+     "lyrics",
+     "voice",
+     "chanting",
+     "aalap vocals"
+    ],
+    "duration_ms": 11332,
+    "lines": []
+   },
+   {
+    "section_name": "Outro",
+    "positive_local_styles": [
+     "instrumental",
+     "warm resolution",
+     "harmonium drone",
+     "claps fading",
+     "final chord"
+    ],
+    "negative_local_styles": [
+     "vocals",
+     "singing",
+     "humming",
+     "choir",
+     "lyrics",
+     "voice",
+     "chanting",
+     "aalap vocals"
+    ],
+    "duration_ms": 5689,
+    "lines": []
+   }
+  ]
+ }
+}

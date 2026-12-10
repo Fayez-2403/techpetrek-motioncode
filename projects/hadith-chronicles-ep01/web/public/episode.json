@@ -1,0 +1,42 @@
+{
+ "template_version": 1,
+ "series": "The Hadith Chronicles",
+ "episode": 1,
+ "title": "THE VISITOR OF THREE NIGHTS",
+ "subtitle": "The story of Ayat al-Kursi",
+ "label": "A retelling of Sahih al-Bukhari 2311",
+ "brand": {
+  "name": "Journals of Sunnah",
+  "handle": "@journals_of_sunnah",
+  "tagline": "True stories. Timeless lessons.",
+  "logo": "brand/journals-of-sunnah.svg"
+ },
+ "hadith": {
+  "ref": "Sahih al-Bukhari 2311",
+  "in_book": "Book 40, Hadith 11",
+  "url": "https://sunnah.com/bukhari:2311",
+  "narrator": "Abu Hurairah (رضي الله عنه)"
+ },
+ "quran": {
+  "key": "2:255",
+  "arabic_opening": "ٱللَّهُ لَآ إِلَـٰهَ إِلَّا هُوَ ٱلْحَىُّ ٱلْقَيُّومُ",
+  "english_opening": "Allāh — there is no deity except Him, the Ever-Living, the Self-Sustaining.",
+  "ref": "AL-BAQARAH 2:255 · QURAN.COM · SAHEEH INTERNATIONAL",
+  "url": "https://quran.com/2/255"
+ },
+ "reveal": {
+  "arabic": "ذَاكَ شَيْطَانٌ",
+  "ref": "“That was a Shaytan.” · SAHIH AL-BUKHARI 2311"
+ },
+ "takeaway": "Before you sleep,<br>recite Ayat al-Kursi.",
+ "sources": [
+  "Sahih al-Bukhari 2311 · sunnah.com/bukhari:2311",
+  "Qur'an 2:255 · quran.com/2/255",
+  "Narration retold from the hadith · illustrative scenes"
+ ],
+ "nights": [
+  "NIGHT 01",
+  "NIGHT 02",
+  "NIGHT 03"
+ ]
+}

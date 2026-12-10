@@ -1,0 +1,32 @@
+=== DM 1: the three tests (send to everyone who comments SUGAR) ===
+Ye rahe teeno tests ke numbers (mg/dL), ADA Standards of Care 2026 se. ICMR ka workflow bhi yahi cut-offs use karta hai:
+
+1) Fasting sugar (8 ghante bina kuch khaaye)
+• Normal: 99 ya kam
+• Prediabetes: 100–125
+• Diabetes: 126 ya upar
+
+2) OGTT (75 g glucose peeke, 2 ghante baad)
+• Normal: 140 se kam
+• Prediabetes: 140–199
+• Diabetes: 200 ya upar
+
+3) HbA1c (pichhle ~2–3 mahine ka average; iske liye fasting zaroori nahi)
+• Normal: 5.7% se kam
+• Prediabetes: 5.7–6.4%
+• Diabetes: 6.5% ya upar
+
+Diagnosis ke liye usually 2 abnormal results chahiye (2 alag tests, ya ek hi test 2 baar). Symptoms ke saath random sugar 200+ bhi diabetes maana jaata hai.
+
+Kaam ki baatein next message 👇
+
+=== DM 2: what to know + sources ===
+Kaam ki baatein:
+• WHO prediabetes ka fasting range 110–125 maanta hai; ADA aur ICMR 100–125.
+• Pregnancy ka test alag hai: India (MoHFW/DIPSI) mein 75 g glucose, 2 ghante baad 140 ya upar = gestational diabetes.
+• Kuch haemoglobin variants, pregnancy aur red blood cells ki umr badalne wali conditions mein HbA1c galat aa sakta hai; tab glucose tests use hote hain.
+• Ye educational hai, medical advice nahi. Test aur result ke liye doctor se milo.
+
+Sources: ADA Standards of Care in Diabetes 2026 (Tables 2.1–2.2) · ICMR Standard Treatment Workflow, T2DM (2022) · MedlinePlus (NIH) · WHO Diabetes fact sheet · ICMR-INDIAB (Lancet Diabetes Endocrinol 2023)
+
+Follow Tech pe Trek 🔬

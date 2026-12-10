@@ -1,0 +1,24 @@
+Mera AI ab mere bina kaam karta hai… ☕ aur wajah hain ye 15 GitHub repos.
+
+01 tldraw: React mein infinite canvas apps (shapes khud snap)
+02 hairline: isometric line figures jo pointer ki taraf mudte hain
+03 p5.js: creative coding ki free JavaScript library
+04 Manim: 3Blue1Brown wala math animation engine
+05 sculta: AI agents ke liye Rust 3D modeling engine (CLI, WASM, MCP)
+06 CADCraft: Rust mein poora 2D/3D CAD
+07 anatomy: Claude skill jo idea ko asli, kaam karte object bana ke samjhati hai
+08 logo-design-skill: AI ko logo designer banati hai, brief se SVG tak
+09 awesome-design-md: DESIGN.md files, taaki AI ka UI ek jaisa bane
+10 oil-ui: ek screen ki 3 directions, side by side
+11 bang-motion: AI agent ko motion designer banane wali skill
+12 matter-js: web ke liye 2D physics engine
+13 FilmCraft: Rust mein bana video editor
+14 HyperFrames: HTML se MP4 video
+15 Remotion: React code se videos
+
+Comment "CHALK" aur saare 15 links DM mein aa jayenge 📩
+
+Reel mein har repo ka asli GitHub page hai (8 Dec 2026 ki capture), aur stars GitHub API se. Carrom sach mein matter-js pe chala aur rangoli p5.js se bani; baaki chalk drawings hamari illustration hain.
+Licence alag-alag hain: tldraw aur Remotion ki apni terms, p5.js LGPL-2.1, sculta GPL-3.0, baaki MIT ya Apache-2.0. Use karne se pehle check karo.
+
+#github #opensource #aitools #claudeai #creativecoding #threejs #webdev #developer #indiandeveloper #techpetrek

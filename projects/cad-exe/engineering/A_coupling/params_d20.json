@@ -1,0 +1,10 @@
+{
+  "_note": "Educational prototype: rigid flanged shaft coupling. Proportions are our own parametric rules (see build.py), NOT a design standard. Requires engineering review before manufacture.",
+  "units": "mm",
+  "shaft_d": 20.0,
+  "shaft_len": 60.0,
+  "bore_fit": "H7",
+  "bolt_count": 4,
+  "spigot_depth": 2.0,
+  "spigot_clearance": 0.1
+}

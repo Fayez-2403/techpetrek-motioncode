@@ -1,0 +1,98 @@
+{
+ "cuts": [
+  0.0,
+  3.35,
+  90.52,
+  95.72,
+  101.18
+ ],
+ "plan": {
+  "positive_global_styles": [
+   "islamic nasheed",
+   "a cappella",
+   "voices only",
+   "warm solo male vocal with a soft male choir",
+   "gentle, devotional, peaceful",
+   "slow, 72 bpm",
+   "D minor (hijaz flavour)",
+   "intimate room reverb",
+   "clear Arabic pronunciation"
+  ],
+  "negative_global_styles": [
+   "instruments",
+   "drums",
+   "percussion",
+   "daf",
+   "piano",
+   "strings",
+   "synth",
+   "guitar",
+   "oud",
+   "bass",
+   "beat",
+   "electronic",
+   "autotune"
+  ],
+  "sections": [
+   {
+    "section_name": "Opening salawat",
+    "positive_local_styles": [
+     "solo male voice sings this line slowly and clearly",
+     "soft choir hum underneath"
+    ],
+    "negative_local_styles": [],
+    "duration_ms": 3350,
+    "lines": [
+     "Sallallahu ala Muhammad"
+    ]
+   },
+   {
+    "section_name": "Hum under the narration",
+    "positive_local_styles": [
+     "wordless humming only, mmm and aah",
+     "soft choir pad",
+     "very calm, steady",
+     "leaves space for a spoken voice"
+    ],
+    "negative_local_styles": [
+     "lyrics",
+     "words",
+     "singing words",
+     "arabic words",
+     "english words"
+    ],
+    "duration_ms": 87170,
+    "lines": []
+   },
+   {
+    "section_name": "Salawat",
+    "positive_local_styles": [
+     "solo male voice sings this line clearly, then the choir answers it",
+     "warm and full"
+    ],
+    "negative_local_styles": [],
+    "duration_ms": 5200,
+    "lines": [
+     "Sallallahu alayhi wa sallam"
+    ]
+   },
+   {
+    "section_name": "Hum under the close",
+    "positive_local_styles": [
+     "wordless humming only",
+     "soft, settling",
+     "ends on one long held choir note fading out"
+    ],
+    "negative_local_styles": [
+     "lyrics",
+     "words",
+     "singing words",
+     "arabic words",
+     "english words"
+    ],
+    "duration_ms": 5460,
+    "lines": []
+   }
+  ]
+ }
+}

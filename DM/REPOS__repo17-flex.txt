@@ -1,0 +1,52 @@
+=== DM 1: the 17 links (send to everyone who comments REPOS) ===
+Hey! 🙌 Ye rahe saare 17 repos, reel ke order mein:
+
+SKETCH
+1 tldraw github.com/tldraw/tldraw
+2 Rough.js github.com/rough-stuff/rough
+3 anatomy github.com/wheresryan22/anatomy
+
+SCAN + BUILD
+4 3d-model-anything github.com/wesbos/3d-model-anything
+5 Blender MCP github.com/ahujasid/mcp-for-blender
+6 Three.js github.com/mrdoob/three.js
+7 vork github.com/voyager-so/vork
+
+STYLE
+8 DESIGN.md github.com/google-labs-code/design.md
+9 Hallmark github.com/Nutlope/hallmark
+10 Impeccable github.com/pbakaus/impeccable
+11 Lemo-Opuscar github.com/lemomo-ai/lemo-opuscar
+12 ComfyUI github.com/Comfy-Org/ComfyUI
+
+ANIMATE
+13 Tweakpane github.com/cocopon/tweakpane
+14 Remotion github.com/remotion-dev/remotion
+15 HyperFrames github.com/heygen-com/hyperframes
+16 video-use github.com/browser-use/video-use
+
+PREMIERE
+17 cinetic github.com/Leonxlnx/cinetic
+
+Setup next message 👇
+
+=== DM 2: the setup ===
+Setup (Claude Code / any coding agent):
+
+Agent skills, ek line each:
+npx skills add wheresryan22/anatomy -g
+npx skills add nutlope/hallmark -g
+npx skills add Leonxlnx/cinetic
+npx impeccable install
+
+Libraries:
+npm i tldraw roughjs three tweakpane
+npx create-video@latest (Remotion)
+npx hyperframes init my-video (HyperFrames)
+pip install vork (ray tracing ke liye NVIDIA RTX GPU chahiye)
+
+Apps: Blender + Blender MCP (README ke steps), ComfyUI (GPU best; CPU pe bhi chalta hai, slow).
+
+Start with DESIGN.md: apne brand ke colours, fonts aur rules ek file mein likho, phir har agent wahi style follow karega.
+
+List credit: @flxrnc. Follow Tech pe Trek for more such drops 🔥

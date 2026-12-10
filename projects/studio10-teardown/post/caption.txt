@@ -1,0 +1,24 @@
+"10 open-source tools" se Fable ban jaata hai poora creative studio? 🔍 Teardown kiya.
+
+Pehli baat: dason ek hi company ke hain, Scenario.
+
+01 Content Engine: viral format do, Claude tumhare idea pe wahi banata hai (Scenario MCP)
+02 Blender plugin: GPL-3.0, open ✓ · par generation pe credits · "500 AI models" README mein nahi mila
+03 ALTER: actor ya outfit badlo, performance wahi
+04 Kinetic Film: brief se 4K launch film, har frame code
+05 Re-shoot: ek take, 13 camera angles, ek generation
+06 GameDev OS: MIT ✓ · 86 skills (post ke video mein 64 tha)
+07 Motion Loops: 80 seamless loops, sab Canvas code
+08 Photoshop plugin: MIT ✓ · har action ka price click se pehle
+09 3D Collection: 1,342 models, ~39 GB, CC BY 4.0, free ✓
+10 Academy: 17 courses, 90 lessons
+
+Verdict: code open hai, engine Scenario ka. Skills aur plugins free mein lo, par generation pe credits lagte hain.
+
+Screens pe sab real: Scenario ke apne showcase clips aur pages, GitHub READMEs ki images, aur 3D Collection ke 4 asli models (AI-generated · CC BY 4.0 · credit: Scenario). Numbers GitHub / Hugging Face API se, 30 Nov 2026.
+List: @anstapnever
+
+👉 Free vs paid ki poori list chahiye? Comment karo "STUDIO"
+Follow · Like · Share · Save 🔖
+
+#claudecode #opensource #github #aitools #blender #photoshop #3dmodels #motiondesign #teardown #techpetrek #hinglish

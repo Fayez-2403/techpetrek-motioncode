@@ -1,0 +1,125 @@
+{
+ "note": "CAD.EXE v1 (2026-12-08). Liam (eleven_turbo_v2_5, hi, speed 1.2). Devanagari Hindi for the voice with acronyms and tool names spelled for the ear (आई-टी, एच-सेवन, एम-सिक्स, डी-एक्स-एफ, आई-एफ-सी, यू-एस-बी, कैड-एजेंट-बेंच, फ्री-कैड …), English words in English, numbers spelled. 'roman' is the caption text, token for token with 'text'. Every claim: docs/factcheck.md (F-rows noted per line).",
+ "lines": [
+  {
+   "id": "hook",
+   "gap": 0.25,
+   "facts": "F1",
+   "text": "Mechanical और Civil के सौ resume उठाओ, सब पे एक ही line मिलेगी: AutoCAD, SolidWorks, Revit।",
+   "roman": "Mechanical aur Civil ke 100 resume uthao, sab pe ek hi line milegi: AutoCAD, SolidWorks, Revit."
+  },
+  {
+   "id": "same",
+   "gap": 0.18,
+   "facts": "F1",
+   "text": "Interviewer के लिए आप सब एक जैसे हो।",
+   "roman": "Interviewer ke liye aap sab ek jaise ho."
+  },
+  {
+   "id": "turn",
+   "gap": 0.3,
+   "facts": "F2",
+   "text": "उधर आई-टी वाले AI से पूरा software बना रहे हैं। Mechanical और Civil वालो, अब आपकी बारी है।",
+   "roman": "Udhar IT waale AI se poora software bana rahe hain. Mechanical aur Civil waalo, ab aapki baari hai."
+  },
+  {
+   "id": "promise",
+   "gap": 0.22,
+   "facts": "F3-F11",
+   "text": "आज Tech पे ट्रेक पर तीन real projects, free tools और AI से, और हर एक का check भी।",
+   "roman": "Aaj Tech pe Trek par 3 real projects, free tools aur AI se, aur har ek ka check bhi.",
+   "seed": 5
+  },
+  {
+   "id": "a1",
+   "gap": 0.3,
+   "facts": "F3",
+   "text": "पहला, shaft coupling. AI ने Python script लिखी: बीस mm shaft, एच-सेवन bore, DIN keyway, चार एम-सिक्स bolts।",
+   "roman": "Pehla, shaft coupling. AI ne Python script likhi: 20 mm shaft, H7 bore, DIN keyway, 4 M6 bolts."
+  },
+  {
+   "id": "a2",
+   "gap": 0.18,
+   "facts": "F4",
+   "text": "Script चली, model बना, और check भी हुआ: कोई भी part दूसरे में घुसा नहीं।",
+   "roman": "Script chali, model bana, aur check bhi hua: koi bhi part doosre mein ghusa nahi."
+  },
+  {
+   "id": "a3",
+   "gap": 0.25,
+   "facts": "F5 F6",
+   "text": "अब सिर्फ़ एक number बदलो, बीस से तीस, और hub, keyway, bolts, सब अपने आप बदल गए, standard tables के हिसाब से।",
+   "roman": "Ab sirf ek number badlo, 20 se 30, aur hub, keyway, bolts, sab apne aap badal gaye, standard tables ke hisaab se."
+  },
+  {
+   "id": "b1",
+   "gap": 0.32,
+   "facts": "F7",
+   "text": "दूसरा, Civil वालों के लिए: एक डी-एक्स-एफ floor plan, और उसी parameter file से आई-एफ-सी बिम model: दीवारें, दरवाज़े, खिड़कियाँ, कमरे।",
+   "roman": "Doosra, Civil waalon ke liye: ek DXF floor plan, aur usi parameter file se IFC BIM model: deewarein, darwaze, khidkiyan, kamre."
+  },
+  {
+   "id": "b2",
+   "gap": 0.2,
+   "facts": "F8",
+   "text": "फिर दोनों files अलग से पढ़कर मिलाईं: areas, दीवारें, सब match।",
+   "roman": "Phir dono files alag se padhkar milaayi: areas, deewarein, sab match."
+  },
+  {
+   "id": "b3",
+   "gap": 0.3,
+   "facts": "F9",
+   "text": "और इसी check ने AI की एक गलती पकड़ी: दरवाज़े दस गुना छोटे बने थे।",
+   "roman": "Aur isi check ne AI ki ek galti pakdi: darwaze 10 guna chhote bane the."
+  },
+  {
+   "id": "b4",
+   "gap": 0.2,
+   "facts": "F9",
+   "text": "Fix किया, फिर से check, सब pass।",
+   "roman": "Fix kiya, phir se check, sab pass."
+  },
+  {
+   "id": "c1",
+   "gap": 0.32,
+   "facts": "F10",
+   "text": "तीसरा, electronics enclosure। Board बड़ा हुआ, audio jack जुड़ा, vents चाहिए, तो version two बस एक file बदलकर।",
+   "roman": "Teesra, electronics enclosure. Board bada hua, audio jack juda, vents chahiye, to version 2 bas ek file badalkar."
+  },
+  {
+   "id": "c2",
+   "gap": 0.18,
+   "facts": "F11",
+   "text": "और हर बार check: यू-एस-बी का रास्ता साफ़, ढक्कन fit, कहीं कोई टकराव नहीं।",
+   "roman": "Aur har baar check: USB ka raasta saaf, dhakkan fit, kahin koi takraav nahi."
+  },
+  {
+   "id": "r1",
+   "gap": 0.35,
+   "facts": "F13",
+   "text": "अब सच भी सुनो। नए research benchmark कैड-एजेंट-बेंच में सबसे अच्छा AI agent भी पचहत्तर percent तक ही पहुँचा।",
+   "roman": "Ab sach bhi suno. Naye research benchmark CADAgentBench mein sabse achha AI agent bhi 75 percent tak hi pahuncha."
+  },
+  {
+   "id": "r2",
+   "gap": 0.22,
+   "facts": "F13 (inference, ours)",
+   "text": "मतलब AI draft बनाएगा, पर check engineer करेगा। और जो engineer AI का काम check कर सके, resume पे वही अलग दिखेगा।",
+   "roman": "Matlab AI draft banayega, par check engineer karega. Aur jo engineer AI ka kaam check kar sake, resume pe wahi alag dikhega."
+  },
+  {
+   "id": "tools",
+   "gap": 0.3,
+   "facts": "F14-F18",
+   "text": "Tools सब open-source और free हैं: फ्री-कैड, बिल्ड-वन-टू-थ्री-डी, ओपन-स्कैड, आई-एफ-सी-ओपन-शेल, बोन्साई। बस AI assistant paid है।",
+   "roman": "Tools sab open-source aur free hain: FreeCAD, build123d, OpenSCAD, IfcOpenShell, Bonsai. Bas AI assistant paid hai."
+  },
+  {
+   "id": "cta",
+   "gap": 0.3,
+   "facts": "CTA (user's fixed line)",
+   "text": "Comment करो कैड। मैं सारे tools, beginner projects और complete setup guide FREE में डी-एम करूँगा।",
+   "roman": "Comment karo CAD. Main saare tools, beginner projects aur complete setup guide FREE mein DM karunga."
+  }
+ ]
+}

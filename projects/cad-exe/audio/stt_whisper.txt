@@ -1,0 +1,34 @@
+hook      heard: मेकानिकल और सिवल के साव रेजू में उठाव, सब पे एकी लाईं में लेगी. अटोकेड, सोलिट वरक्स, रेवेट.
+          wrote: Mechanical aur Civil ke 100 resume uthao, sab pe ek hi line milegi: AutoCAD, SolidWorks, Revit.
+same      heard: अप सब एक जैसे हो.
+          wrote: Interviewer ke liye aap sab ek jaise ho.
+turn      heard: उदर IT वाले AI से पुरा सोफ्ट्वर बना रहे हैं मेकनिकल और सिविल वालो अब आपकी बारी है
+          wrote: Udhar IT waale AI se poora software bana rahe hain. Mechanical aur Civil waalo, ab aapki baari hai.
+promise   heard: आज टेक पे ट्रेक पर तीन रील प्रोज्यक्स, फ्री टूल्स और एएशे और हरेक कच्यक भी.
+          wrote: Aaj Tech pe Trek par 3 real projects, free tools aur AI se, aur har ek ka check bhi.
+a1        heard: पहला, शाफ्ट कप्लिं, A.I. ने पाइठों स्क्रिप्त लिखी, बीस मम शाफ्ट, अट सेवन बोर, दिन कीवे, चार म्सिक्स बोल्ट्स.
+          wrote: Pehla, shaft coupling. AI ne Python script likhi: 20 mm shaft, H7 bore, DIN keyway, 4 M6 bolts.
+a2        heard: स्क्ट्चली, मोडल बना, और चेक्बि हूँऒ, कोईभी पार्त दूसरे में गूसा नहीं
+          wrote: Script chali, model bana, aur check bhi hua: koi bhi part doosre mein ghusa nahi.
+a3        heard: अप सर्फ एक नमबर बड़ो, बीस से तीस और हब, कीवे, बोल्ट्स, सब अब अबने आब बड़लगए. Standard tables के हिसाब से.
+          wrote: Ab sirf ek number badlo, 20 se 30, aur hub, keyway, bolts, sab apne aap badal gaye, standard tables ke hisaab se.
+b1        heard: तुस्रा, स्विल्वानो के लिए, एक दिएक्स अप फ्लोर प्लन, और उसी पेरमेटर फायल से अईएएप सी बिम मोडल, दीवारे, दर्वाजे, कडकिया, कम्रे.
+          wrote: Doosra, Civil waalon ke liye: ek DXF floor plan, aur usi parameter file se IFC BIM model: deewarein, darwaze, khidkiyan, kamre.
+b2        heard: फिर दोनो फायल्ज अलक से पड़कर में लाई. एर्याश, दिवारे, सब मैच.
+          wrote: Phir dono files alag se padhkar milaayi: areas, deewarein, sab match.
+b3        heard: और इसी च्यक ने एक गल्ती पक्री दर्वाजे दस गुना छोटे बने दे
+          wrote: Aur isi check ne AI ki ek galti pakdi: darwaze 10 guna chhote bane the.
+b4        heard: फिक्स्किया पिर सच्यक सब बास
+          wrote: Fix kiya, phir se check, sab pass.
+c1        heard: 3. ELECTRONICS INCLOSURE बोड बड़ा हुए, अडीो जाग जोड़ा, वेंज चाहीए, तो वर्जन 2 बस एक फाल बडल कर.
+          wrote: Teesra, electronics enclosure. Board bada hua, audio jack juda, vents chahiye, to version 2 bas ek file badalkar.
+c2        heard: और हर बार चेक वूस्पिक रास्ता साफ दखकन फिट कही कोई तक्राव नहीं
+          wrote: Aur har baar check: USB ka raasta saaf, dhakkan fit, kahin koi takraav nahi.
+r1        heard: अप सच भी सुनो! नहीं बेच्छ माख कैद एजन बेज्छ में सबसे अच्छा एएजन भी पच्छटर परस्चन्त तकी पहुचा.
+          wrote: Ab sach bhi suno. Naye research benchmark CADAgentBench mein sabse achha AI agent bhi 75 percent tak hi pahuncha.
+r2        heard: मतलब A.I. Draft बनाएगा पर चेक अंजिन्यर करेगा और जो अंजिन्यर A.I. का खाम चेक कर सके रेजुमे पे वही लग दिखेगा
+          wrote: Matlab AI draft banayega, par check engineer karega. Aur jo engineer AI ka kaam check kar sake, resume pe wahi alag dikhega.
+tools     heard: तूल्स, सब अब अपन सूर्स और फ्री हैं. फ्री काड, भिल्ड वन तू फ्री दी, अपन सकाड, अपन स्यल, भोंसाई. बस आयासिस्टिन पेड है.
+          wrote: Tools sab open-source aur free hain: FreeCAD, build123d, OpenSCAD, IfcOpenShell, Bonsai. Bas AI assistant paid hai.
+cta       heard: कमेंट करो कैद, मैं सारे टूल्स, बिगनर प्रोज्यक्स और कमप्लीट सेड़ब गाएद फ्री में दीम करोंगा.
+          wrote: Comment karo CAD. Main saare tools, beginner projects aur complete setup guide FREE mein DM karunga.

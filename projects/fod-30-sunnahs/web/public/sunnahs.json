@@ -1,0 +1,377 @@
+[
+ {
+  "id": "s01",
+  "phase": "dawn",
+  "icon": "wake",
+  "accent": [
+   "Alhamdulillah"
+  ],
+  "quote": "“All the Praises are for Allah Who has made us alive after He made us die (sleep)…”",
+  "ref": "Sahih al-Bukhari 6324",
+  "url": "https://sunnah.com/bukhari:6324",
+  "ar": "الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا، وَإِلَيْهِ النُّشُورُ",
+  "accent_ur": [
+   "الحمد",
+   "للہ"
+  ]
+ },
+ {
+  "id": "s02",
+  "phase": "dawn",
+  "icon": "siwak",
+  "accent": [
+   "siwak"
+  ],
+  "quote": "“…he used to clean his mouth with Siwak.”",
+  "ref": "Sahih al-Bukhari 245",
+  "url": "https://sunnah.com/bukhari:245",
+  "ar": "إِذَا قَامَ مِنَ اللَّيْلِ يَشُوصُ فَاهُ بِالسِّوَاكِ",
+  "accent_ur": [
+   "مسواک"
+  ]
+ },
+ {
+  "id": "s03",
+  "phase": "dawn",
+  "icon": "fajr",
+  "accent": [
+   "Fajr"
+  ],
+  "quote": "“The two rak'ahs at dawn are better than this world and what it contains.”",
+  "ref": "Sahih Muslim 725a",
+  "url": "https://sunnah.com/muslim:725a",
+  "ar": "رَكْعَتَا الْفَجْرِ خَيْرٌ مِنَ الدُّنْيَا وَمَا فِيهَا",
+  "accent_ur": [
+   "فجر"
+  ]
+ },
+ {
+  "id": "s04",
+  "phase": "dawn",
+  "icon": "wudu",
+  "accent": [
+   "wudu"
+  ],
+  "quote": "“The Prophet (ﷺ) used to perform ablution for every prayer.”",
+  "ref": "Sahih al-Bukhari 214",
+  "url": "https://sunnah.com/bukhari:214",
+  "ar": "يَتَوَضَّأُ عِنْدَ كُلِّ صَلاَةٍ",
+  "accent_ur": [
+   "وضو"
+  ]
+ },
+ {
+  "id": "s05",
+  "phase": "dawn",
+  "icon": "clock",
+  "accent": [
+   "start"
+  ],
+  "quote": "“To offer the prayers at their early stated fixed times.”",
+  "ref": "Sahih al-Bukhari 527",
+  "url": "https://sunnah.com/bukhari:527",
+  "ar": "الصَّلاَةُ عَلَى وَقْتِهَا",
+  "accent_ur": [
+   "وقت"
+  ]
+ },
+ {
+  "id": "s06",
+  "phase": "morning",
+  "icon": "comb",
+  "accent": [
+   "right"
+  ],
+  "quote": "“…to start from the right side on wearing shoes, combing his hair…”",
+  "ref": "Sahih al-Bukhari 168",
+  "url": "https://sunnah.com/bukhari:168",
+  "ar": "يُعْجِبُهُ التَّيَمُّنُ فِي تَنَعُّلِهِ وَتَرَجُّلِهِ وَطُهُورِهِ وَفِي شَأْنِهِ كُلِّهِ",
+  "accent_ur": [
+   "دائیں"
+  ]
+ },
+ {
+  "id": "s07",
+  "phase": "morning",
+  "icon": "shoes",
+  "accent": [
+   "on",
+   "off"
+  ],
+  "quote": "“…put on the right shoe first; and if you want to take them off, take the left one first.”",
+  "ref": "Sahih al-Bukhari 5855",
+  "url": "https://sunnah.com/bukhari:5855",
+  "ar": "إِذَا انْتَعَلَ أَحَدُكُمْ فَلْيَبْدَأْ بِالْيَمِينِ وَإِذَا نَزَعَ فَلْيَبْدَأْ بِالشِّمَالِ",
+  "accent_ur": [
+   "دایاں",
+   "بایاں"
+  ]
+ },
+ {
+  "id": "s08",
+  "phase": "morning",
+  "icon": "duha",
+  "accent": [
+   "Duha"
+  ],
+  "quote": "“…to pray two rak`at of Duha prayer (forenoon prayer)”",
+  "ref": "Sahih al-Bukhari 1981",
+  "url": "https://sunnah.com/bukhari:1981",
+  "ar": "وَرَكْعَتَىِ الضُّحَى",
+  "accent_ur": [
+   "چاشت"
+  ]
+ },
+ {
+  "id": "s09",
+  "phase": "morning",
+  "icon": "smile",
+  "accent": [
+   "charity"
+  ],
+  "quote": "“Your smiling in the face of your brother is charity”",
+  "ref": "Jami` at-Tirmidhi 1956 · Hasan (Darussalam)",
+  "url": "https://sunnah.com/tirmidhi:1956",
+  "ar": "تَبَسُّمُكَ فِي وَجْهِ أَخِيكَ لَكَ صَدَقَةٌ",
+  "accent_ur": [
+   "صدقہ"
+  ]
+ },
+ {
+  "id": "s10",
+  "phase": "morning",
+  "icon": "salam",
+  "accent": [
+   "don't"
+  ],
+  "quote": "“…greet those whom you know and those whom you do not Know”",
+  "ref": "Sahih al-Bukhari 12",
+  "url": "https://sunnah.com/bukhari:12",
+  "ar": "وَتَقْرَأُ السَّلاَمَ عَلَى مَنْ عَرَفْتَ وَمَنْ لَمْ تَعْرِفْ",
+  "accent_ur": [
+   "سلام"
+  ]
+ },
+ {
+  "id": "s11",
+  "phase": "midday",
+  "icon": "bowl",
+  "accent": [
+   "poor"
+  ],
+  "quote": "“To feed (the poor)…”",
+  "ref": "Sahih al-Bukhari 12",
+  "url": "https://sunnah.com/bukhari:12",
+  "ar": "تُطْعِمُ الطَّعَامَ",
+  "accent_ur": [
+   "کھانا"
+  ]
+ },
+ {
+  "id": "s12",
+  "phase": "midday",
+  "icon": "speech",
+  "accent": [
+   "good"
+  ],
+  "quote": "“…should talk what is good or keep quiet.”",
+  "ref": "Sahih al-Bukhari 6018",
+  "url": "https://sunnah.com/bukhari:6018",
+  "ar": "فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ",
+  "accent_ur": [
+   "بھلی"
+  ]
+ },
+ {
+  "id": "s13",
+  "phase": "midday",
+  "icon": "flame",
+  "accent": [
+   "angry"
+  ],
+  "quote": "“Do not become angry.”",
+  "ref": "Sahih al-Bukhari 6116",
+  "url": "https://sunnah.com/bukhari:6116",
+  "ar": "لاَ تَغْضَبْ",
+  "accent_ur": [
+   "غصہ"
+  ]
+ },
+ {
+  "id": "s14",
+  "phase": "midday",
+  "icon": "cloud",
+  "accent": [
+   "pray"
+  ],
+  "quote": "“When anything distressed the Prophet (ﷺ), he prayed.”",
+  "ref": "Sunan Abi Dawud 1319 · Hasan (Al-Albani)",
+  "url": "https://sunnah.com/abudawud:1319",
+  "ar": "إِذَا حَزَبَهُ أَمْرٌ صَلَّى",
+  "accent_ur": [
+   "نماز"
+  ]
+ },
+ {
+  "id": "s15",
+  "phase": "afternoon",
+  "icon": "tasbih",
+  "accent": [
+   "seventy"
+  ],
+  "quote": "“…I ask for forgiveness from Allah and turn to Him in repentance more than seventy times a day.”",
+  "ref": "Sahih al-Bukhari 6307",
+  "url": "https://sunnah.com/bukhari:6307",
+  "ar": "إِنِّي لأَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ فِي الْيَوْمِ أَكْثَرَ مِنْ سَبْعِينَ مَرَّةً",
+  "accent_ur": [
+   "ستر"
+  ]
+ },
+ {
+  "id": "s16",
+  "phase": "afternoon",
+  "icon": "salawat",
+  "accent": [
+   "ten"
+  ],
+  "quote": "“He who blesses me once, Allah would bless him ten times.”",
+  "ref": "Sahih Muslim 408",
+  "url": "https://sunnah.com/muslim:408",
+  "ar": "مَنْ صَلَّى عَلَىَّ وَاحِدَةً صَلَّى اللَّهُ عَلَيْهِ عَشْرًا",
+  "accent_ur": [
+   "دس"
+  ]
+ },
+ {
+  "id": "s17",
+  "phase": "afternoon",
+  "icon": "calendar",
+  "accent": [
+   "three"
+  ],
+  "quote": "“…to fast three days a month”",
+  "ref": "Sahih al-Bukhari 1981",
+  "url": "https://sunnah.com/bukhari:1981",
+  "ar": "صِيَامِ ثَلاَثَةِ أَيَّامٍ مِنْ كُلِّ شَهْرٍ",
+  "accent_ur": [
+   "تین"
+  ]
+ },
+ {
+  "id": "s18",
+  "phase": "sunset",
+  "icon": "dates",
+  "accent": [
+   "dates"
+  ],
+  "quote": "“…with some fresh dates; but if there were no fresh dates, he had a few dry dates…”",
+  "ref": "Sunan Abi Dawud 2356 · Hasan Sahih (Al-Albani)",
+  "url": "https://sunnah.com/abudawud:2356",
+  "ar": "يُفْطِرُ عَلَى رُطَبَاتٍ قَبْلَ أَنْ يُصَلِّيَ فَإِنْ لَمْ تَكُنْ رُطَبَاتٌ فَعَلَى تَمَرَاتٍ",
+  "accent_ur": [
+   "کھجور"
+  ]
+ },
+ {
+  "id": "s19",
+  "phase": "night",
+  "icon": "witr",
+  "accent": [
+   "witr"
+  ],
+  "quote": "“…to pray witr before sleeping.”",
+  "ref": "Sahih al-Bukhari 1981",
+  "url": "https://sunnah.com/bukhari:1981",
+  "ar": "وَأَنْ أُوتِرَ قَبْلَ أَنْ أَنَامَ",
+  "accent_ur": [
+   "وتر"
+  ]
+ },
+ {
+  "id": "s20",
+  "phase": "night",
+  "icon": "drop",
+  "accent": [
+   "wudu"
+  ],
+  "quote": "“Whenever you go to bed perform ablution like that for the prayer”",
+  "ref": "Sahih al-Bukhari 247",
+  "url": "https://sunnah.com/bukhari:247",
+  "ar": "إِذَا أَتَيْتَ مَضْجَعَكَ فَتَوَضَّأْ وُضُوءَكَ لِلصَّلاَةِ",
+  "accent_ur": [
+   "وضو"
+  ]
+ },
+ {
+  "id": "s21",
+  "phase": "night",
+  "icon": "sheet",
+  "accent": [
+   "bed"
+  ],
+  "quote": "“…he should shake out his bed with the inside of his waist sheet”",
+  "ref": "Sahih al-Bukhari 6320",
+  "url": "https://sunnah.com/bukhari:6320",
+  "ar": "إِذَا أَوَى أَحَدُكُمْ إِلَى فِرَاشِهِ فَلْيَنْفُضْ فِرَاشَهُ بِدَاخِلَةِ إِزَارِهِ",
+  "accent_ur": [
+   "بستر"
+  ]
+ },
+ {
+  "id": "s22",
+  "phase": "night",
+  "icon": "kursi",
+  "accent": [
+   "Ayat",
+   "al-Kursi"
+  ],
+  "quote": "“Whenever you go to bed, recite \"Ayat-al-Kursi\"…”",
+  "ref": "Sahih al-Bukhari 2311 · advice the Prophet (ﷺ) confirmed",
+  "url": "https://sunnah.com/bukhari:2311",
+  "ar": "إِذَا أَوَيْتَ إِلَى فِرَاشِكَ فَاقْرَأْ آيَةَ الْكُرْسِيِّ",
+  "accent_ur": [
+   "آیت",
+   "الکرسی"
+  ]
+ },
+ {
+  "id": "s23",
+  "phase": "night",
+  "icon": "bed",
+  "accent": [
+   "right"
+  ],
+  "quote": "“…lie [on] your right side”",
+  "ref": "Sahih al-Bukhari 247",
+  "url": "https://sunnah.com/bukhari:247",
+  "ar": "ثُمَّ اضْطَجِعْ عَلَى شِقِّكَ الأَيْمَنِ",
+  "accent_ur": [
+   "دائیں"
+  ]
+ },
+ {
+  "id": "s24",
+  "phase": "night",
+  "icon": "lamp",
+  "accent": [
+   "With",
+   "Your",
+   "name",
+   "O",
+   "Allah",
+   "I",
+   "die",
+   "and",
+   "I",
+   "live"
+  ],
+  "quote": "“Bismika Allahumma amutu wa ahya”",
+  "ref": "Sahih al-Bukhari 6324",
+  "url": "https://sunnah.com/bukhari:6324",
+  "ar": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+  "accent_ur": [
+   "تیرے",
+   "نام"
+  ]
+ }
+]

@@ -1,0 +1,36 @@
+=== DM 1 ===
+🌐 SITES (Tech pe Trek): reel ke saare tools
+
+1. MengTo/Skills: 274 agent skills, MIT
+github.com/MengTo/Skills
+Blog (ink), hotel (neoclassical), keyboard (rain), travel (endless ride + fisheye), café (particles): sab isi repo ke skills se.
+Pehle ye skill padho: agent-skills/ui/no-ai-design-slop
+
+2. Magic UI: 150+ free, open-source components
+magicui.design
+Startup page: terminal, animated-beam, number-ticker
+
+3. Aceternity UI: free components (templates paid hain)
+ui.aceternity.com
+Portfolio: container-scroll-animation, 3d-card, lens
+
+Install: npx shadcn@latest add "<component url>" (dono sites har component pe command dete hain)
+
+Reel ke 7 sites demo hain: brands aur log fictional.
+
+=== DM 2 ===
+Inspiration ke liye (links public, kuch plans paid):
+
+4. 21st.dev: 12,000+ community components. Free plan mein din ke 2 copy/install, login chahiye.
+21st.dev
+
+5. Land-book: hand-picked website gallery, daily update, Basic plan free
+land-book.com
+
+6. Scrolltide: templates, components, shaders. Components + shaders paid plans (Yearly/Lifetime) mein.
+scrolltide.co
+
+AI slop se bachne ke 3 rules:
+- Har page ka ek idea, ek hero (purple gradient + emoji cards nahi)
+- Product ka asli content dikhao, lorem ipsum nahi
+- Font + colour brand se chuno, default se nahi

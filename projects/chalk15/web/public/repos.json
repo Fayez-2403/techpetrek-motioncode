@@ -1,0 +1,141 @@
+{
+ "date": "2026-12-08",
+ "note": "stargazers_count from the GitHub REST API at the time of the page captures; shown as GitHub shows it",
+ "repos": [
+  {
+   "n": 1,
+   "name": "tldraw",
+   "repo": "tldraw/tldraw",
+   "stars": 51772,
+   "starsText": "51.8k",
+   "color": "pink",
+   "shot": "tldraw__tldraw.jpg"
+  },
+  {
+   "n": 2,
+   "name": "hairline",
+   "repo": "lucasmarkes/hairline",
+   "stars": 4665,
+   "starsText": "4.7k",
+   "color": "white",
+   "shot": "lucasmarkes__hairline.jpg"
+  },
+  {
+   "n": 3,
+   "name": "p5.js",
+   "repo": "processing/p5.js",
+   "stars": 24501,
+   "starsText": "24.5k",
+   "color": "pink",
+   "shot": "processing__p5.js.jpg"
+  },
+  {
+   "n": 4,
+   "name": "Manim",
+   "repo": "3b1b/manim",
+   "stars": 97481,
+   "starsText": "97.5k",
+   "color": "sky",
+   "shot": "3b1b__manim.jpg"
+  },
+  {
+   "n": 5,
+   "name": "sculta",
+   "repo": "wrong-nebula/sculta",
+   "stars": 13386,
+   "starsText": "13.4k",
+   "color": "peach",
+   "shot": "wrong-nebula__sculta.jpg"
+  },
+  {
+   "n": 6,
+   "name": "CADCraft",
+   "repo": "storytold/cadcraft",
+   "stars": 8866,
+   "starsText": "8.9k",
+   "color": "sky",
+   "shot": "storytold__cadcraft.jpg"
+  },
+  {
+   "n": 7,
+   "name": "anatomy",
+   "repo": "wheresryan22/anatomy",
+   "stars": 30823,
+   "starsText": "30.8k",
+   "color": "lilac",
+   "shot": "wheresryan22__anatomy.jpg"
+  },
+  {
+   "n": 8,
+   "name": "logo-design-skill",
+   "repo": "kaankiziltug/logo-design-skill",
+   "stars": 8866,
+   "starsText": "8.9k",
+   "color": "yellow",
+   "shot": "kaankiziltug__logo-design-skill.jpg"
+  },
+  {
+   "n": 9,
+   "name": "awesome-design-md",
+   "repo": "VoltAgent/awesome-design-md",
+   "stars": 137177,
+   "starsText": "137k",
+   "color": "mint",
+   "shot": "VoltAgent__awesome-design-md.jpg"
+  },
+  {
+   "n": 10,
+   "name": "oil-ui",
+   "repo": "oil-oil/oil-ui",
+   "stars": 4443,
+   "starsText": "4.4k",
+   "color": "yellow",
+   "shot": "oil-oil__oil-ui.jpg"
+  },
+  {
+   "n": 11,
+   "name": "bang-motion",
+   "repo": "bangtutorial/bang-motion",
+   "stars": 3599,
+   "starsText": "3.6k",
+   "color": "pink",
+   "shot": "bangtutorial__bang-motion.jpg"
+  },
+  {
+   "n": 12,
+   "name": "matter-js",
+   "repo": "liabru/matter-js",
+   "stars": 18741,
+   "starsText": "18.7k",
+   "color": "mint",
+   "shot": "liabru__matter-js.jpg"
+  },
+  {
+   "n": 13,
+   "name": "FilmCraft",
+   "repo": "storytold/filmcraft",
+   "stars": 19662,
+   "starsText": "19.7k",
+   "color": "lilac",
+   "shot": "storytold__filmcraft.jpg"
+  },
+  {
+   "n": 14,
+   "name": "HyperFrames",
+   "repo": "heygen-com/hyperframes",
+   "stars": 97331,
+   "starsText": "97.3k",
+   "color": "sky",
+   "shot": "heygen-com__hyperframes.jpg"
+  },
+  {
+   "n": 15,
+   "name": "Remotion",
+   "repo": "remotion-dev/remotion",
+   "stars": 78350,
+   "starsText": "78.4k",
+   "color": "yellow",
+   "shot": "remotion-dev__remotion.jpg"
+  }
+ ]
+}

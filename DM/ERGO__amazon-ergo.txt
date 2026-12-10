@@ -1,0 +1,23 @@
+=== DM 1: the 4 ways to use it (send to everyone who comments ERGO) ===
+Hey! 👋 Tumne ERGO comment kiya tha. Amazon Ergo use karne ke 4 raaste:
+
+1) Bedrock API (koi server nahi): $1 input / $3 output per million tokens, 400+ tokens/s
+https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html
+
+2) Open weights, apne hardware pe (SGLang ya vLLM):
+https://huggingface.co/Amazon-FMR/Ergo
+
+3) Apne coding tool ke andar: Claude Code, Codex, OpenCode ya Kiro (https://kiro.dev)
+
+4) Amazon SageMaker AI pe apne data se fine-tune + host
+
+Product page: https://aws.amazon.com/ergo
+
+=== DM 2: quick facts + the fine print ===
+Quick facts (Amazon ke launch page se, 1 Dec 2026):
+• 1.1T parameters, har token pe 55B active (mixture-of-experts)
+• Context 1M tokens, max output 128K
+• Licence free: run, fine-tune, modify, redistribute, commercial products bhi, bas acceptable use policy follow karni hai: https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md
+• Bedrock pe zero data retention: prompts/outputs store nahi hote, training mein use nahi hote
+• Turbo mode (Trainium3SR) 2,200 tokens/s: abhi limited preview
+Tip: weights 1.1T ke hain, self-host ke liye bade multi-GPU servers chahiye. Shuru karna ho toh Bedrock sabse aasaan hai.

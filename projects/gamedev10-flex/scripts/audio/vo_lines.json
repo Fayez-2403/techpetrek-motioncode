@@ -1,0 +1,74 @@
+{
+ "note": "Liam, energetic. Devanagari Hindi for the voice (English words in English, numbers spelled), Roman for captions. Lines play back to back with 'gap' before each; fit_timeline.py turns their word times into the picture's beats.",
+ "lines": [
+  {
+   "id": "hook",
+   "gap": 0.1,
+   "text": "ChatGPT और Codex से ट्रिपल-ए style game? ये दस GitHub repos मिलके बनाते हैं तुम्हारा पूरा game studio!",
+   "roman": "ChatGPT aur Codex se AAA-style game? Ye 10 GitHub repos milke banate hain tumhara poora game studio!",
+   "spans": {
+    "AAA-style": 2
+   }
+  },
+  {
+   "id": "r01",
+   "gap": 0.3,
+   "text": "GameFactory-3A: एक requirement दो, और coding agent Unity, Unreal, Godot और three.js में game बना देता है।",
+   "roman": "GameFactory-3A: ek requirement do, aur coding agent Unity, Unreal, Godot aur three.js mein game bana deta hai."
+  },
+  {
+   "id": "r02",
+   "gap": 0.3,
+   "text": "Unity MCP, Godot AI और Unreal MCP से Codex तीनों engines के editor live चलाता है।",
+   "roman": "Unity MCP, Godot AI aur Unreal MCP se Codex teeno engines ke editor live chalata hai."
+  },
+  {
+   "id": "r05",
+   "gap": 0.3,
+   "text": "Scenario की skills textures, skyboxes और थ्री-डी models बना देती हैं।",
+   "roman": "Scenario ki skills textures, skyboxes aur 3D models bana deti hain."
+  },
+  {
+   "id": "r06",
+   "gap": 0.3,
+   "text": "Terrain3D से Godot में पहाड़, घास और ज़मीन, साढ़े पैंसठ किलोमीटर तक।",
+   "roman": "Terrain3D se Godot mein pahaad, ghaas aur zameen, saadhe painsath kilometer tak."
+  },
+  {
+   "id": "r07",
+   "gap": 0.3,
+   "text": "Physics के लिए जोल्ट: वही engine जो होराइज़न फ़ॉरबिडन वेस्ट और डेथ स्ट्रैंडिंग टू में चला।",
+   "roman": "Physics ke liye Jolt: wahi engine jo Horizon Forbidden West aur Death Stranding 2 mein chala."
+  },
+  {
+   "id": "r08",
+   "gap": 0.3,
+   "text": "ओज़-animation characters को चलाता है: skeleton, blending और foot IK।",
+   "roman": "ozz-animation characters ko chalata hai: skeleton, blending aur foot IK."
+  },
+  {
+   "id": "r09",
+   "gap": 0.3,
+   "text": "Recast Navigation NPCs को रास्ता दिखाता है, पूरी crowd के साथ।",
+   "roman": "Recast Navigation NPCs ko raasta dikhata hai, poori crowd ke saath."
+  },
+  {
+   "id": "r10",
+   "gap": 0.3,
+   "text": "meshoptimizer के gltfpack से हमारे models छियालीस percent छोटे हो गए।",
+   "roman": "meshoptimizer ke gltfpack se hamare models 46 percent chhote ho gaye."
+  },
+  {
+   "id": "flex",
+   "gap": 0.45,
+   "text": "दस repos, एक level, एक पूरा game studio।",
+   "roman": "10 repos, ek level, ek poora game studio."
+  },
+  {
+   "id": "cta",
+   "gap": 0.4,
+   "text": "सारे दस links चाहिए? Comment करो GAME, और follow करो।",
+   "roman": "Saare 10 links chahiye? Comment karo GAME, aur follow karo."
+  }
+ ]
+}

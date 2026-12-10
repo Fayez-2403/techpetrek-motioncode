@@ -1,0 +1,1012 @@
+{
+ "hook": {
+  "take": "hook_25435fc050.json",
+  "words": [
+   {
+    "w": "Twenty-four",
+    "start": 0.0,
+    "end": 0.627
+   },
+   {
+    "w": "hours",
+    "start": 0.685,
+    "end": 1.196
+   },
+   {
+    "w": "Twenty-four",
+    "start": 1.358,
+    "end": 1.892
+   },
+   {
+    "w": "sunnahs",
+    "start": 1.95,
+    "end": 2.299
+   },
+   {
+    "w": "of",
+    "start": 2.345,
+    "end": 2.403
+   },
+   {
+    "w": "the",
+    "start": 2.45,
+    "end": 2.519
+   },
+   {
+    "w": "Prophet",
+    "start": 2.566,
+    "end": 3.053
+   },
+   {
+    "w": "peace",
+    "start": 3.193,
+    "end": 3.448
+   },
+   {
+    "w": "be",
+    "start": 3.495,
+    "end": 3.599
+   },
+   {
+    "w": "upon",
+    "start": 3.646,
+    "end": 3.889
+   },
+   {
+    "w": "him",
+    "start": 3.947,
+    "end": 4.458
+   }
+  ]
+ },
+ "day": {
+  "take": "day_c3880af3ac.json",
+  "words": [
+   {
+    "w": "Here",
+    "start": 0.0,
+    "end": 0.255
+   },
+   {
+    "w": "is",
+    "start": 0.29,
+    "end": 0.372
+   },
+   {
+    "w": "one",
+    "start": 0.441,
+    "end": 0.592
+   },
+   {
+    "w": "day",
+    "start": 0.627,
+    "end": 0.859
+   },
+   {
+    "w": "the",
+    "start": 0.894,
+    "end": 0.975
+   },
+   {
+    "w": "way",
+    "start": 1.022,
+    "end": 1.138
+   },
+   {
+    "w": "he",
+    "start": 1.184,
+    "end": 1.242
+   },
+   {
+    "w": "lived",
+    "start": 1.312,
+    "end": 1.521
+   },
+   {
+    "w": "it",
+    "start": 1.567,
+    "end": 2.09
+   }
+  ]
+ },
+ "s01": {
+  "take": "s01_56c1de4d6b.json",
+  "words": [
+   {
+    "w": "Wake",
+    "start": 0.0,
+    "end": 0.29
+   },
+   {
+    "w": "up",
+    "start": 0.325,
+    "end": 0.395
+   },
+   {
+    "w": "with",
+    "start": 0.441,
+    "end": 0.569
+   },
+   {
+    "w": "Alhamdulillah",
+    "start": 0.615,
+    "end": 1.718
+   }
+  ]
+ },
+ "s02": {
+  "take": "s02_59ea0e68b5.json",
+  "words": [
+   {
+    "w": "Clean",
+    "start": 0.0,
+    "end": 0.302
+   },
+   {
+    "w": "your",
+    "start": 0.36,
+    "end": 0.476
+   },
+   {
+    "w": "teeth",
+    "start": 0.522,
+    "end": 0.778
+   },
+   {
+    "w": "with",
+    "start": 0.824,
+    "end": 0.94
+   },
+   {
+    "w": "the",
+    "start": 0.975,
+    "end": 1.045
+   },
+   {
+    "w": "siwaak",
+    "start": 1.091,
+    "end": 2.09
+   }
+  ]
+ },
+ "s03": {
+  "take": "s03_91dafec495.json",
+  "words": [
+   {
+    "w": "Pray",
+    "start": 0.0,
+    "end": 0.302
+   },
+   {
+    "w": "the",
+    "start": 0.36,
+    "end": 0.43
+   },
+   {
+    "w": "two",
+    "start": 0.476,
+    "end": 0.627
+   },
+   {
+    "w": "rak'ahs",
+    "start": 0.708,
+    "end": 1.138
+   },
+   {
+    "w": "before",
+    "start": 1.196,
+    "end": 1.509
+   },
+   {
+    "w": "Fajr",
+    "start": 1.556,
+    "end": 2.322
+   }
+  ]
+ },
+ "s04": {
+  "take": "s04_eaf064b3bf.json",
+  "words": [
+   {
+    "w": "Make",
+    "start": 0.0,
+    "end": 0.279
+   },
+   {
+    "w": "wudu",
+    "start": 0.313,
+    "end": 0.592
+   },
+   {
+    "w": "for",
+    "start": 0.65,
+    "end": 0.743
+   },
+   {
+    "w": "every",
+    "start": 0.801,
+    "end": 1.033
+   },
+   {
+    "w": "prayer",
+    "start": 1.08,
+    "end": 1.811
+   }
+  ]
+ },
+ "s05": {
+  "take": "s05_121c39c4f0.json",
+  "words": [
+   {
+    "w": "Pray",
+    "start": 0.0,
+    "end": 0.302
+   },
+   {
+    "w": "at",
+    "start": 0.348,
+    "end": 0.418
+   },
+   {
+    "w": "the",
+    "start": 0.453,
+    "end": 0.522
+   },
+   {
+    "w": "start",
+    "start": 0.569,
+    "end": 0.859
+   },
+   {
+    "w": "of",
+    "start": 0.894,
+    "end": 0.94
+   },
+   {
+    "w": "its",
+    "start": 0.987,
+    "end": 1.115
+   },
+   {
+    "w": "time",
+    "start": 1.161,
+    "end": 1.904
+   }
+  ]
+ },
+ "s06": {
+  "take": "s06_69d0972684.json",
+  "words": [
+   {
+    "w": "Start",
+    "start": 0.0,
+    "end": 0.383
+   },
+   {
+    "w": "with",
+    "start": 0.418,
+    "end": 0.546
+   },
+   {
+    "w": "the",
+    "start": 0.58,
+    "end": 0.65
+   },
+   {
+    "w": "right",
+    "start": 0.72,
+    "end": 1.393
+   }
+  ]
+ },
+ "s07": {
+  "take": "s07_358999ee9c.json",
+  "words": [
+   {
+    "w": "Right",
+    "start": 0.0,
+    "end": 0.29
+   },
+   {
+    "w": "shoe",
+    "start": 0.337,
+    "end": 0.534
+   },
+   {
+    "w": "on",
+    "start": 0.58,
+    "end": 0.697
+   },
+   {
+    "w": "first",
+    "start": 0.778,
+    "end": 1.3
+   },
+   {
+    "w": "Left",
+    "start": 1.556,
+    "end": 1.8
+   },
+   {
+    "w": "shoe",
+    "start": 1.834,
+    "end": 2.02
+   },
+   {
+    "w": "off",
+    "start": 2.067,
+    "end": 2.194
+   },
+   {
+    "w": "first",
+    "start": 2.252,
+    "end": 2.926
+   }
+  ]
+ },
+ "s08": {
+  "take": "s08_821640c525.json",
+  "words": [
+   {
+    "w": "Pray",
+    "start": 0.0,
+    "end": 0.267
+   },
+   {
+    "w": "Duha",
+    "start": 0.325,
+    "end": 0.615
+   },
+   {
+    "w": "in",
+    "start": 0.685,
+    "end": 0.755
+   },
+   {
+    "w": "the",
+    "start": 0.789,
+    "end": 0.859
+   },
+   {
+    "w": "morning",
+    "start": 0.906,
+    "end": 1.625
+   }
+  ]
+ },
+ "s09": {
+  "take": "s09_9470005918.json",
+  "words": [
+   {
+    "w": "Smile",
+    "start": 0.0,
+    "end": 0.395
+   },
+   {
+    "w": "at",
+    "start": 0.43,
+    "end": 0.499
+   },
+   {
+    "w": "your",
+    "start": 0.546,
+    "end": 0.662
+   },
+   {
+    "w": "brother",
+    "start": 0.708,
+    "end": 1.173
+   },
+   {
+    "w": "It",
+    "start": 1.3,
+    "end": 1.44
+   },
+   {
+    "w": "is",
+    "start": 1.486,
+    "end": 1.567
+   },
+   {
+    "w": "charity",
+    "start": 1.625,
+    "end": 2.508
+   }
+  ]
+ },
+ "s10": {
+  "take": "s10_d3fdc8658e.json",
+  "words": [
+   {
+    "w": "Greet",
+    "start": 0.0,
+    "end": 0.313
+   },
+   {
+    "w": "the",
+    "start": 0.36,
+    "end": 0.43
+   },
+   {
+    "w": "people",
+    "start": 0.476,
+    "end": 0.755
+   },
+   {
+    "w": "you",
+    "start": 0.801,
+    "end": 0.894
+   },
+   {
+    "w": "know",
+    "start": 0.952,
+    "end": 1.393
+   },
+   {
+    "w": "and",
+    "start": 1.556,
+    "end": 1.695
+   },
+   {
+    "w": "the",
+    "start": 1.741,
+    "end": 1.811
+   },
+   {
+    "w": "people",
+    "start": 1.846,
+    "end": 2.101
+   },
+   {
+    "w": "you",
+    "start": 2.148,
+    "end": 2.241
+   },
+   {
+    "w": "don't",
+    "start": 2.299,
+    "end": 3.019
+   }
+  ]
+ },
+ "s11": {
+  "take": "s11_2ddd30421d.json",
+  "words": [
+   {
+    "w": "Feed",
+    "start": 0.0,
+    "end": 0.29
+   },
+   {
+    "w": "the",
+    "start": 0.325,
+    "end": 0.395
+   },
+   {
+    "w": "poor",
+    "start": 0.441,
+    "end": 1.115
+   }
+  ]
+ },
+ "s12": {
+  "take": "s12_3e27f90370.json",
+  "words": [
+   {
+    "w": "Say",
+    "start": 0.0,
+    "end": 0.244
+   },
+   {
+    "w": "what",
+    "start": 0.279,
+    "end": 0.418
+   },
+   {
+    "w": "is",
+    "start": 0.476,
+    "end": 0.557
+   },
+   {
+    "w": "good",
+    "start": 0.615,
+    "end": 1.022
+   },
+   {
+    "w": "or",
+    "start": 1.184,
+    "end": 1.324
+   },
+   {
+    "w": "keep",
+    "start": 1.382,
+    "end": 1.544
+   },
+   {
+    "w": "quiet",
+    "start": 1.614,
+    "end": 2.368
+   }
+  ]
+ },
+ "s13": {
+  "take": "s13_14a30343e9.json",
+  "words": [
+   {
+    "w": "Do",
+    "start": 0.0,
+    "end": 0.174
+   },
+   {
+    "w": "not",
+    "start": 0.244,
+    "end": 0.36
+   },
+   {
+    "w": "get",
+    "start": 0.406,
+    "end": 0.546
+   },
+   {
+    "w": "angry",
+    "start": 0.604,
+    "end": 1.347
+   }
+  ]
+ },
+ "s14": {
+  "take": "s14_55312fa63b.json",
+  "words": [
+   {
+    "w": "When",
+    "start": 0.0,
+    "end": 0.221
+   },
+   {
+    "w": "something",
+    "start": 0.279,
+    "end": 0.58
+   },
+   {
+    "w": "distresses",
+    "start": 0.627,
+    "end": 1.126
+   },
+   {
+    "w": "you",
+    "start": 1.184,
+    "end": 1.347
+   },
+   {
+    "w": "pray",
+    "start": 1.37,
+    "end": 2.136
+   }
+  ]
+ },
+ "s15": {
+  "take": "s15_8bc76b234a.json",
+  "words": [
+   {
+    "w": "Seek",
+    "start": 0.0,
+    "end": 0.313
+   },
+   {
+    "w": "forgiveness",
+    "start": 0.383,
+    "end": 1.022
+   },
+   {
+    "w": "more",
+    "start": 1.103,
+    "end": 1.265
+   },
+   {
+    "w": "than",
+    "start": 1.289,
+    "end": 1.416
+   },
+   {
+    "w": "seventy",
+    "start": 1.474,
+    "end": 1.834
+   },
+   {
+    "w": "times",
+    "start": 1.892,
+    "end": 2.206
+   },
+   {
+    "w": "a",
+    "start": 2.252,
+    "end": 2.287
+   },
+   {
+    "w": "day",
+    "start": 2.345,
+    "end": 3.065
+   }
+  ]
+ },
+ "s16": {
+  "take": "s16_9e30ae747d.json",
+  "words": [
+   {
+    "w": "Bless",
+    "start": 0.0,
+    "end": 0.313
+   },
+   {
+    "w": "him",
+    "start": 0.348,
+    "end": 0.464
+   },
+   {
+    "w": "once",
+    "start": 0.534,
+    "end": 0.906
+   },
+   {
+    "w": "and",
+    "start": 0.964,
+    "end": 1.103
+   },
+   {
+    "w": "Allah",
+    "start": 1.161,
+    "end": 1.37
+   },
+   {
+    "w": "blesses",
+    "start": 1.393,
+    "end": 1.718
+   },
+   {
+    "w": "you",
+    "start": 1.776,
+    "end": 1.881
+   },
+   {
+    "w": "ten",
+    "start": 1.95,
+    "end": 2.148
+   },
+   {
+    "w": "times",
+    "start": 2.218,
+    "end": 3.019
+   }
+  ]
+ },
+ "s17": {
+  "take": "s17_a87881f374.json",
+  "words": [
+   {
+    "w": "Fast",
+    "start": 0.0,
+    "end": 0.36
+   },
+   {
+    "w": "three",
+    "start": 0.406,
+    "end": 0.627
+   },
+   {
+    "w": "days",
+    "start": 0.662,
+    "end": 0.882
+   },
+   {
+    "w": "a",
+    "start": 0.917,
+    "end": 0.952
+   },
+   {
+    "w": "month",
+    "start": 0.998,
+    "end": 1.625
+   }
+  ]
+ },
+ "s18": {
+  "take": "s18_25536b834f.json",
+  "words": [
+   {
+    "w": "Break",
+    "start": 0.0,
+    "end": 0.279
+   },
+   {
+    "w": "your",
+    "start": 0.325,
+    "end": 0.441
+   },
+   {
+    "w": "fast",
+    "start": 0.499,
+    "end": 0.789
+   },
+   {
+    "w": "with",
+    "start": 0.836,
+    "end": 0.975
+   },
+   {
+    "w": "dates",
+    "start": 1.033,
+    "end": 1.811
+   }
+  ]
+ },
+ "s19": {
+  "take": "s19_c406ce89e2.json",
+  "words": [
+   {
+    "w": "Pray",
+    "start": 0.0,
+    "end": 0.302
+   },
+   {
+    "w": "the",
+    "start": 0.36,
+    "end": 0.43
+   },
+   {
+    "w": "witr",
+    "start": 0.476,
+    "end": 0.72
+   },
+   {
+    "w": "prayer",
+    "start": 0.778,
+    "end": 1.057
+   },
+   {
+    "w": "before",
+    "start": 1.126,
+    "end": 1.393
+   },
+   {
+    "w": "you",
+    "start": 1.428,
+    "end": 1.521
+   },
+   {
+    "w": "sleep",
+    "start": 1.579,
+    "end": 2.322
+   }
+  ]
+ },
+ "s20": {
+  "take": "s20_f1fccd6073.json",
+  "words": [
+   {
+    "w": "Make",
+    "start": 0.0,
+    "end": 0.279
+   },
+   {
+    "w": "wudu",
+    "start": 0.313,
+    "end": 0.592
+   },
+   {
+    "w": "before",
+    "start": 0.662,
+    "end": 0.952
+   },
+   {
+    "w": "bed",
+    "start": 0.998,
+    "end": 1.533
+   }
+  ]
+ },
+ "s21": {
+  "take": "s21_d5a294c596.json",
+  "words": [
+   {
+    "w": "Shake",
+    "start": 0.0,
+    "end": 0.313
+   },
+   {
+    "w": "out",
+    "start": 0.348,
+    "end": 0.453
+   },
+   {
+    "w": "your",
+    "start": 0.499,
+    "end": 0.615
+   },
+   {
+    "w": "bed",
+    "start": 0.673,
+    "end": 1.3
+   }
+  ]
+ },
+ "s22": {
+  "take": "s22_41f4fb524e.json",
+  "words": [
+   {
+    "w": "Recite",
+    "start": 0.0,
+    "end": 0.464
+   },
+   {
+    "w": "Ayat",
+    "start": 0.522,
+    "end": 0.731
+   },
+   {
+    "w": "al-Kursi",
+    "start": 0.778,
+    "end": 1.672
+   }
+  ]
+ },
+ "s23": {
+  "take": "s23_54ebb5b642.json",
+  "words": [
+   {
+    "w": "Lie",
+    "start": 0.0,
+    "end": 0.267
+   },
+   {
+    "w": "down",
+    "start": 0.302,
+    "end": 0.488
+   },
+   {
+    "w": "on",
+    "start": 0.534,
+    "end": 0.604
+   },
+   {
+    "w": "your",
+    "start": 0.639,
+    "end": 0.743
+   },
+   {
+    "w": "right",
+    "start": 0.778,
+    "end": 0.975
+   },
+   {
+    "w": "side",
+    "start": 1.022,
+    "end": 1.765
+   }
+  ]
+ },
+ "s24": {
+  "take": "s24_597a6b8272.json",
+  "words": [
+   {
+    "w": "And",
+    "start": 0.0,
+    "end": 0.174
+   },
+   {
+    "w": "sleep",
+    "start": 0.244,
+    "end": 0.546
+   },
+   {
+    "w": "saying",
+    "start": 0.615,
+    "end": 1.08
+   },
+   {
+    "w": "With",
+    "start": 1.242,
+    "end": 1.44
+   },
+   {
+    "w": "Your",
+    "start": 1.474,
+    "end": 1.637
+   },
+   {
+    "w": "name",
+    "start": 1.707,
+    "end": 2.032
+   },
+   {
+    "w": "O",
+    "start": 2.078,
+    "end": 2.148
+   },
+   {
+    "w": "Allah",
+    "start": 2.276,
+    "end": 2.659
+   },
+   {
+    "w": "I",
+    "start": 2.728,
+    "end": 2.775
+   },
+   {
+    "w": "die",
+    "start": 2.902,
+    "end": 3.204
+   },
+   {
+    "w": "and",
+    "start": 3.262,
+    "end": 3.379
+   },
+   {
+    "w": "I",
+    "start": 3.448,
+    "end": 3.483
+   },
+   {
+    "w": "live",
+    "start": 3.576,
+    "end": 4.319
+   }
+  ]
+ },
+ "end": {
+  "take": "end_44118c3e07.json",
+  "words": [
+   {
+    "w": "You",
+    "start": 0.0,
+    "end": 0.174
+   },
+   {
+    "w": "don't",
+    "start": 0.209,
+    "end": 0.372
+   },
+   {
+    "w": "need",
+    "start": 0.418,
+    "end": 0.615
+   },
+   {
+    "w": "all",
+    "start": 0.65,
+    "end": 0.766
+   },
+   {
+    "w": "twenty-four",
+    "start": 0.813,
+    "end": 1.625
+   },
+   {
+    "w": "Pick",
+    "start": 1.881,
+    "end": 2.101
+   },
+   {
+    "w": "one",
+    "start": 2.194,
+    "end": 2.426
+   },
+   {
+    "w": "and",
+    "start": 2.45,
+    "end": 2.543
+   },
+   {
+    "w": "start",
+    "start": 2.601,
+    "end": 2.868
+   },
+   {
+    "w": "tonight",
+    "start": 2.914,
+    "end": 3.669
+   }
+  ]
+ }
+}

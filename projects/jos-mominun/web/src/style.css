@@ -1,0 +1,39 @@
+/* Overlay type. Authored in 1080x1920 units; #ov is scaled to the capture size in main.js. */
+html { overflow: hidden; background: #000; }
+body { margin: 0; background: #000; }
+#stage { position: relative; }
+#gl { position: absolute; left: 0; top: 0; display: block; }
+#ov { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 0 0; pointer-events: none;
+  color: #F4EBDD; font-family: 'Cormorant', serif; }
+.scrim { position: absolute; left: 0; right: 0; top: 0; height: 1920px;
+  background: linear-gradient(180deg, rgba(0,0,0,0) 0px, rgba(0,0,0,0) 880px, rgba(2,4,8,0.42) 1180px, rgba(2,4,8,0.55) 1920px); }
+.scrim2 { position: absolute; left: 0; right: 0; top: 0; height: 1920px;
+  background: linear-gradient(180deg, rgba(0,0,0,0) 860px, rgba(2,4,8,0.38) 1040px, rgba(2,4,8,0.42) 1440px, rgba(2,4,8,0.2) 1700px, rgba(0,0,0,0) 1920px); }
+.topscrim { position: absolute; left: 0; right: 0; top: 0; height: 330px;
+  background: linear-gradient(180deg, rgba(0,0,0,0.34), rgba(0,0,0,0)); }
+
+.brand { position: absolute; top: 132px; left: 0; width: 1080px; display: flex; justify-content: center; align-items: center; gap: 14px; }
+.brand .disc { width: 46px; height: 46px; border-radius: 50%; overflow: hidden; position: relative; background: #0B2925;
+  box-shadow: 0 0 0 1.5px rgba(213,183,125,0.85), 0 2px 12px rgba(0,0,0,0.6); }
+.brand .disc img { position: absolute; width: 97px; left: -25.5px; top: -7.3px; }
+.brand .handle { font-size: 30px; font-weight: 600; letter-spacing: 0.01em; color: #F4EBDD; text-shadow: 0 2px 10px rgba(0,0,0,0.85); }
+
+.blk { position: absolute; left: 60px; width: 960px; top: 1000px; display: flex; flex-direction: column; align-items: center; }
+.ar { direction: rtl; text-align: center; font-family: 'AmiriQuran', serif; font-size: 74px; line-height: 1.72; width: 960px;
+  word-spacing: 4px; text-shadow: 0 3px 20px rgba(0,0,0,0.9), 0 0 3px rgba(0,0,0,0.85); }
+.ar .w { display: inline-block; }
+.ar .mk { color: #D5B77D; font-size: 0.82em; }
+.en { margin-top: 6px; text-align: center; font-style: italic; font-weight: 500; font-size: 42px; line-height: 1.24; width: 920px;
+  text-shadow: 0 2px 14px rgba(0,0,0,0.95), 0 0 2px rgba(0,0,0,0.9); }
+.en .w, .tf .w { display: inline-block; white-space: pre; }
+.lab { margin-top: 24px; font-size: 26px; font-weight: 600; color: #D5B77D; letter-spacing: 0.015em; text-shadow: 0 2px 10px rgba(0,0,0,0.95); }
+.tf { margin-top: 4px; text-align: center; font-size: 32px; line-height: 1.3; width: 900px; color: rgba(244,235,221,0.9);
+  text-shadow: 0 2px 12px rgba(0,0,0,0.95), 0 0 2px rgba(0,0,0,0.9); }
+
+/* cover */
+.cov { position: absolute; left: 60px; width: 960px; top: 1110px; display: flex; flex-direction: column; align-items: center; }
+.cov .t-ar { direction: rtl; text-align: center; font-family: 'AmiriQuran', serif; font-size: 92px; line-height: 1.62; color: #F4EBDD;
+  text-shadow: 0 4px 26px rgba(0,0,0,0.95); }
+.cov .t-en { text-align: center; font-style: italic; font-weight: 600; font-size: 54px; line-height: 1.15; margin-top: 4px; text-shadow: 0 3px 18px rgba(0,0,0,0.95); }
+.cov .t-ref { margin-top: 26px; font-size: 32px; font-weight: 600; color: #D5B77D; text-shadow: 0 2px 10px rgba(0,0,0,0.95); }
+.cov .mk { color: #D5B77D; font-size: 0.8em; }

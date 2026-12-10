@@ -1,0 +1,37 @@
+=== DM 1 ===
+Hey! 🎶 Feed ka Muqabla ka asli design:
+
+1) Fan-out on write (PUSH, Bhejo party): post aate hi har follower ki home timeline (cache) mein us post ka ID daal do. Feed kholna = ready list padhna. Read fast, write mehnga.
+
+2) Fan-out on read (PULL, Maango party): post sirf author ke paas rehta hai. Feed khule tab sabke posts laao, merge karo, sort karo. Write sasta, read slow (500 logon ko follow karne wale ki feed = 500 jagah se fetch).
+
+3) Push kyun? Twitter ke engineers ke talk (2012-13) mein: 300K QPS timelines padhne pe, sirf 6,000 requests per second writes pe. Reads zyada hain, toh mehnat write ke waqt karo.
+
+4) Celebrity problem: Lady Gaga ke 31 million followers = ek tweet, 31 million inbox. Fan-out mein 5 minute tak lag jaate the.
+
+=== DM 2 ===
+✅ Best practices (Twitter + System Design Primer):
+
+• Hybrid: aam users = push; bahut zyada followers wale = pull. Feed khulte waqt dono merge karo. Twitter ka plan: "merge in her timeline at read time".
+
+• Timeline mein poora post nahi, sirf post ID. Post ka data alag store/cache se aata hai.
+
+• Timeline chhoti rakho: Twitter ki home timeline max 800 entries. Primer: "several hundred tweets" per timeline.
+
+• Sirf active users ko fan-out: Twitter pe jo 30 din se login nahi hua, uski timeline cache mein nahi. Wapas aaye toh DB se rebuild.
+
+• Fan-out background queue mein: post karna fast rahe. (Twitter: "Queues back up all the time for high value fanouts".)
+
+• Fan-out slow ho toh reply original se pehle aa sakta hai: serve time pe re-order karo.
+
+=== DM 3 ===
+🎯 Interview favourite: "Design Twitter / Instagram feed". Bolna: read vs write ratio → push, celebrity threshold → hybrid, timeline cache (sirf IDs, limit), inactive users skip, async fan-out, merge + sort at read time.
+
+📚 Padho:
+1 High Scalability (Twitter's "Timelines at Scale" talk ka summary): highscalability.com/the-architecture-twitter-uses-to-deal-with-150m-active-users/
+2 Raffi Krikorian, Timelines at Scale (InfoQ talk): infoq.com/presentations/Twitter-Timeline-Scalability/
+3 System Design Primer, Design Twitter: github.com/donnemartin/system-design-primer/blob/master/solutions/system_design/twitter/README.md
+4 Book: Designing Data-Intensive Applications (Martin Kleppmann), Chapter 1 (Twitter home timeline example)
+
+Note: Twitter ke numbers 2012-13 ke hain; Instagram/X aaj kaise karte hain, hum nahi bata rahe. Mehfil fictional hai 🎶
+Tech pe Trek

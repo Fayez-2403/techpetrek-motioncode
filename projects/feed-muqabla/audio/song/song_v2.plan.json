@@ -1,0 +1,221 @@
+{
+ "cuts": [
+  0.0,
+  6.261,
+  9.401,
+  29.315,
+  37.956,
+  48.303000000000004,
+  55.158,
+  65.277,
+  68.467,
+  74.121
+ ],
+ "plan": {
+  "positive_global_styles": [
+   "qawwali",
+   "sufi qawwali mehfil",
+   "harmonium lead",
+   "tabla",
+   "dholak",
+   "group hand claps (taali)",
+   "male chorus",
+   "warm, smooth and joyful",
+   "acoustic live room",
+   "100 bpm"
+  ],
+  "negative_global_styles": [
+   "electronic drums",
+   "edm",
+   "trap",
+   "rock",
+   "electric guitar",
+   "western pop",
+   "autotune",
+   "synth bass"
+  ],
+  "sections": [
+   {
+    "section_name": "Hook",
+    "positive_local_styles": [
+     "instrumental",
+     "soft harmonium aalap opening",
+     "light tabla taps",
+     "slowly building"
+    ],
+    "negative_local_styles": [
+     "vocals",
+     "singing",
+     "humming",
+     "choir",
+     "lyrics",
+     "voice",
+     "chanting",
+     "aalap vocals"
+    ],
+    "duration_ms": 6261,
+    "lines": []
+   },
+   {
+    "section_name": "Chorus: Feed ka Muqabla",
+    "positive_local_styles": [
+     "male qawwali chorus singing these Hindi words clearly together",
+     "bold and joyful",
+     "big hand claps on every beat",
+     "full tabla"
+    ],
+    "negative_local_styles": [],
+    "duration_ms": 3140,
+    "lines": [
+     "आज की महफ़िल में, मुक़ाबला!"
+    ]
+   },
+   {
+    "section_name": "Party Bhejo",
+    "positive_local_styles": [
+     "instrumental",
+     "steady qawwali groove under spoken dialogue",
+     "harmonium riffs",
+     "tabla and dholak",
+     "hand claps",
+     "confident"
+    ],
+    "negative_local_styles": [
+     "vocals",
+     "singing",
+     "humming",
+     "choir",
+     "lyrics",
+     "voice",
+     "chanting",
+     "aalap vocals"
+    ],
+    "duration_ms": 19914,
+    "lines": []
+   },
+   {
+    "section_name": "Party Maango",
+    "positive_local_styles": [
+     "instrumental",
+     "brighter harmonium melody, a reply",
+     "lighter tabla",
+     "hand claps",
+     "playful"
+    ],
+    "negative_local_styles": [
+     "vocals",
+     "singing",
+     "humming",
+     "choir",
+     "lyrics",
+     "voice",
+     "chanting",
+     "aalap vocals"
+    ],
+    "duration_ms": 8641,
+    "lines": []
+   },
+   {
+    "section_name": "Taunts",
+    "positive_local_styles": [
+     "instrumental",
+     "dramatic, more intense tabla",
+     "rising harmonium",
+     "tension"
+    ],
+    "negative_local_styles": [
+     "vocals",
+     "singing",
+     "humming",
+     "choir",
+     "lyrics",
+     "voice",
+     "chanting",
+     "aalap vocals"
+    ],
+    "duration_ms": 10347,
+    "lines": []
+   },
+   {
+    "section_name": "Taraazu",
+    "positive_local_styles": [
+     "instrumental",
+     "soft and thoughtful",
+     "gentle harmonium chords",
+     "light tabla",
+     "no claps"
+    ],
+    "negative_local_styles": [
+     "vocals",
+     "singing",
+     "humming",
+     "choir",
+     "lyrics",
+     "voice",
+     "chanting",
+     "aalap vocals"
+    ],
+    "duration_ms": 6855,
+    "lines": []
+   },
+   {
+    "section_name": "Milan",
+    "positive_local_styles": [
+     "instrumental",
+     "joyful full qawwali band",
+     "fast hand claps",
+     "harmonium and tabla together",
+     "celebration"
+    ],
+    "negative_local_styles": [
+     "vocals",
+     "singing",
+     "humming",
+     "choir",
+     "lyrics",
+     "voice",
+     "chanting",
+     "aalap vocals"
+    ],
+    "duration_ms": 10119,
+    "lines": []
+   },
+   {
+    "section_name": "Chorus: Gharana nahi",
+    "positive_local_styles": [
+     "male qawwali chorus singing these Hindi words clearly together",
+     "triumphant",
+     "hand claps",
+     "full tabla"
+    ],
+    "negative_local_styles": [],
+    "duration_ms": 3190,
+    "lines": [
+     "दोनों का मिलन, यही है जवाब!"
+    ]
+   },
+   {
+    "section_name": "Outro",
+    "positive_local_styles": [
+     "instrumental",
+     "warm resolution",
+     "harmonium drone",
+     "claps fading",
+     "final chord"
+    ],
+    "negative_local_styles": [
+     "vocals",
+     "singing",
+     "humming",
+     "choir",
+     "lyrics",
+     "voice",
+     "chanting",
+     "aalap vocals"
+    ],
+    "duration_ms": 5654,
+    "lines": []
+   }
+  ]
+ }
+}

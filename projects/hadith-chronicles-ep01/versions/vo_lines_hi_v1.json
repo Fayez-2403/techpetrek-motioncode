@@ -1,0 +1,144 @@
+{
+ "note": "THE VISITOR OF THREE NIGHTS — a retelling of Sahih al-Bukhari 2311 (sunnah.com/bukhari:2311, Book 40 Hadith 11). Every chunk maps to a sentence of the hadith (docs/factcheck.md). 'hi' is what the narrator reads (Hindustani, Devanagari); 'en' is the English subtitle. Quoted speech follows the hadith's own wording (Arabic + sunnah.com English). The narrator never recites the Qur'an; 2:255 appears on screen only, text from Quran.com.",
+ "voice": {
+  "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+  "name": "George",
+  "model": "eleven_multilingual_v2",
+  "stability": 0.55,
+  "similarity": 0.8,
+  "style": 0.15,
+  "speed": 1.18,
+  "seed": 11
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "gap": 0.3,
+   "chunks": [
+    {
+     "hi": "तीन रातें, एक अजनबी, और रमज़ान की ज़कात का ग़ल्ला।",
+     "en": "Three nights. One stranger. And the Zakat food of Ramadan."
+    }
+   ],
+   "seed": 23
+  },
+  {
+   "id": "duty",
+   "gap": 0.4,
+   "chunks": [
+    {
+     "hi": "अबू हुरैरा रज़ियल्लाहु अन्हु बयान करते हैं,",
+     "en": "Abu Hurairah (may Allah be pleased with him) narrates:"
+    },
+    {
+     "hi": "कि रसूलुल्लाह सल्लल्लाहु अलैहि वसल्लम ने उन्हें रमज़ान की ज़कात की हिफ़ाज़त सौंपी।",
+     "en": "Allah's Messenger ﷺ put him in charge of guarding the Zakat of Ramadan."
+    }
+   ]
+  },
+  {
+   "id": "night1",
+   "gap": 0.45,
+   "chunks": [
+    {
+     "hi": "एक आने वाला आया, और ग़ल्ले से मुट्ठियाँ भरने लगा।",
+     "en": "Someone came and began taking handfuls of the food."
+    },
+    {
+     "hi": "उन्होंने उसे पकड़ लिया: अल्लाह की क़सम, मैं तुम्हें रसूलुल्लाह सल्लल्लाहु अलैहि वसल्लम के पास ले जाऊँगा।",
+     "en": "He seized him: “By Allah, I will take you to Allah's Messenger ﷺ.”"
+    },
+    {
+     "hi": "वो बोला: मैं मोहताज हूँ, घर वालों का बोझ है, सख़्त ज़रूरत है।",
+     "en": "He said: “I am needy, I have dependents, and I am in great need.”"
+    },
+    {
+     "hi": "तो उन्होंने उसे छोड़ दिया।",
+     "en": "So he let him go."
+    }
+   ]
+  },
+  {
+   "id": "morning1",
+   "gap": 0.4,
+   "chunks": [
+    {
+     "hi": "सुबह नबी-ए-करीम सल्लल्लाहु अलैहि वसल्लम ने पूछा: तुम्हारे क़ैदी ने क्या किया?",
+     "en": "In the morning the Prophet ﷺ asked: “What did your prisoner do?”"
+    },
+    {
+     "hi": "उन्होंने वजह बताई, तो आप ने फ़रमाया: उसने झूठ बोला है, और वो फिर आएगा।",
+     "en": "He gave the reason, and the Prophet ﷺ said: “He lied to you, and he will return.”"
+    }
+   ]
+  },
+  {
+   "id": "nights23",
+   "gap": 0.4,
+   "chunks": [
+    {
+     "hi": "दूसरी रात वो फिर आया, वही मजबूरी, और वादा कि अब नहीं आऊँगा।",
+     "en": "On the second night he came again: the same need, and a promise not to return."
+    },
+    {
+     "hi": "सुबह फिर वही जवाब मिला।",
+     "en": "In the morning, the same answer: he lied, and he will return."
+    },
+    {
+     "hi": "तीसरी रात उन्होंने कहा: ये तीसरी बार है, तुम कहते हो नहीं आओगे, और फिर आ जाते हो।",
+     "en": "On the third night he said: “This is the third time. You claim you will not return, and then you return.”"
+    }
+   ]
+  },
+  {
+   "id": "virtue",
+   "gap": 0.4,
+   "chunks": [
+    {
+     "hi": "वो बोला: मुझे छोड़ दो, मैं तुम्हें ऐसे कलिमात सिखाता हूँ जिनसे अल्लाह तुम्हें फ़ायदा देगा।",
+     "en": "He said: “Let me go, and I will teach you words by which Allah will benefit you.”"
+    },
+    {
+     "hi": "जब बिस्तर पर जाओ, आयतुल कुर्सी पढ़ो, शुरू से आख़िर तक।",
+     "en": "“When you go to your bed, recite Ayat al-Kursi, from its beginning to its end.”"
+    },
+    {
+     "hi": "अल्लाह की तरफ़ से तुम पर एक निगहबान रहेगा, और सुबह तक शैतान तुम्हारे क़रीब नहीं आएगा।",
+     "en": "“A guardian from Allah will remain with you, and no devil will come near you until morning.”"
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "gap": 0.9,
+   "chunks": [
+    {
+     "hi": "सुबह आप सल्लल्लाहु अलैहि वसल्लम ने फ़रमाया: उसने सच कहा, हालाँकि वो बड़ा झूठा है।",
+     "en": "In the morning the Prophet ﷺ said: “He told you the truth, though he is a great liar.”"
+    },
+    {
+     "hi": "जानते हो, तीन रातों से तुम किससे बात कर रहे थे?",
+     "en": "“Do you know whom you have been speaking to for three nights?”"
+    },
+    {
+     "hi": "वो शैतान था।",
+     "en": "“That was a Shaytan.”"
+    }
+   ]
+  },
+  {
+   "id": "sunnah",
+   "gap": 0.6,
+   "chunks": [
+    {
+     "hi": "तो आज रात, सोने से पहले, आयतुल कुर्सी पढ़िए।",
+     "en": "So tonight, before you sleep, recite Ayat al-Kursi."
+    },
+    {
+     "hi": "सहीह अल-बुख़ारी, हदीस नंबर तेईस सौ ग्यारह।",
+     "en": "Sahih al-Bukhari, Hadith 2311."
+    }
+   ]
+  }
+ ]
+}

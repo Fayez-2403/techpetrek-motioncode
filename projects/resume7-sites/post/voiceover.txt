@@ -1,0 +1,38 @@
+# Voiceover: resume7-sites (61.8 s)
+# Voice: ElevenLabs Liam eleven_turbo_v2_5 hi speed 1.2 seed 5
+
+[ 0.05- 8.88] h01
+  Roman : Sirf resume leke ghum rahe ho? Banao khud ka portfolio, blog aur website, aur flex karo apne projects, in GitHub tools ke saath. Woh bhi zero AI slop!
+  TTS   : सिर्फ़ resume लेके घूम रहे हो? बनाओ खुद का portfolio, blog और website, और flex करो अपने projects, इन GitHub tools के साथ। वो भी zero AI slop!
+
+[ 9.35-15.13] s01
+  Roman : Portfolio ke liye Aceternity UI ke free components: scroll karo, aur project ki screen seedhi ho jaati hai.
+  TTS   : Portfolio के लिए ऐस-इटर्निटी UI के free components: scroll करो, और project की screen सीधी हो जाती है।
+
+[15.60-23.15] s02
+  Roman : Startup ke liye Magic UI, 150 se zyada open-source components: terminal khud type karta hai, aur beams ek-ek tool tak jaati hain.
+  TTS   : Startup के लिए Magic UI, one fifty से ज़्यादा open-source components: terminal खुद type करता है, और beams एक-एक tool तक जाती हैं।
+
+[23.60-29.70] s03
+  Roman : Blogs ke liye Meng To ki Skills repo, 274 skills: ink drawing scroll pe khud banti hai.
+  TTS   : Blogs के लिए मेंग टो की Skills रिपो, two seventy four skills: ink drawing scroll पे खुद बनती है।
+
+[30.10-36.23] s04
+  Roman : Hotel ke liye usi repo ka neoclassical skill: badi heading, kitaab jaise fonts, aur ledger jaisi booking.
+  TTS   : Hotel के लिए उसी रिपो का neoclassical skill: बड़ी heading, किताब जैसे fonts, और ledger जैसी booking।
+
+[36.60-43.46] s05
+  Roman : Product page? Ye keyboard photo nahi, poora 3D mein bana hai, aur baarish ki boondein keys pe tikti hain, phir gir jaati hain.
+  TTS   : Product page? ये keyboard photo नहीं, पूरा 3D में बना है, और बारिश की बूँदें keys पे टिकती हैं, फिर गिर जाती हैं।
+
+[43.85-49.15] s06
+  Roman : Travel ke liye endless ride: road kabhi khatam nahi hoti, aur scroll karo toh lens fisheye ban jaata hai.
+  TTS   : Travel के लिए endless ride: road कभी ख़त्म नहीं होती, और scroll करो तो lens fisheye बन जाता है।
+
+[49.60-53.91] s07
+  Roman : Aur café ke liye particles: cursor ghumao, aur chai bhaap ban ke udd jaati hai.
+  TTS   : और café के लिए particles: cursor घुमाओ, और chai भाप बन के उड़ जाती है।
+
+[54.35-61.13] c01
+  Roman : Saare tools ke links chahiye? Comment karo SITES, main DM mein bhej dunga. Aur follow karo Tech pe Trek.
+  TTS   : सारे tools के links चाहिए? Comment करो SITES, मैं DM में भेज दूँगा। और follow करो Tech पे Trek।

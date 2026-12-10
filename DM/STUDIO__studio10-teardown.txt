@@ -1,0 +1,30 @@
+=== DM 1: the teardown list (send to everyone who comments STUDIO) ===
+Hey! 🙌 Ye rahi poori teardown list. 10 tools, sab Scenario ke:
+
+OPEN CODE / FREE
+• Blender plugin (GPL-3.0) github.com/scenario-labs/blender-plugin
+• GameDev OS (MIT, 86 skills) github.com/scenario-labs/skills
+• Photoshop plugin (MIT) github.com/scenario-labs/photoshop-plugin
+• 3D Collection (CC BY 4.0, 1,342 models) huggingface.co/datasets/scenario-labs/3d-collection
+• Motion Loops (80 Canvas loops) scenario.com/explorations/motion-loops
+
+SHOWCASE PAGES (skill free, generation pe credits)
+• Content Engine scenario.com/explorations/content-engine
+• ALTER scenario.com/explorations/alter
+• Kinetic Film scenario.com/explorations/kinetic-film
+• Re-shoot scenario.com/explorations/one-take-many-angles
+
+LEARN
+• Academy (17 courses, 90 lessons) learn.scenario.com
+
+Kaam ki baat next message 👇
+
+=== DM 2: what it really costs ===
+Kaam ki baat:
+• Plugins aur skills ka code free hai. Par images, video ya 3D generate karne ke liye Scenario account + API chahiye, aur har generation credits (CU) leta hai. Price button pe click se pehle dikhta hai.
+• Photoshop plugin: unke README ke hisaab se Starter plan ya upar.
+• Skills ek line mein: npx skills add scenario-labs/skills
+• 3D Collection seedha download karo: CC BY 4.0, credit "Scenario" do. Sab models AI-generated hain.
+• Post mein "500 AI models" (Blender) README mein kahin nahi mila, aur GameDev OS ke video mein 64 likha tha; repo mein abhi 86 skills hain.
+
+List credit: @anstapnever. Follow Tech pe Trek for more teardowns 🔍

@@ -1,0 +1,66 @@
+{
+ "fps": 60,
+ "duration": 38.976,
+ "beats": {
+  "hook": 0.1,
+  "ergo": 1.4,
+  "prompt": 2.608,
+  "n31": 3.479,
+  "chess": 5.255,
+  "hook_end": 6.462,
+  "demos": 6.662,
+  "n24": 6.662,
+  "blackhole": 7.44,
+  "fourier": 9.007,
+  "drawing": 10.273,
+  "demos_end": 11.538,
+  "arch": 11.788,
+  "trillion": 12.473,
+  "n55": 14.946,
+  "active": 15.608,
+  "bedrock": 16.351,
+  "n400": 16.896,
+  "arch_end": 18.754,
+  "price": 18.954,
+  "dollar": 19.198,
+  "free": 21.102,
+  "commercial": 21.589,
+  "seven": 22.959,
+  "one": 25.665,
+  "price_end": 26.338,
+  "cta": 26.638,
+  "four": 27.323,
+  "w_bedrock": 28.449,
+  "w_hf": 29.831,
+  "w_tools": 31.479,
+  "w_sage": 33.302,
+  "setup": 35.81,
+  "comment": 36.657,
+  "kw": 37.238,
+  "cta_end": 37.876,
+  "end": 38.976
+ },
+ "lines": {
+  "hook": [
+   0.1,
+   6.462
+  ],
+  "demos": [
+   6.662,
+   11.538
+  ],
+  "arch": [
+   11.788,
+   18.754
+  ],
+  "price": [
+   18.954,
+   26.338
+  ],
+  "cta": [
+   26.638,
+   37.876
+  ]
+ },
+ "note": "fitted to the voice by scripts/audio/fit_timeline.py"
+}

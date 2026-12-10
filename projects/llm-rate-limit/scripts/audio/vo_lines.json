@@ -1,0 +1,112 @@
+{
+ "note": "Liam (eleven_turbo_v2_5, hi). Devanagari Hindi for the voice, English words in English, numbers spelled; Roman for captions (one Roman word per spoken token, spans for spelled numbers). Every fact: docs/factcheck.md (all numbers are the diagram's illustrative ones). fit_timeline.py turns the word times into the picture's beats.",
+ "lines": [
+  {
+   "id": "hook",
+   "gap": 0.12,
+   "text": "Prompt context window में fit था, फिर भी API ने four twenty-nine दे दिया। क्यों?",
+   "roman": "Prompt context window mein fit tha, phir bhi API ne 429 de diya. Kyun?",
+   "spans": {
+    "429": 2
+   }
+  },
+  {
+   "id": "turn",
+   "gap": 0.25,
+   "text": "क्योंकि context window और rate limit दो अलग चीज़ें हैं।",
+   "roman": "Kyunki context window aur rate limit do alag cheezein hain."
+  },
+  {
+   "id": "source",
+   "gap": 0.2,
+   "text": "अक्षय शिंदे के diagram पे, एक request के साथ चलो।",
+   "roman": "Akshay Shinde ke diagram pe, ek request ke saath chalo."
+  },
+  {
+   "id": "identity",
+   "gap": 0.2,
+   "text": "Gateway पहले API key से पहचानता है: organization, project, principal, client के भेजे पे भरोसा नहीं।",
+   "roman": "Gateway pehle API key se pehchaanta hai: organization, project, principal, client ke bheje pe bharosa nahi."
+  },
+  {
+   "id": "estimate",
+   "gap": 0.2,
+   "text": "फिर LLM gateway tokens estimate करता है: input दो हज़ार, max output एक हज़ार, तो तीन हज़ार reserve।",
+   "roman": "Phir LLM gateway tokens estimate karta hai: input 2,000, max output 1,000, toh 3,000 reserve.",
+   "spans": {
+    "2,000": 2,
+    "1,000": 2,
+    "3,000": 2
+   }
+  },
+  {
+   "id": "limits",
+   "gap": 0.2,
+   "text": "Limits तीन हैं: RPM, TPM और concurrency। दस token की call हो या दस हज़ार की, RPM में दोनों एक।",
+   "roman": "Limits teen hain: RPM, TPM aur concurrency. 10 token ki call ho ya 10,000 ki, RPM mein dono ek.",
+   "spans": {
+    "10,000": 2
+   }
+  },
+  {
+   "id": "bucket",
+   "gap": 0.2,
+   "text": "मान लो token bucket है: सात हज़ार में से तीन हज़ार reserve, चार हज़ार बचे, और हर second दो हज़ार भरते हैं।",
+   "roman": "Maan lo token bucket hai: 7,000 mein se 3,000 reserve, 4,000 bache, aur har second 2,000 bharte hain.",
+   "spans": {
+    "7,000": 2,
+    "3,000": 2,
+    "4,000": 2,
+    "2,000": 2
+   }
+  },
+  {
+   "id": "race",
+   "gap": 0.25,
+   "text": "दो gateways ने एक साथ तीन हज़ार देखा, दोनों admit, छह हज़ार खर्च। इसलिए check और reserve, एक atomic step।",
+   "roman": "Do gateways ne ek saath 3,000 dekha, dono admit, 6,000 kharch. Isliye check aur reserve, ek atomic step.",
+   "spans": {
+    "3,000": 2,
+    "6,000": 2
+   }
+  },
+  {
+   "id": "decision",
+   "gap": 0.25,
+   "text": "सारे scopes pass तो admit, वरना queue, या four twenty-nine, Retry-After के साथ।",
+   "roman": "Saare scopes pass toh admit, warna queue, ya 429, Retry-After ke saath.",
+   "spans": {
+    "429": 2
+   }
+  },
+  {
+   "id": "slot",
+   "gap": 0.2,
+   "text": "Admit होते ही बीस में से बीसवाँ concurrency slot इसका, stream ख़त्म होने तक।",
+   "roman": "Admit hote hi 20 mein se beesvaan concurrency slot iska, stream khatam hone tak."
+  },
+  {
+   "id": "reconcile",
+   "gap": 0.25,
+   "text": "जवाब में input दो हज़ार, output छह सौ, तो बचे चार सौ वापस quota में।",
+   "roman": "Jawaab mein input 2,000, output 600, toh bache 400 wapas quota mein.",
+   "spans": {
+    "2,000": 2,
+    "600": 2,
+    "400": 2
+   }
+  },
+  {
+   "id": "thesis",
+   "gap": 0.3,
+   "text": "Rate limit counter नहीं, पूरी pipeline है: estimate, reserve, admit, reconcile।",
+   "roman": "Rate limit counter nahi, poori pipeline hai: estimate, reserve, admit, reconcile."
+  },
+  {
+   "id": "cta",
+   "gap": 0.3,
+   "text": "Diagrams का link चाहिए? Comment करो LIMIT, और follow करो Tech पे Trek।",
+   "roman": "Diagrams ka link chahiye? Comment karo LIMIT, aur follow karo Tech pe Trek."
+  }
+ ]
+}

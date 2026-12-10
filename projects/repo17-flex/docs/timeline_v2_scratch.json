@@ -1,0 +1,80 @@
+{
+ "fps": 60,
+ "duration": 53.817,
+ "bpm": 120,
+ "note": "One timeline for picture (web/src/main.js) and sound (scripts/audio/score.py). Station i is in focus at first + i*step.",
+ "hook": {
+  "flash": [
+   0.0,
+   1.959
+  ],
+  "rewind": [
+   1.959,
+   2.866
+  ],
+  "title_land": [
+   2.866,
+   3.284
+  ],
+  "pads": {
+   "first": 3.184,
+   "step": 0.07
+  },
+  "counter": [
+   3.184,
+   5.215
+  ],
+  "dive": [
+   4.765,
+   6.765
+  ]
+ },
+ "station": {
+  "first": 6.765,
+  "step": 2.0,
+  "count": 17,
+  "sketch": [
+   -1.2,
+   -0.55
+  ],
+  "scan": [
+   -0.55,
+   -0.15
+  ],
+  "style": [
+   -0.15,
+   0.2
+  ],
+  "alive": 0.2,
+  "plaque": -0.15
+ },
+ "finale": {
+  "rise": [
+   39.165,
+   41.765
+  ],
+  "gold": [
+   40.365,
+   43.165
+  ],
+  "board_on": 43.165,
+  "dive": [
+   43.365,
+   45.965
+  ],
+  "buttons_in": [
+   45.965,
+   46.115,
+   46.265,
+   46.415
+  ],
+  "presses": [
+   46.595,
+   47.097,
+   47.51,
+   48.034
+  ],
+  "comment": 50.484,
+  "end": 53.817
+ }
+}

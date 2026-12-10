@@ -1,0 +1,33 @@
+{
+ "note": "English-only carousel voice (user, 2026-12-02): Liam, eleven_turbo_v2_5, language en, speed 1.1, seed 5. One line per page; 'text' is what Liam reads, 'caption' what the page shows. Every claim is a row in docs/factcheck.md.",
+ "lines": [
+  {
+   "id": "p1",
+   "text": "Amazon's new open model, Ergo. One prompt, thirty-one words, and it built a full chess game. No human input.",
+   "caption": "Amazon's new open model, Ergo. One prompt, 31 words, and it built a full chess game. No human input.",
+   "spans": {}
+  },
+  {
+   "id": "p2",
+   "text": "One point one trillion parameters, only fifty-five billion active. Over four hundred tokens a second. Free weights. And number one among U.S. open-weights models for coding.",
+   "caption": "1.1 trillion parameters, only 55 billion active. Over 400 tokens a second. Free weights. And number one among U.S. open-weights models for coding.",
+   "spans": {
+    "1.1": 3,
+    "400": 2
+   }
+  },
+  {
+   "id": "p3",
+   "text": "Four ways to use it: the Bedrock API, open weights on your own servers, inside Claude Code or Keero, or fine-tune it on SageMaker.",
+   "caption": "4 ways to use it: the Bedrock API, open weights on your own servers, inside Claude Code or Kiro, or fine-tune it on SageMaker.",
+   "spans": {
+    "4": 1
+   }
+  },
+  {
+   "id": "p4",
+   "text": "Follow Tech pay Trek for daily AI drops, and comment ERGO for the setup guide.",
+   "caption": "Follow Tech pe Trek for daily AI drops, and comment ERGO for the setup guide."
+  }
+ ]
+}

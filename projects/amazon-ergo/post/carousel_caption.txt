@@ -1,0 +1,11 @@
+Amazon Ergo: 31 words ka ek prompt → poora chess game ♟️ (swipe →, sound on: English voiceover)
+
+1/4 the prompt and the file Ergo wrote
+2/4 the numbers: 1.1T params (55B active), 400+ tokens/s, free licence, #1 US open-weights on coding benchmarks
+3/4 use karne ke 4 raaste
+4/4 follow @techpetrek for daily AI drops
+
+Comment "ERGO" aur setup guide DM mein 📩
+Source: aboutamazon.com/amazon-ergo (1 Dec 2026). Benchmarks: Amazon's own runs.
+
+#amazon #aws #ai #openweights #llm #techpetrek

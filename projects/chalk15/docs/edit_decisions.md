@@ -1,0 +1,19 @@
+# Edit decisions: Mera AI, ek chalk: 15 repos
+
+| When | Decision | Why | Alternative rejected |
+|---|---|---|---|
+| brief | Our own story: a Mumbai rooftop from golden hour to night. One chalk stick (the AI) draws all 15 by itself while the chai on the parapet goes cold. The chalk starts and ends beside the chai. | The user asked for "same style, different depictions and storylines". The chai is the clock; the loop is the joke. | Re-using the reference's driveway and its objects (a bicycle, an ice-cream truck): that would be a copy. |
+| brief | One continuous camera, no hard cuts until the end card. | The reference's core grammar: the film is one patch of ground after another. | A cut per repo. |
+| brief | Every depiction is an Indian everyday object doing the repo's real job: a gullak, a 1BHK plan, a pressure cooker, carrom, kirana signs, a chai app. | It is an idea only this channel would film; it passes cover-the-logo. | Generic icons (gears, rockets, stars). |
+| facts | Stars: the API's stargazers_count on 8 Dec 2026, shown the way GitHub rounds them. | Exact, sourced numbers only. | The numbers in the source post. |
+| facts | r07 re-voiced from "cutaway" to "parts". The cooker comes apart into labelled parts. | The anatomy README never shows a cutaway; its examples come apart into assemblies. | Keeping the line because it sounded better. |
+| voice | Liam, turbo v2.5, speed 1.2, seed 5. Brand spoken "Tech पे Trek". | The channel voice. Scribe and faster-whisper both checked every line. | v3 (accent drift, user's earlier verdict). |
+| picture | Label row moved up to about 0.62-0.70 H (D0 4.85, LZ0 0.65). | Instagram's bottom overlay covered the owner/repo row. | Smaller labels. |
+| picture | Each board is left only after its payoff word (PAY table). Every glide is at least 0.45 s. | The camera used to leave before the rangoli or the tile finished. | A fixed hold per board. |
+| picture | The hook holds on the "15" until 4.92 s. | v1 left at 4.6 s, so "15 GitHub repos." landed on empty floor. | Starting the "15" earlier. |
+| picture | The string lights hang at 5.0 m on 5.1 m bamboo poles (they were at about 4 m). String 0's pole stands at (2.0, 7.05). A warm bulb light sits over the chai. | In v1 the descent passed 0.4 m from the pole, which read as a black slab at 54.75 s. At 4 m the wires and bulbs also crossed the lens at 14.02, 17.0-18.47 and 26.67 s. A per-frame clearance check (every frame's camera, every wire, bulb and pole within 1.5 m inside the frustum) now reports CLEAR for all 3575 frames. At night the coping was black. | Pole at (−6.0, 5.9): it stood in the hook and the final frame. Pole at (−2.0, 7.0): string 0 crossed board 3 at 11-14 s. Moving the final camera inside the pole: it crossed string 0's bulbs. |
+| picture | HyperFrames card 1.45×, frames and tile 1.3×. Manim / anatomy / Remotion reframed. Water tank moved to the back-east corner. | Code unreadable on a phone. Labels cut at the frame edge. The tank cut into the Remotion board. | Leaving the card at its first size and cropping tighter (the label row left the frame). |
+| picture | v4: owner/repo line 0.066 → 0.086 board units (capped at 1.32 wide), stars 0.084 → 0.092. | The 360 px phone test of v3 read the owner/repo line at about 8 px. | Moving the line onto the polaroid (too small to read there). |
+| sound | Score from the picture's own 253 events. A 130 ms stop, then DHAMAKA un-ducked with +4 dB. | The hit must be the loudest quarter (measured: 40.25-40.50 s). | A stock track. |
+| sound | The first Rhodes chord on frame 0 (was 0.25 s). | QA found 0.24 s of lead silence. | A fade-in. |
+| end | Chalkboard end card: the 15 with stars, comment CHALK, follow @techpetrek. The chalk rolls into the tray after "Trek". | The list is the post; the roll on "pe" made Scribe hear "Tech with Rek". | A web-footer logo card. |

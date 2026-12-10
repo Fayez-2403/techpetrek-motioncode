@@ -1,0 +1,36 @@
+{
+  "_note": "FICTIONAL educational 1BHK layout. Not checked for structure, building bye-laws, fire or municipal approval. Not for construction.",
+  "units": "mm",
+  "name": "Techpe Trek demo 1BHK",
+  "wall_height": 3000,
+  "slab_depth": 150,
+  "walls": [
+    {"id": "W1", "kind": "exterior", "t": 230, "a": [-115, 0], "b": [9115, 0]},
+    {"id": "W2", "kind": "exterior", "t": 230, "a": [9000, 115], "b": [9000, 6885]},
+    {"id": "W3", "kind": "exterior", "t": 230, "a": [9115, 7000], "b": [-115, 7000]},
+    {"id": "W4", "kind": "exterior", "t": 230, "a": [0, 6885], "b": [0, 115]},
+    {"id": "W5", "kind": "interior", "t": 115, "a": [5000, 115], "b": [5000, 6885]},
+    {"id": "W6", "kind": "interior", "t": 115, "a": [5057.5, 4000], "b": [8885, 4000]},
+    {"id": "W7", "kind": "interior", "t": 115, "a": [7200, 4057.5], "b": [7200, 6885]}
+  ],
+  "doors": [
+    {"id": "D1", "name": "Main door", "wall": "W1", "at": 1500, "width": 1000, "height": 2100, "swing": "in"},
+    {"id": "D2", "name": "Bedroom door", "wall": "W5", "at": 2300, "width": 900, "height": 2100, "swing": "out"},
+    {"id": "D3", "name": "Kitchen door", "wall": "W5", "at": 5100, "width": 800, "height": 2100, "swing": "out"},
+    {"id": "D4", "name": "Bath door", "wall": "W6", "at": 2600, "width": 750, "height": 2100, "swing": "in"}
+  ],
+  "windows": [
+    {"id": "N1", "wall": "W4", "at": 2600, "width": 1500, "sill": 900, "height": 1200},
+    {"id": "N2", "wall": "W1", "at": 3100, "width": 1200, "sill": 900, "height": 1200},
+    {"id": "N3", "wall": "W1", "at": 6400, "width": 1500, "sill": 900, "height": 1200},
+    {"id": "N4", "wall": "W2", "at": 1300, "width": 1200, "sill": 900, "height": 1200},
+    {"id": "N5", "wall": "W3", "at": 2400, "width": 1000, "sill": 1050, "height": 1050},
+    {"id": "N6", "wall": "W2", "at": 5100, "width": 600, "sill": 1500, "height": 600}
+  ],
+  "rooms": [
+    {"id": "R1", "name": "Living + Dining", "x0": 115, "y0": 115, "x1": 4942.5, "y1": 6885},
+    {"id": "R2", "name": "Bedroom", "x0": 5057.5, "y0": 115, "x1": 8885, "y1": 3942.5},
+    {"id": "R3", "name": "Kitchen", "x0": 5057.5, "y0": 4057.5, "x1": 7142.5, "y1": 6885, "label_dx": 300},
+    {"id": "R4", "name": "Bath", "x0": 7257.5, "y0": 4057.5, "x1": 8885, "y1": 6885}
+  ]
+}

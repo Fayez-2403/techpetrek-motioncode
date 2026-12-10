@@ -1,0 +1,92 @@
+{
+ "note": "VO for the teardown reel. Devanagari Hindi for the voice (English words in English, numbers spelled for the TTS), Roman for captions. Lines are spoken in order; fit_timeline.py places them back to back with 'gap' seconds before each and builds the picture's beats from the word times.",
+ "lines": [
+  {
+   "id": "hook1",
+   "gap": 0.12,
+   "text": "ये post कहती है, दस open-source tools से Fable बन जाता है एक पूरा creative studio।",
+   "roman": "Ye post kehti hai, das open-source tools se Fable ban jaata hai ek poora creative studio."
+  },
+  {
+   "id": "hook2",
+   "gap": 0.3,
+   "text": "सच में? चलो teardown करते हैं, और पहली बात: दसों tools एक ही company के हैं, Scenario।",
+   "roman": "Sach mein? Chalo teardown karte hain, aur pehli baat: dason tools ek hi company ke hain, Scenario."
+  },
+  {
+   "id": "t01",
+   "gap": 0.4,
+   "text": "Content Engine में viral video का format दो, और क्लॉड तुम्हारे idea पे वही बना देता है।",
+   "roman": "Content Engine mein viral video ka format do, aur Claude tumhare idea pe wahi bana deta hai."
+  },
+  {
+   "id": "t02",
+   "gap": 0.35,
+   "text": "Blender plugin का code open है, GPL, पर हर generation पे credits लगते हैं।",
+   "roman": "Blender plugin ka code open hai, GPL, par har generation pe credits lagte hain."
+  },
+  {
+   "id": "t03",
+   "gap": 0.35,
+   "text": "ALTER से actor या outfit बदलो, performance वही रहती है।",
+   "roman": "ALTER se actor ya outfit badlo, performance wahi rehti hai."
+  },
+  {
+   "id": "t04",
+   "gap": 0.35,
+   "text": "Kinetic Film brief से फ़ोर-के launch film बनाता है, हर frame code में।",
+   "roman": "Kinetic Film brief se 4K launch film banata hai, har frame code mein."
+  },
+  {
+   "id": "t05",
+   "gap": 0.35,
+   "text": "Re-shoot एक take से तेरह camera angles निकाल देता है।",
+   "roman": "Re-shoot ek take se 13 camera angles nikaal deta hai."
+  },
+  {
+   "id": "t06",
+   "gap": 0.35,
+   "text": "GameDev OS एम-आई-टी license है, और उसमें छियासी skills हैं।",
+   "roman": "GameDev OS MIT license hai, aur usmein 86 skills hain."
+  },
+  {
+   "id": "t07",
+   "gap": 0.35,
+   "text": "Motion Loops में अस्सी seamless loops हैं, सब कैनवस code।",
+   "roman": "Motion Loops mein 80 seamless loops hain, sab Canvas code."
+  },
+  {
+   "id": "t08",
+   "gap": 0.35,
+   "text": "Photoshop plugin हर action का price click से पहले दिखाता है।",
+   "roman": "Photoshop plugin har action ka price click se pehle dikhata hai."
+  },
+  {
+   "id": "t09",
+   "gap": 0.35,
+   "text": "थ्री-डी Collection में तेरह सौ बयालीस models हैं, बिल्कुल free।",
+   "roman": "3D Collection mein 1,342 models hain, bilkul free.",
+   "spans": {
+    "1,342": 3
+   }
+  },
+  {
+   "id": "t10",
+   "gap": 0.35,
+   "text": "और Academy में सत्रह courses, नब्बे lessons।",
+   "roman": "Aur Academy mein 17 courses, 90 lessons."
+  },
+  {
+   "id": "verdict",
+   "gap": 0.5,
+   "text": "तो verdict: code open है, engine Scenario का, और generation पे credits लगते हैं।",
+   "roman": "To verdict: code open hai, engine Scenario ka, aur generation pe credits lagte hain."
+  },
+  {
+   "id": "cta",
+   "gap": 0.45,
+   "text": "Free और paid की पूरी list चाहिए? Comment करो STUDIO, और follow करो।",
+   "roman": "Free aur paid ki poori list chahiye? Comment karo STUDIO, aur follow karo."
+  }
+ ]
+}

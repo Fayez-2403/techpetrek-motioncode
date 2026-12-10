@@ -1,0 +1,78 @@
+{
+  "dxf": {
+    "wall_segments": 17,
+    "doors": 4,
+    "door_widths": [
+      750,
+      800,
+      900,
+      1000
+    ],
+    "windows": 6,
+    "room_areas": {
+      "Living + Dining": 32.68,
+      "Bedroom": 14.65,
+      "Kitchen": 5.9,
+      "Bath": 4.6
+    },
+    "outer_bbox": [
+      9230,
+      7230
+    ],
+    "units": 4
+  },
+  "ifc": {
+    "schema": "IFC4",
+    "walls": 7,
+    "openings": 10,
+    "filled_openings": 10,
+    "doors": 4,
+    "door_widths": [
+      750,
+      800,
+      900,
+      1000
+    ],
+    "windows": 6,
+    "spaces": {
+      "Living + Dining": 32.6822,
+      "Bedroom": 14.6498,
+      "Kitchen": 5.8953,
+      "Bath": 4.6018
+    },
+    "slabs": 1,
+    "contained": 18
+  },
+  "glb": "exports/house.glb",
+  "glb_parts": 18,
+  "glb_note": "IFC read back with our own IfcExtrudedAreaSolid reader (ifcopenshell.geom blocked by Application Control)",
+  "checks": {
+    "doors_dxf_eq_ifc": true,
+    "door_widths_dxf_eq_ifc": true,
+    "windows_dxf_eq_ifc": true,
+    "every_opening_filled": true,
+    "room_areas_dxf_eq_ifc": true,
+    "outer_footprint_mm": [
+      9230,
+      7230
+    ],
+    "ifc_long_wall_length_mm": [
+      9230.0,
+      9230.0
+    ],
+    "footprint_dxf_eq_ifc": true,
+    "ifc_wall_height_mm": 3000.0,
+    "wall_height_ok": true,
+    "wall_volume_m3_ifc": 23.8223,
+    "wall_volume_m3_hand": 23.8223,
+    "wall_volume_match": true,
+    "wall_wall_clash": [],
+    "no_wall_clash": true,
+    "door_window_vs_wall_clash_m3": [],
+    "no_filling_clash": true,
+    "all_solids_manifold": true,
+    "dxf_units_mm": true,
+    "total_room_area_m2": 57.83,
+    "all_pass": true
+  }
+}

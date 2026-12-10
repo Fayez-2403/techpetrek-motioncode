@@ -1,0 +1,89 @@
+{
+ "note": "Liam, clear explainer (stability 0.4, similarity 0.75, speed 1.2, seed 5). Devanagari Hindi for the voice (English words in English, numbers spelled), Roman for captions. Every claim is a row in docs/factcheck.md. Lines play back to back with 'gap' before each; fit_timeline.py turns their word times into the picture's beats.",
+ "lines": [
+  {
+   "id": "hook",
+   "gap": 0.1,
+   "text": "India में दस करोड़ से ज़्यादा लोग diabetes के साथ जी रहे हैं, और सबकी कहानी एक छोटी सी चाबी से शुरू होती है: insulin.",
+   "roman": "India mein 10 crore se zyada log diabetes ke saath jee rahe hain, aur sabki kahaani ek chhoti si chaabi se shuru hoti hai: insulin."
+  },
+  {
+   "id": "meal",
+   "gap": 0.3,
+   "text": "खाना खाते ही glucose blood में आता है, और pancreas के बीटा cells उसे sense करके insulin छोड़ते हैं।",
+   "roman": "Khaana khaate hi glucose blood mein aata hai, aur pancreas ke beta cells use sense karke insulin chhodte hain."
+  },
+  {
+   "id": "key",
+   "gap": 0.25,
+   "text": "Insulin चाबी की तरह muscle और fat cells के दरवाज़े खोलता है, ताकि glucose अंदर जाके energy बने।",
+   "roman": "Insulin chaabi ki tarah muscle aur fat cells ke darwaze kholta hai, taaki glucose andar jaake energy bane."
+  },
+  {
+   "id": "liver",
+   "gap": 0.25,
+   "text": "Liver में insulin extra glucose को ग्लाइकोजन बना के store करवाता है, और blood sugar वापस normal पे आ जाती है।",
+   "roman": "Liver mein insulin extra glucose ko glycogen bana ke store karwata hai, aur blood sugar wapas normal pe aa jaati hai."
+  },
+  {
+   "id": "t1",
+   "gap": 0.35,
+   "text": "Type one diabetes में immune system बीटा cells को ख़त्म कर देता है: चाबी बनती ही नहीं, इसलिए insulin बाहर से लेना पड़ता है।",
+   "roman": "Type 1 diabetes mein immune system beta cells ko khatam kar deta hai: chaabi banti hi nahi, isliye insulin bahar se lena padta hai."
+  },
+  {
+   "id": "t2",
+   "gap": 0.35,
+   "text": "Type two, जो दस में से नौ cases हैं: चाबी बनती है, पर ताले जाम हो जाते हैं, यानी insulin resistance, और pancreas ज़्यादा मेहनत करके थकने लगता है।",
+   "roman": "Type 2, jo 10 mein se 9 cases hain: chaabi banti hai, par taale jaam ho jaate hain, yaani insulin resistance, aur pancreas zyada mehnat karke thakne lagta hai."
+  },
+  {
+   "id": "fasting",
+   "gap": 0.35,
+   "text": "Test तीन हैं। पहला, आठ घंटे बिना कुछ खाए fasting sugar: सौ से कम normal, और एक सौ छब्बीस या ऊपर diabetes.",
+   "roman": "Test teen hain. Pehla, 8 ghante bina kuch khaaye fasting sugar: 100 se kam normal, aur 126 ya upar diabetes.",
+   "spans": {
+    "126": 3
+   }
+  },
+  {
+   "id": "ogtt",
+   "gap": 0.25,
+   "text": "दूसरा, पचहत्तर ग्राम glucose पीके दो घंटे बाद: एक सौ चालीस से कम normal, दो सौ या ऊपर diabetes.",
+   "roman": "Doosra, 75 gram glucose peeke 2 ghante baad: 140 se kam normal, 200 ya upar diabetes.",
+   "spans": {
+    "140": 3,
+    "200": 2
+   }
+  },
+  {
+   "id": "a1c",
+   "gap": 0.25,
+   "text": "तीसरा, एच-बी-ए-वन-सी, जो पिछले दो-तीन महीने का average दिखाता है, क्योंकि sugar red blood cells पे चिपक जाती है: साढ़े छह percent या ऊपर diabetes.",
+   "roman": "Teesra, HbA1c, jo pichhle 2-3 mahine ka average dikhata hai, kyunki sugar red blood cells pe chipak jaati hai: 6.5 percent ya upar diabetes.",
+   "spans": {
+    "HbA1c": 1,
+    "2-3": 1,
+    "6.5": 2
+   }
+  },
+  {
+   "id": "pre",
+   "gap": 0.3,
+   "text": "इनके बीच का zone prediabetes कहलाता है, और confirm करने के लिए doctor usually test दोबारा करवाते हैं।",
+   "roman": "Inke beech ka zone prediabetes kehlaata hai, aur confirm karne ke liye doctor usually test dobara karwate hain."
+  },
+  {
+   "id": "harm",
+   "gap": 0.3,
+   "text": "सालों तक high sugar आँखों, kidney, nerves और दिल की blood vessels को नुकसान पहुँचाती है।",
+   "roman": "Saalon tak high sugar aankhon, kidney, nerves aur dil ki blood vessels ko nuksaan pahunchati hai."
+  },
+  {
+   "id": "cta",
+   "gap": 0.3,
+   "text": "ये machine किसी अपने को भेजो, और तीनों tests के numbers चाहिए, तो comment करो SUGAR.",
+   "roman": "Ye machine kisi apne ko bhejo, aur teeno tests ke numbers chahiye, to comment karo SUGAR."
+  }
+ ]
+}

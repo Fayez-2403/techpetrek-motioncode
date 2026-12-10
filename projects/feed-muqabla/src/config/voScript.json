@@ -194,10 +194,10 @@
    "id": "cta",
    "who": "liam",
    "scene": "cta",
-   "cap": "Comment karo FEED, poora design DM mein. Tech pe Trek!",
-   "tts": "Comment करो feed, पूरा design DM में. टेक पे Trek!",
+   "cap": "Comment karo FEED, poora design DM mein. Tech pe Trek: complex tech, simple, aur interesting!",
+   "tts": "Comment करो feed, पूरा design DM में. टेक पे ट्रेक: complex tech, simple, और interesting!",
    "pre": 0,
-   "post": 0.9,
+   "post": 0.5,
    "take": "liam_b"
   }
  ]

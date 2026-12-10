@@ -1,0 +1,5 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+/* Each site styles itself (its own fonts, colours, tokens) inside its root element. Nothing global beyond the reset. */
+html, body, #root { margin: 0; padding: 0; }
+html { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }

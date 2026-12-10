@@ -1,0 +1,70 @@
+{
+ "note": "VO lines for v2. Each line is placed so its 'anchor' word starts at 'target' (a time, or a timeline expression resolved by scripts/audio/fit_timeline.py). The hook's word times set the flash/rewind/title; the CTA's words set the presses.",
+ "lines": [
+  {
+   "id": "hook",
+   "cue": "flash-forward through the finished studio, then the rewind on the pause",
+   "text": "ये पूरा थ्री-डी motion studio... सिर्फ़ सत्रह गिटहब repos से बना है।",
+   "roman": "Ye poora 3D motion studio... sirf 17 GitHub repos se bana hai.",
+   "anchor": "ये",
+   "target": 0.12,
+   "seed": 9
+  },
+  {
+   "id": "sketch",
+   "cue": "tldraw in focus at 6.0",
+   "text": "पहले हर shot का sketch और plan बनता है।",
+   "roman": "Pehle har shot ka sketch aur plan banta hai.",
+   "anchor": "sketch",
+   "target": "first+0.05"
+  },
+  {
+   "id": "build",
+   "cue": "3d-model-anything at 12.0, Blender 14.0, Three.js 16.0",
+   "text": "फिर असली थ्री-डी आता है: scan, Blender और Three.js।",
+   "roman": "Phir asli 3D aata hai: scan, Blender aur Three.js.",
+   "anchor": "scan",
+   "target": "T3"
+  },
+  {
+   "id": "style",
+   "cue": "DESIGN.md at 20.0, Hallmark 22.0",
+   "text": "अब style, तुम्हारे brand का, बिना AI look के।",
+   "roman": "Ab style, tumhare brand ka, bina AI look ke.",
+   "anchor": "style",
+   "target": "T7-0.3"
+  },
+  {
+   "id": "motion",
+   "cue": "Tweakpane at 30.0, Remotion 32.0",
+   "text": "फिर motion, sliders से लेकर code से बनी video तक।",
+   "roman": "Phir motion, sliders se lekar code se bani video tak.",
+   "anchor": "sliders",
+   "target": "T12-0.4"
+  },
+  {
+   "id": "premiere",
+   "cue": "cinetic's curtains open at 38.2",
+   "text": "और आख़िर में... प्रीमियर!",
+   "roman": "Aur aakhir mein... premiere!",
+   "anchor": "प्रीमियर",
+   "target": "T16+0.2"
+  },
+  {
+   "id": "studio",
+   "cue": "the gold path passes every station",
+   "text": "सब मिलकर बनता है, एक पूरा studio।",
+   "roman": "Sab milkar banta hai, ek poora studio.",
+   "anchor": "studio",
+   "target": "board_on-0.5"
+  },
+  {
+   "id": "cta",
+   "cue": "after the drop at 45.2; each button pressed on its word",
+   "text": "Follow, like, share, save करो... और comment करो REPOS, सारे 17 links DM में मिलेंगे।",
+   "roman": "Follow, like, share, save karo... aur comment karo REPOS, saare 17 links DM mein milenge.",
+   "anchor": "Follow",
+   "target": "presses0"
+  }
+ ]
+}

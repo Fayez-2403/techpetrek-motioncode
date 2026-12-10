@@ -1,0 +1,17 @@
+{
+ "img_w": 1210,
+ "img_h": 1056,
+ "px": [
+  163,
+  145,
+  1146,
+  916
+ ],
+ "mm": [
+  -115,
+  7115,
+  9115,
+  -115
+ ],
+ "note": "pixel box of the outer wall faces; mm box = [x_left, y_top, x_right, y_bottom] in plan mm (y up)"
+}

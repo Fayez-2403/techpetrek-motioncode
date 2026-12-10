@@ -1,0 +1,66 @@
+{
+ "hs_gaga": {
+  "url": "https://highscalability.com/the-architecture-twitter-uses-to-deal-with-150m-active-users/",
+  "phrase": "up to 5 minutes for a tweet to flow",
+  "box": {
+   "x": 25,
+   "y": 369.84375,
+   "width": 361.984375,
+   "height": 190.3125
+  },
+  "viewport": [
+   412,
+   880
+  ],
+  "scale": 2.5,
+  "captured": "2026-11-28T09:25:26.148Z"
+ },
+ "hs_qps": {
+  "url": "https://highscalability.com/the-architecture-twitter-uses-to-deal-with-150m-active-users/",
+  "phrase": "300K QPS are spent reading",
+  "box": {
+   "x": 53,
+   "y": 369.28125,
+   "width": 333.984375,
+   "height": 135.9375
+  },
+  "viewport": [
+   412,
+   880
+  ],
+  "scale": 2.5,
+  "captured": "2026-11-28T09:25:34.681Z"
+ },
+ "hs_swift": {
+  "url": "https://highscalability.com/the-architecture-twitter-uses-to-deal-with-150m-active-users/",
+  "phrase": "bother with fanout anymore",
+  "box": {
+   "x": 53,
+   "y": 369.46875,
+   "width": 333.984375,
+   "height": 217.5
+  },
+  "viewport": [
+   412,
+   880
+  ],
+  "scale": 2.5,
+  "captured": "2026-11-28T09:25:45.854Z"
+ },
+ "sdp_avoid": {
+  "url": "https://github.com/donnemartin/system-design-primer/blob/master/solutions/system_design/twitter/README.md",
+  "phrase": "avoid fanning out tweets from highly-followed users",
+  "box": {
+   "x": 33,
+   "y": 369.390625,
+   "width": 346,
+   "height": 120
+  },
+  "viewport": [
+   412,
+   880
+  ],
+  "scale": 2.5,
+  "captured": "2026-11-28T09:25:58.411Z"
+ }
+}

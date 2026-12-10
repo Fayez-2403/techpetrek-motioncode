@@ -16,7 +16,7 @@ import argparse, datetime, os, pathlib, shutil, subprocess, sys
 HERE = pathlib.Path(__file__).resolve().parent
 REPO = HERE.parents[3]
 TEMPLATE = HERE.parent / "templates" / "reel"
-SHARED_NM = REPO / "projects" / "railway-ai-security" / "SOURCE" / "node_modules"
+SHARED_NM = REPO / "projects" / "_shared" / "node_modules_remotion"   # Remotion 4.0.538 (moved here 2026-12-08)
 TEXT = {".md", ".json", ".ts", ".tsx", ".mjs", ".py", ".sh", ".csv", ".txt"}
 
 ap = argparse.ArgumentParser()

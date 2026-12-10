@@ -1,4 +1,4 @@
-"""Berth 42 film engine: timeline access, easing/acting helpers, camera, frame compositing (layers with depth of
+"""Feed ka Muqabla film engine (from the Berth 42 / film-prints ink engine): timeline access, easing/acting helpers, camera, frame compositing (layers with depth of
 field, raster text overlays, finish, impact flash, whips, captions). Every frame is a pure function of t."""
 from __future__ import annotations
 import json, math, pathlib
@@ -205,6 +205,8 @@ def draw_text(img, s, x, y, size, color, rot=0.0, fname="archivo", weight=900, s
 def _chunks():
     out = []
     for l in TL["lines"]:
+        if l.get("with"):              # sung in unison: its partner line carries the caption
+            continue
         for ph in l["phrases"]:
             ws = ph["words"]
             cur = []
@@ -226,7 +228,87 @@ def _chunks():
 CHUNKS = _chunks()
 
 
+KARAOKE = bool(TL.get("karaoke"))
+CAP_Y = TL.get("cap_y", 1430)
+PILL = {"bhejo": K.RED, "maango": K.GREEN, "group": K.GOLD_SH, "liam": K.RED, "amogh": K.GREEN}
+
+
+def _norm(w):
+    return "".join(ch for ch in w.lower() if ch.isalnum())
+
+
+def _kchunks():
+    out = []
+    for l in TL["lines"]:
+        if l.get("with"):
+            continue
+        for ph in l["phrases"]:
+            ws = ph["words"]
+            pill = [_norm(x) for x in (ph.get("pill") or "").split()]
+            pi = None                                          # index of the pill's first word in this phrase
+            for i in range(len(ws) - len(pill) + 1 if pill else 0):
+                if [_norm(w["w"]) for w in ws[i:i + len(pill)]] == pill:
+                    pi = i
+                    break
+            groups, cur = [], []
+            for i, w in enumerate(ws):
+                cur.append(i)
+                inside = pi is not None and pi <= i < pi + len(pill) - 1
+                if len(cur) >= 4 and not inside or i == len(ws) - 1:
+                    groups.append(cur)
+                    cur = []
+            for g in groups:
+                pw = set(range(pi, pi + len(pill))) if pi is not None else set()
+                out.append({"t0": ws[g[0]]["t0"] - 0.05, "t1": ws[g[-1]]["t1"] + 0.35, "words": [ws[i] for i in g],
+                            "pill": [i in pw for i in g], "who": l.get("who")})
+    for i in range(len(out) - 1):
+        out[i]["t1"] = min(out[i]["t1"], out[i + 1]["t0"])
+    return out
+
+
+KCH = _kchunks() if KARAOKE else []
+
+
+def caption_k(img, t, scale):
+    """Karaoke captions on the seam: up to 4 words, the line's keyword in a pill (the singer's party colour)."""
+    for c in KCH:
+        if not (c["t0"] <= t < c["t1"]):
+            continue
+        size = 60
+        f = font("fredoka", size * scale, 700)
+        d = ImageDraw.Draw(img)
+        gap = 0.32 * size * scale
+        ws = [w["w"] for w in c["words"]]
+        wd = [d.textbbox((0, 0), w, font=f, stroke_width=int(8 * scale))[2] for w in ws]
+        tot = sum(wd) + gap * (len(ws) - 1)
+        if tot > 1000 * scale:
+            k = 1000 * scale / tot
+            size *= k
+            f = font("fredoka", size * scale, 700)
+            gap *= k
+            wd = [d.textbbox((0, 0), w, font=f, stroke_width=int(8 * scale))[2] for w in ws]
+            tot = sum(wd) + gap * (len(ws) - 1)
+        x = 540 * scale - tot / 2
+        y = CAP_Y * scale
+        col = PILL.get(c["who"], K.GOLD_SH)
+        pills = [i for i, q in enumerate(c["pill"]) if q]
+        if pills:
+            px0 = x + sum(wd[:pills[0]]) + gap * pills[0]
+            px1 = x + sum(wd[:pills[-1] + 1]) + gap * pills[-1]
+            pad = 14 * scale
+            d.rounded_rectangle([px0 - pad, y - size * scale * 0.62, px1 + pad, y + size * scale * 0.62], radius=int(22 * scale),
+                                fill=tuple(col), outline=tuple(K.INK), width=max(1, int(4 * scale)))
+        for i, w in enumerate(ws):
+            active = c["words"][i]["t0"] - 0.03 <= t
+            fill = K.CREAM if c["pill"][i] else ((255, 226, 26) if active else K.mix((255, 226, 26), K.CREAM_SH, 0.45))
+            d.text((x, y), w, font=f, fill=tuple(fill), stroke_width=int(8 * scale), stroke_fill=tuple(K.INK), anchor="lm")
+            x += wd[i] + gap
+        return
+
+
 def caption(img, t, scale, y=1430):
+    if KARAOKE:
+        return caption_k(img, t, scale)
     for t0, t1, s in CHUNKS:
         if t0 <= t < t1:
             dim = (t - t0) < 3 / DFPS                       # arrives dim for 3 frames, then full
@@ -281,28 +363,35 @@ def _place_image(entry, W, H, Mout):
 
 
 def _porthole(img, ph, W, H, S, scale, lm):
-    """Mask the scene to a circle; outside it, the bioscope's painted tin; on the edge, a brass ring with rivets."""
-    cx, cy, r = ph
-    if r * scale > math.hypot(W, H):
+    """The jharokha: the scene is seen through a cusped-arch window (cx, cy, a = half width); outside it, a carved ivory
+    marble wall with jaali; on the edge, a gold rim and a small ledge (chhajja) under the sill."""
+    from sets.mehfil import arch, _jaali
+    cx, cy, a = ph
+    if a * scale > math.hypot(W, H) * 0.9:
         return img
-    tin = Pic()
-    tin.fill([[-40, -40], [FW + 40, -40], [FW + 40, FH + 40], [-40, FH + 40]], K.RED, smooth=False)
-    tin.fill([[FW * 0.6, -40], [FW + 40, -40], [FW + 40, FH + 40], [FW * 0.2, FH + 40]], K.RED_SH, smooth=False)
-    rr = rng(77)
-    for i in range(90):
-        tin.dot((rr.uniform(0, FW), rr.uniform(0, FH)), 5, K.CREAM, alpha=200)
-    T = render(tin.transformed(affine(sx=scale)), W, H, S, line_mul=lm)
+    ys, yb = cy - 0.1 * a, cy + 1.25 * a
+    O = arch(cx, ys, a, yb, foils=7)
+    wall = Pic()
+    wall.fill([[-40, -40], [FW + 40, -40], [FW + 40, FH + 40], [-40, FH + 40]], K.CREAM, smooth=False)
+    for k in range(2):                                             # carved jaali panels either side
+        x0 = cx - a - 360 if k == 0 else cx + a + 60
+        sub = Pic()
+        _jaali(sub, x0, cy - 600, x0 + 300, cy + 600, step=52)
+        wall.clip([[x0, cy - 600], [x0 + 300, cy - 600], [x0 + 300, cy + 600], [x0, cy + 600]], sub, smooth=False)
+        wall.ink([[x0, cy - 600], [x0 + 300, cy - 600], [x0 + 300, cy + 600], [x0, cy + 600], [x0, cy - 600]], w=4, color=K.GOLD_SH,
+                 taper=(0, 0), seed=700 + k, smooth=False)
+    wall.fill([[-40, yb + 30], [FW + 40, yb + 30], [FW + 40, FH + 40], [-40, FH + 40]], K.MARBLE_SH, smooth=False)
+    wall.fill([[cx - a - 70, yb], [cx + a + 70, yb], [cx + a + 40, yb + 60], [cx - a - 40, yb + 60]], K.mix(K.CREAM, K.GOLD, 0.25), smooth=False)
+    T = render(wall.transformed(affine(sx=scale)), W, H, S, line_mul=lm)
     m = Image.new("L", (W, H), 0)
-    ImageDraw.Draw(m).ellipse([(cx - r) * scale, (cy - r) * scale, (cx + r) * scale, (cy + r) * scale], fill=255)
+    ImageDraw.Draw(m).polygon([(float(x) * scale, float(y) * scale) for x, y in O], fill=255)
     out = Image.composite(img, T, m)
     ring = Pic()
-    from ink.core import ell as _ell
-    for k, (dr, w, c) in enumerate(((0, 34, K.GOLD), (-10, 6, K.GOLD_LI), (16, 5, K.GOLD_SH))):
-        ring.ink(_ell(cx, cy, r + dr, r + dr, 64).tolist() + [[cx + r + dr, cy]], w=w, color=c, taper=(0, 0), pressure=0.02, wobble=0.3,
-                 seed=900 + k, smooth=False)
-    for k in range(16):
-        a = k / 16 * 2 * math.pi
-        ring.dot((cx + (r + 2) * math.cos(a), cy + (r + 2) * math.sin(a)), 5, K.GOLD_SH)
+    ring.ink(np.vstack([O, O[:1]]).tolist(), w=26, color=K.GOLD, taper=(0, 0), pressure=0.02, wobble=0.3, seed=900, smooth=False)
+    ring.ink(np.vstack([O, O[:1]]).tolist(), w=5, color=K.GOLD_LI, taper=(0, 0), pressure=0.02, wobble=0.3, seed=901, smooth=False)
+    for k in range(9):
+        q = O[1 + k * (len(O) - 3) // 8]
+        ring.dot((q[0], q[1]), 7, K.RED if k % 2 else K.GREEN)
     R = render(ring.transformed(affine(sx=scale)), W, H, S, line_mul=lm)
     return Image.alpha_composite(out.convert("RGBA"), R)
 

@@ -1,0 +1,25 @@
+Prompt context window mein fit tha, phir bhi API ne 429 de diya. Kyun? 🤔
+
+Kyunki context window aur rate limit do alag cheezein hain.
+
+Akshay Shinde ke diagram pe ek request ke saath chalo:
+🔑 Identity: API key se org, project, principal. Client ke bheje pe bharosa nahi
+🧮 Estimate: input 2,000 + max output 1,000 = 3,000 tokens reserve
+📏 Teen alag limits: RPM, TPM, concurrency. RPM mein 10 token ki call bhi 1, 10,000 ki bhi 1
+🪣 Token bucket: 7,000 mein se 3,000 reserve, 4,000 bache, har second 2,000 refill
+⚠️ Race: do gateways ne ek saath 3,000 dekha, dono admit, 6,000 kharch. Fix: check + reserve ek atomic step
+🚦 Saare scopes pass toh admit, warna queue, ya 429 + Retry-After
+🎰 Concurrency slot: 20 mein se 20th, stream khatam hone tak
+🧾 Reconcile: actual 2,600, bache 400 wapas quota mein
+
+Rate limit ek counter nahi, poori pipeline hai: estimate → reserve → admit → reconcile.
+
+💬 Comment karo LIMIT: teeno diagrams ka link DM mein aa jayega.
+➕ Follow karo Tech पे Trek
+
+Credits:
+• Diagrams: Akshay Shinde (@ConsciousRide), "LLM Rate Limiting - System Design Architecture" (X, 6 Dec 2026): x.com/ConsciousRide/status/2129593479244460303
+• Saare numbers diagram ke illustrative examples hain, kisi provider ke real internals nahi
+• 3D world, camera, score: code mein banaya (Three.js + numpy). Voice: ElevenLabs
+
+#SystemDesign #LLM #RateLimiting #APIDesign #BackendEngineering #GenAI #SoftwareEngineering #TechPeTrek #Hinglish #CodingReels

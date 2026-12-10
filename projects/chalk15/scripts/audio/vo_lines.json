@@ -1,0 +1,125 @@
+{
+ "note": "Liam (eleven_turbo_v2_5, hi, speed 1.2). Devanagari Hindi for the voice with tool names spelled for the ear (टी-एल-ड्रॉ, पी-फाइव-जे-एस, थ्री-डी), English words in English, numbers spelled. 'roman' is the caption text, token for token with 'text' ('spans' joins several spoken tokens under one caption word). Lines play back to back with 'gap' before each; fit_timeline.py turns their word times into the picture's beats. Every claim: docs/factcheck.md. v2 (2026-12-08): ten lines tightened so the speech fits ~53 s (v1 was 65 s of speech): scripts/audio/vo_lines_v1.json. STT spellings (Scribe + whisper both clean): मैन-इम (Manim), स्कुल्टा (sculta), 'Oil UI' and 'Bang motion' in English, 'आख़िर में रिमोशन' (\"और रिमोशन\" ran into 'on motion'). CHALK is heard as चौक by both STTs (the two are near-homophones in Hindi); the keyword is carried in type on screen. v3 (2026-12-08): r07 'cutaway' -> 'parts' (the anatomy README shows machines taken apart into assemblies, never a cutaway): scripts/audio/vo_lines_v2.json.",
+ "lines": [
+  {
+   "id": "hook",
+   "gap": 0.3,
+   "text": "मेरा AI अब मेरे बिना काम करता है… और वजह हैं ये पंद्रह गिटहब repos।",
+   "roman": "Mera AI ab mere bina kaam karta hai… aur wajah hain ye 15 GitHub repos."
+  },
+  {
+   "id": "r01",
+   "gap": 0.2,
+   "text": "पहले plan: टी-एल-ड्रॉ के canvas पे shapes खुद snap होते हैं।",
+   "roman": "Pehle plan: tldraw ke canvas pe shapes khud snap hote hain."
+  },
+  {
+   "id": "r02",
+   "gap": 0.2,
+   "text": "हेयरलाइन के isometric line figures pointer की तरफ़ मुड़ते हैं।",
+   "roman": "hairline ke isometric line figures pointer ki taraf mudte hain."
+  },
+  {
+   "id": "r03",
+   "gap": 0.2,
+   "text": "पी-फाइव-जे-एस: थोड़े से code में पूरी रंगोली।",
+   "roman": "p5.js: thode se code mein poori rangoli."
+  },
+  {
+   "id": "r04",
+   "gap": 0.2,
+   "text": "मैन-इम, थ्री-ब्लू-वन-ब्राउन वाला math animation engine।",
+   "roman": "Manim, 3Blue1Brown wala math animation engine."
+  },
+  {
+   "id": "r05",
+   "gap": 0.2,
+   "text": "स्कुल्टा: AI agents के लिए थ्री-डी modeling, box, bevel, shell, cut।",
+   "roman": "sculta: AI agents ke liye 3D modeling, box, bevel, shell, cut."
+  },
+  {
+   "id": "r06",
+   "gap": 0.2,
+   "text": "कैड-क्राफ्ट: Rust में बना पूरा CAD, dimensions से hatch तक।",
+   "roman": "CADCraft: Rust mein bana poora CAD, dimensions se hatch tak."
+  },
+  {
+   "id": "r07",
+   "gap": 0.2,
+   "text": "anatomy असली machines को parts में खोल देता है।",
+   "roman": "anatomy asli machines ko parts mein khol deta hai."
+  },
+  {
+   "id": "r08",
+   "gap": 0.2,
+   "text": "logo design skill तुम्हारे AI को logo designer बना देती है।",
+   "roman": "logo-design-skill tumhare AI ko logo designer bana deti hai.",
+   "spans": {
+    "logo-design-skill": 3
+   }
+  },
+  {
+   "id": "r09",
+   "gap": 0.2,
+   "text": "awesome design MD: एक file, और पूरा UI एक जैसा।",
+   "roman": "awesome-design-md: ek file, aur poora UI ek jaisa.",
+   "spans": {
+    "awesome-design-md": 3
+   }
+  },
+  {
+   "id": "r10",
+   "gap": 0.2,
+   "text": "Oil UI एक screen की तीन directions दिखाता है।",
+   "roman": "oil-ui ek screen ki teen directions dikhata hai.",
+   "spans": {
+    "oil-ui": 2
+   }
+  },
+  {
+   "id": "r11",
+   "gap": 0.2,
+   "text": "Bang motion से text में असली punch, धमाका!",
+   "roman": "bang-motion se text mein asli punch, DHAMAKA!",
+   "spans": {
+    "bang-motion": 2
+   }
+  },
+  {
+   "id": "r12",
+   "gap": 0.2,
+   "text": "मैटर-जे-एस: web के लिए टू-डी physics engine।",
+   "roman": "matter-js: web ke liye 2D physics engine."
+  },
+  {
+   "id": "r13",
+   "gap": 0.2,
+   "text": "फ़िल्म-क्राफ्ट: Rust में बना पूरा video editor।",
+   "roman": "FilmCraft: Rust mein bana poora video editor."
+  },
+  {
+   "id": "r14",
+   "gap": 0.2,
+   "text": "हाइपर-फ्रेम्स: एच-टी-एम-एल लिखो, एम-पी-फ़ोर video पाओ।",
+   "roman": "HyperFrames: HTML likho, MP4 video pao."
+  },
+  {
+   "id": "r15",
+   "gap": 0.2,
+   "text": "आख़िर में रिमोशन: React code से videos।",
+   "roman": "Aakhir mein Remotion: React code se videos."
+  },
+  {
+   "id": "wrap",
+   "gap": 0.32,
+   "text": "Draw, build, animate, cut, post, सब AI ने किया।",
+   "roman": "Draw, build, animate, cut, post, sab AI ne kiya."
+  },
+  {
+   "id": "cta",
+   "gap": 0.2,
+   "text": "Links चाहिए? Comment करो chalk, और follow करो Tech पे Trek।",
+   "roman": "Links chahiye? Comment karo CHALK, aur follow karo Tech pe Trek."
+  }
+ ]
+}

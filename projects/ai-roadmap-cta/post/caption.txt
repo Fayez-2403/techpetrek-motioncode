@@ -1,0 +1,21 @@
+2027 aa raha hai… aur aap abhi bhi decide kar rahe ho ki agle saal kaun sa role boom karega? 🤔
+
+Freshers aur graduates: hiring season se pehle ye skills seekh lo. Beginner developer se Full-stack AI Engineer tak, 10 stages:
+
+1. Coding Fundamentals
+2. LLM APIs
+3. LLM Augmentation
+4. Retrieval Techniques
+5. RAG
+6. AI Agents
+7. Infrastructure
+8. Observability & Evaluation
+9. Security
+10. Advanced Steps
+
+Poora roadmap chahiye? Comment karo ROADMAP, main DM kar dunga 📩
+Aur us dost ko bhejo jo abhi bhi decide kar raha hai.
+
+Roadmap: Avi Chawla (@_avichawla on X), redrawn by Tech पे Trek.
+
+#AIEngineer #AIEngineering #Roadmap #Freshers #Graduates #Placements #LLM #RAG #AIAgents #TechPeTrek

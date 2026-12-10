@@ -1,0 +1,14 @@
+{
+ "hook": 0.1,
+ "build": 6.802,
+ "neurons": 11.46,
+ "tokens": 19.137,
+ "attention": 22.959,
+ "gpt": 29.846,
+ "training": 37.133,
+ "chat": 43.277,
+ "agents": 49.746,
+ "vision": 54.776,
+ "flex": 60.885,
+ "cta": 63.693
+}

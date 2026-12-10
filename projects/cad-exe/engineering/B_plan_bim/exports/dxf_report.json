@@ -1,0 +1,10 @@
+{
+  "wall_segments": 17,
+  "doors": 4,
+  "windows": 6,
+  "rooms": 4,
+  "audit_errors": 0,
+  "audit_fixes": 0,
+  "dxfversion": "AC1024",
+  "units": "mm"
+}

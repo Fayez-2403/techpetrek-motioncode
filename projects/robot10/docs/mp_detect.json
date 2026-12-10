@@ -1,0 +1,30 @@
+{
+ "assets/eye_view.png": {
+  "w": 960,
+  "h": 720,
+  "mediapipe": "1.1.1",
+  "model": "efficientdet_lite0 float32",
+  "detections": [
+   {
+    "label": "cup",
+    "score": 0.676,
+    "box": [
+     558,
+     365,
+     138,
+     154
+    ]
+   },
+   {
+    "label": "laptop",
+    "score": 0.417,
+    "box": [
+     100,
+     134,
+     406,
+     350
+    ]
+   }
+  ]
+ }
+}

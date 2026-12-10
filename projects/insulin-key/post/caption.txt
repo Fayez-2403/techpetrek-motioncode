@@ -1,0 +1,25 @@
+India mein 10 crore se zyada log diabetes ke saath jee rahe hain. Aur sabki kahaani ek chaabi se shuru hoti hai: insulin 🔑
+
+Is machine mein:
+🍬 marbles = blood mein glucose
+🏭 press = pancreas ke beta cells (glucose sense karke insulin chhodte hain)
+🔑 chaabi = insulin, jo muscle aur fat cells ke darwaze kholta hai
+🗄️ liver = extra glucose ko glycogen bana ke store karta hai
+
+Type 1: immune system beta cells khatam kar deta hai, isliye insulin bahar se lena padta hai.
+Type 2 (10 mein se 9 cases): insulin resistance, yaani taale jaam, aur pancreas thakne lagta hai.
+
+Teen tests (ADA 2026):
+• Fasting (8 ghante): 126+ = diabetes
+• OGTT 2 ghante (75 g): 200+ = diabetes
+• HbA1c (2–3 mahine ka average): 6.5%+ = diabetes
+Beech ka zone prediabetes hai, aur diagnosis usually 2 abnormal results se confirm hota hai.
+
+Comment "SUGAR": teeno tests ke poore ranges + sources DM mein 📩
+
+Educational, not medical advice. Test aur result ke liye doctor se milo.
+Illustration: 1 marble = 9 mg/dL.
+Sources: ADA Standards of Care in Diabetes 2026 · ICMR-INDIAB (Lancet Diabetes Endocrinol 2023; counts from Mohan, Anjana, Tandon, NMJI 2023) · NIDDK · MedlinePlus (NIH) · WHO Diabetes fact sheet · OpenStax A&P.
+Machine drawn with the anatomy skill kit (MIT).
+
+#diabetes #insulin #health #biology #science #india #prediabetes #hba1c #techpetrek

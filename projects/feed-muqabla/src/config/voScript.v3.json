@@ -1,0 +1,228 @@
+{
+ "_doc": "Feed ka Muqabla v3: the gharanas' explanations are SUNG (ElevenLabs Music, scripts/audio/song.py); the banter, facts and taunts are spoken. Lines with who='song' are reserved windows (dur) where the song's lead sings 'lyric' (pure Hindi: a music model mangles English words); their word times come from Scribe on the song's vocal stem. Party Bhejo (push) = Liam, Party Maango (pull) = Amogh M. The song (ElevenLabs Music, scripts/audio/song.py) is fitted to these line times; its chorus sings in the two designed gaps ('song' pre on h2 and cta). 'cap' Roman Hinglish, 'tts' Devanagari + English; phrase punctuation must match. 'join' = same voice reads on as one sentence; 'chain' = the other voice follows tight; 'with' = unison; 'tek' = chorus stack. Liam says numbers in English, Amogh in Hindi. Every claim from docs/factcheck.md.",
+ "bpm": 100,
+ "voice": {
+  "provider": "elevenlabs",
+  "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+  "name": "Liam",
+  "model": "eleven_turbo_v2_5",
+  "language": "hi",
+  "stability": 0.38,
+  "similarity": 0.75,
+  "speed": 1.2,
+  "seed": 5
+ },
+ "voices": {
+  "liam": {
+   "provider": "elevenlabs",
+   "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+   "name": "Liam",
+   "model": "eleven_turbo_v2_5",
+   "language": "hi",
+   "stability": 0.38,
+   "similarity": 0.75,
+   "speed": 1.2,
+   "seed": 5
+  },
+  "amogh": {
+   "provider": "elevenlabs",
+   "voiceId": "FuNEroZdMQWScvkSu4Xt",
+   "name": "Amogh M",
+   "model": "eleven_turbo_v2_5",
+   "language": "hi",
+   "stability": 0.45,
+   "similarity": 0.75,
+   "speed": 1.2,
+   "seed": 5
+  }
+ },
+ "pause": {
+  "comma": 0.12,
+  "stop": 0.22,
+  "join_gap": 0.03,
+  "chain_gap": 0.06
+ },
+ "reel": [
+  {
+   "id": "h1",
+   "who": "liam",
+   "scene": "hook",
+   "cap": "Twitter ke engineers ne khud bataya: Lady Gaga ke ek tweet ko 31 million followers tak pahunchne mein 5 minute tak lag jaate the!",
+   "tts": "Twitter के engineers ने खुद बताया: Lady Gaga के एक tweet को thirty-one million followers तक पहुँचने में five minute तक लग जाते थे!",
+   "pre": 0,
+   "post": 0
+  },
+  {
+   "id": "s1",
+   "who": "song",
+   "scene": "song",
+   "dur": 3.6,
+   "pre": 0.0,
+   "post": 0.0,
+   "cap": "Aaj ki mehfil mein, muqabla!",
+   "lyric": [
+    "आज की महफ़िल में, मुक़ाबला!"
+   ],
+   "style": [
+    "male qawwali chorus singing these Hindi words clearly together",
+    "bold and joyful",
+    "big hand claps on every beat",
+    "full tabla"
+   ]
+  },
+  {
+   "id": "h2",
+   "who": "amogh",
+   "scene": "stage",
+   "cap": "Sawaal ye hai, huzoor, feed banti kaise hai? Do gharane hain, aur aaj dono aamne-saamne hain. Irshaad, Bhejo ustad!",
+   "tts": "सवाल ये है, हुज़ूर, फ़ीड बनती कैसे है? दो घराने हैं, और आज दोनों आमने-सामने हैं. इरशाद, भेजो उस्ताद!",
+   "pre": 0.1,
+   "post": 0
+  },
+  {
+   "id": "g_bhejo",
+   "who": "song",
+   "party": "bhejo",
+   "scene": "bhejo",
+   "dur": 7.6,
+   "pre": 0.1,
+   "post": 0.1,
+   "cap": "Post aate hi bhej do, sabki daak mein rakh do, kholo toh sab taiyaar, pehle se taiyaar!",
+   "lyric": [
+    "पोस्ट आते ही भेज दो, सबकी डाक में रख दो,",
+    "खोलो तो सब तैयार, पहले से तैयार!"
+   ],
+   "style": [
+    "a deep, bold male lead qawwal singing these Hindi words clearly",
+    "chorus answers the last words",
+    "hand claps",
+    "tabla and dholak",
+    "confident"
+   ]
+  },
+  {
+   "id": "p2",
+   "who": "liam",
+   "scene": "qps",
+   "cap": "Aur iski wajah bhi suniye, huzoor: Twitter pe har second 3 lakh reads aate the, writes sirf 6,000. Toh mehnat likhte waqt hi kar lo!",
+   "tts": "और इसकी वजह भी सुनिए, हुज़ूर: Twitter पे हर second three lakh reads आते थे, writes सिर्फ़ six thousand. तो मेहनत लिखते वक़्त ही कर लो!",
+   "pre": 0,
+   "post": 0
+  },
+  {
+   "id": "q1a",
+   "who": "amogh",
+   "scene": "maango",
+   "cap": "Wah, kya baat hai! Ab Maango party ka kalaam suniye:",
+   "tts": "वाह, क्या बात है! अब माँगो party का कलाम सुनिए:",
+   "pre": 0,
+   "post": 0
+  },
+  {
+   "id": "g_maango",
+   "who": "song",
+   "party": "maango",
+   "scene": "maango",
+   "dur": 7.6,
+   "pre": 0.1,
+   "post": 0.1,
+   "cap": "Kuch mat bhejo, kuch mat bhejo, kholo tab maang lo, likhna sasta, likhna sasta, jab chaaho maango!",
+   "lyric": [
+    "कुछ मत भेजो, कुछ मत भेजो, खोलो तब माँग लो,",
+    "लिखना सस्ता, लिखना सस्ता, जब चाहो माँगो!"
+   ],
+   "style": [
+    "a higher, bright, playful male lead qawwal singing these Hindi words clearly",
+    "chorus answers the last words",
+    "hand claps",
+    "lighter tabla",
+    "a reply"
+   ]
+  },
+  {
+   "id": "q3",
+   "who": "amogh",
+   "scene": "taunt1",
+   "cap": "Lekin ustad, superstar post karega toh? 31 million inbox bharoge? Wahi 5 minute!",
+   "tts": "लेकिन उस्ताद, superstar post करेगा तो? इकतीस million inbox भरोगे? वही पाँच minute!",
+   "pre": 0.35,
+   "post": 0
+  },
+  {
+   "id": "p3",
+   "who": "liam",
+   "scene": "taunt2",
+   "cap": "Aur Maango sahab, jo user 500 logon ko follow kare, uske liye har baar 500 jagah se maangoge? Feed ghoomti rahegi!",
+   "tts": "और माँगो साहब, जो user five hundred लोगों को follow करे, उसके लिए हर बार five hundred जगह से माँगोगे? Feed घूमती रहेगी!",
+   "pre": 0,
+   "post": 0.2
+  },
+  {
+   "id": "j1",
+   "who": "liam",
+   "scene": "scale",
+   "cap": "Chaliye, sach maan lete hain: Push mein padhna fast hai, par likhna mehnga padta hai.",
+   "tts": "चलिए, सच मान लेते हैं: Push में पढ़ना fast है, पर लिखना महँगा पड़ता है.",
+   "pre": 0,
+   "post": 0,
+   "chain": true
+  },
+  {
+   "id": "j1b",
+   "who": "amogh",
+   "scene": "scale",
+   "cap": "Aur Pull mein likhna sasta hai, par padhna slow ho jaata hai.",
+   "tts": "और Pull में लिखना सस्ता है, पर पढ़ना slow हो जाता है.",
+   "pre": 0,
+   "post": 0.2
+  },
+  {
+   "id": "j2",
+   "who": "liam",
+   "scene": "milan",
+   "cap": "Toh faisla kya hai? Dono ka milan! Aam logon ke posts hum bhejenge, aur superstar ke posts aap maangiye,",
+   "tts": "तो फ़ैसला क्या है? दोनों का मिलन! आम लोगों के posts हम भेजेंगे, और superstar के posts आप माँगिए,",
+   "pre": 0,
+   "post": 0,
+   "chain": true
+  },
+  {
+   "id": "j3",
+   "who": "amogh",
+   "scene": "milan",
+   "cap": "aur feed khulte hi dono ko mila denge. Twitter ka plan bhi bilkul yahi tha!",
+   "tts": "और feed खुलते ही दोनों को मिला देंगे. Twitter का plan भी बिल्कुल यही था!",
+   "pre": 0,
+   "post": 0.2
+  },
+  {
+   "id": "u_l",
+   "who": "liam",
+   "scene": "usool",
+   "cap": "Gharana nahi, trade-off chuno!",
+   "tts": "घराना नहीं, trade-off चुनो!",
+   "pre": 0,
+   "post": 0,
+   "tek": true
+  },
+  {
+   "id": "u_a",
+   "who": "amogh",
+   "scene": "usool",
+   "cap": "Gharana nahi, trade-off chuno!",
+   "tts": "घराना नहीं, trade-off चुनो!",
+   "pre": 0,
+   "post": 0,
+   "with": "u_l"
+  },
+  {
+   "id": "cta",
+   "who": "liam",
+   "scene": "cta",
+   "cap": "Poora design chahiye? Comment karo FEED. Tech pe Trek: complex tech, simple, aur interesting!",
+   "tts": "पूरा design चाहिए? Comment करो feed. टेक पे ट्रेक: complex tech, simple, और interesting!",
+   "pre": 1.2,
+   "post": 0.6
+  }
+ ]
+}

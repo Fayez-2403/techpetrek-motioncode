@@ -1,0 +1,17 @@
+{
+  "_note": "FICTIONAL demo board. Connector and component envelopes are OUR simplified boxes; replace them with your parts' datasheet dimensions before printing. Educational prototype, not a certified product enclosure.",
+  "rev": "v1",
+  "board": {"w": 70.0, "d": 50.0, "t": 1.6, "hole_inset": 3.5, "hole_d": 3.2},
+  "wall": 2.0, "floor": 2.0, "lid_t": 2.0, "corner_r": 3.0,
+  "board_gap": 1.0, "standoff_h": 5.0, "standoff_od": 6.5, "insert_hole_d": 4.0,
+  "comp_h": 12.0, "top_clear": 2.0,
+  "lip_h": 3.0, "lip_t": 1.2, "lip_clear": 0.2,
+  "cut_clear": 0.5,
+  "components": [
+    {"id": "usb_c", "kind": "connector", "x": 0.0, "y": 25.0, "w": 7.4, "d": 9.0, "h": 3.3, "overhang": 1.0, "wall": "-x"},
+    {"id": "led", "kind": "led", "x": 60.0, "y": 40.0, "dia": 3.0, "h": 5.0, "lid_hole_d": 3.4},
+    {"id": "button", "kind": "button", "x": 60.0, "y": 12.0, "w": 6.0, "d": 6.0, "h": 9.5, "cap_d": 4.0, "lid_hole_d": 5.0}
+  ],
+  "vents": null,
+  "explode": 26.0
+}

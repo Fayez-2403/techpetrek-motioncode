@@ -184,10 +184,11 @@ def front(t=0.0, wah=0.0, heads=True) -> Pic:
             x = -30 + i * 112 + r.uniform(-20, 20)
             y = FRONT_Y + 300 + r.uniform(-30, 40) + 6 * math.sin(t * 2.2 + i * 1.3)
             s_ = r.uniform(0.9, 1.15)
-            col = K.mix(K.COBALT, K.INK, 0.72)
+            col = K.mix(K.COBALT, K.INK, 0.5)
             p.fill(ell(x, y + 160 * s_, 120 * s_, 120 * s_, 16), col)              # shoulders
             p.fill(ell(x, y, 64 * s_, 74 * s_, 16), col)
-            p.ink(arc(x, y, 64 * s_, 74 * s_, 210, 330, 10), w=4, color=K.mix(K.GOLD_LI, K.CREAM, 0.3), alpha=150, taper=(0.3, 0.3), seed=210 + i)
+            p.ink(arc(x, y, 64 * s_, 74 * s_, 200, 340, 10), w=6, color=K.mix(K.GOLD_LI, K.CREAM, 0.3), alpha=210, taper=(0.3, 0.3), seed=210 + i)
+            p.ink(arc(x, y + 160 * s_, 120 * s_, 120 * s_, 215, 325, 10), w=5, color=K.mix(K.GOLD_LI, K.CREAM, 0.3), alpha=150, taper=(0.3, 0.3), seed=230 + i)
             if wah > 0.01 and i % 3 != 1:                                      # hands up: "wah!"
                 up = wah * (0.7 + 0.3 * math.sin(t * 7 + i))
                 for sx in (-1, 1):
@@ -197,12 +198,13 @@ def front(t=0.0, wah=0.0, heads=True) -> Pic:
     return p
 
 
-def banner(p, t, reveal=1.0, y=300):
-    """A cloth banner strung across the middle arch (its words go on as text over it, see banner_text)."""
+def banner(p, t, reveal=1.0, y=300, flip=0.0):
+    """A cloth banner strung across the middle arch (its words go on as text over it, see banner_text). flip 0..1 turns
+    it over (the CTA side)."""
     sw = 4 * math.sin(t * 1.2)
     x0, x1 = 300, 780
     yb = y + sw
-    drop = 130 * reveal
+    drop = 130 * reveal * max(0.08, abs(math.cos(math.pi * flip)))
     B = [[x0, yb], [x1, yb], [x1 - 8, yb + drop], [540, yb + drop + 18 * reveal], [x0 + 8, yb + drop]]
     p.shape(B, K.mix(K.CREAM, K.GOLD, 0.2), w=3.4, seed=230, jit=0.6)
     p.ink([[x0, yb + 8], [x1, yb + 8]], w=6, color=K.RED, taper=(0, 0), seed=231)

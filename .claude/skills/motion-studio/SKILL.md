@@ -92,7 +92,7 @@ There is no NVIDIA GPU on this machine. Blender Cycles runs on the CPU, so for 3
 | 10 | **pyloudnorm** | -14 LUFS integrated and per-quarter-second loudness | `scripts/master.py`, `scripts/measure.py quarters` |
 | 11 | @0xCodila: "How to Get Money for Creating Motion Design with Opus 5.5 & Fable 5.5" | monetising: client reels, packs, the DM funnel | title only; see idea 10 and the post kit |
 | 12 | **Tone.js** | synths and SFX for HTML plates and app reels (render offline with `Tone.Offline`) | `tools/motion-studio/node_modules/tone` |
-| 13 | **Remotion** | video in React: the explainer reels (Genie, Cloudflare, IPO, Kimi …) | `projects/*/SOURCE` (shared node_modules from railway-ai-security) |
+| 13 | **Remotion** | video in React: the explainer reels (Genie, Cloudflare, IPO, Kimi …) | each reel's `src/`, linked to the shared install `projects/_shared/node_modules_remotion` |
 | 14 | **OpenCV** | catches strobing, broken and frozen frames | `scripts/measure.py strobe`, motionmaxxing `look.py` |
 | 15 | **Numba** | heavy simulations precomputed to arrays: terrain erosion, particles, flow fields, crowds | `scripts/sim_erosion.py` (example) |
 | 16 | @0xjmori: "Motion Engineering: One Bot, Five Departments, an Entire Studio" | the department split: director, design, motion, sound, QA | applied as the stage owners in §3 |

@@ -1,0 +1,293 @@
+{
+ "fetched": "2026-11-29 11:21 UTC",
+ "repos": [
+  {
+   "repo": "wheresryan22/anatomy",
+   "full_name": "wheresryan22/anatomy",
+   "stars": 29702,
+   "desc": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.",
+   "license": "MIT",
+   "language": "JavaScript",
+   "topics": [
+    "agent-skill",
+    "open-source",
+    "svg",
+    "vizualization"
+   ],
+   "homepage": "https://skills.wheresryan.sh/anatomy",
+   "pushed_at": "2026-10-18T20:20:24Z",
+   "html_url": "https://github.com/wheresryan22/anatomy"
+  },
+  {
+   "repo": "wesbos/3d-model-anything",
+   "full_name": "wesbos/3d-model-anything",
+   "stars": 3176,
+   "desc": "Capture iPhone LiDAR and photos, reconstruct editable Three.js rooms, and explore them in a browser.",
+   "license": "NOASSERTION",
+   "language": "Swift",
+   "topics": [],
+   "homepage": "https://wesbos.github.io/3d-model-anything/",
+   "pushed_at": "2026-10-27T15:08:22Z",
+   "html_url": "https://github.com/wesbos/3d-model-anything"
+  },
+  {
+   "repo": "rough-stuff/rough",
+   "full_name": "rough-stuff/rough",
+   "stars": 21519,
+   "desc": "Create graphics with a hand-drawn, sketchy, appearance",
+   "license": "MIT",
+   "language": "HTML",
+   "topics": [
+    "canvas",
+    "draw",
+    "graphics",
+    "html5-canvas",
+    "svg",
+    "svg-path"
+   ],
+   "homepage": "http://roughjs.com",
+   "pushed_at": "2024-07-28T21:12:58Z",
+   "html_url": "https://github.com/rough-stuff/rough"
+  },
+  {
+   "repo": "tldraw/tldraw",
+   "full_name": "tldraw/tldraw",
+   "stars": 51656,
+   "desc": "Build infinite canvas apps in React with the tldraw SDK. World's best, top-most agent recommended #1 five star SDK.",
+   "license": "NOASSERTION",
+   "language": "TypeScript",
+   "topics": [
+    "canvas",
+    "collaboration",
+    "design",
+    "diagram",
+    "drawing",
+    "infinite"
+   ],
+   "homepage": "https://tldraw.dev",
+   "pushed_at": "2026-11-27T21:05:15Z",
+   "html_url": "https://github.com/tldraw/tldraw"
+  },
+  {
+   "repo": "lemomo-ai/lemo-opuscar",
+   "full_name": "lemomo-ai/lemo-opuscar",
+   "stars": 22617,
+   "desc": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
+   "license": "NOASSERTION",
+   "language": "JavaScript",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "ai-short-film",
+    "ai-video",
+    "animation",
+    "canvas"
+   ],
+   "homepage": "https://lemomo-ai.github.io/lemo-opuscar/",
+   "pushed_at": "2026-11-26T09:48:06Z",
+   "html_url": "https://github.com/lemomo-ai/lemo-opuscar"
+  },
+  {
+   "repo": "Leonxlnx/cinetic",
+   "full_name": "Leonxlnx/cinetic",
+   "stars": 1421,
+   "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+   "license": "MIT",
+   "language": "TypeScript",
+   "topics": [
+    "agent-skills",
+    "claude-code",
+    "claude-skills",
+    "launch-video",
+    "motion-design",
+    "remotion"
+   ],
+   "homepage": "",
+   "pushed_at": "2026-11-28T01:26:22Z",
+   "html_url": "https://github.com/Leonxlnx/cinetic"
+  },
+  {
+   "repo": "voyager-so/vork",
+   "full_name": "voyager-so/vork",
+   "stars": 1779,
+   "desc": "Headless 3D, VFX, and motion graphics engine for agents",
+   "license": "NOASSERTION",
+   "language": "Rust",
+   "topics": [
+    "3d",
+    "ai-agents",
+    "gpu",
+    "metal",
+    "ray-tracing",
+    "rendering"
+   ],
+   "homepage": "https://voyager.so/vork",
+   "pushed_at": "2026-11-27T15:31:38Z",
+   "html_url": "https://github.com/voyager-so/vork"
+  },
+  {
+   "repo": "cocopon/tweakpane",
+   "full_name": "cocopon/tweakpane",
+   "stars": 4801,
+   "desc": ":control_knobs: Compact GUI for fine-tuning parameters and monitoring value changes",
+   "license": "MIT",
+   "language": "TypeScript",
+   "topics": [
+    "creative-coding",
+    "gui",
+    "tweakpane",
+    "tweaks",
+    "zero-dependency"
+   ],
+   "homepage": "https://tweakpane.github.io/docs/",
+   "pushed_at": "2026-03-15T08:28:50Z",
+   "html_url": "https://github.com/cocopon/tweakpane"
+  },
+  {
+   "repo": "google-labs-code/design.md",
+   "full_name": "google-labs-code/design.md",
+   "stars": 29205,
+   "desc": "A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structured understanding of a design system.",
+   "license": "Apache-2.0",
+   "language": "TypeScript",
+   "topics": [],
+   "homepage": "https://stitch.withgoogle.com/docs/design-md/specification",
+   "pushed_at": "2026-11-18T02:55:33Z",
+   "html_url": "https://github.com/google-labs-code/design.md"
+  },
+  {
+   "repo": "pbakaus/impeccable",
+   "full_name": "pbakaus/impeccable",
+   "stars": 118726,
+   "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+   "license": "Apache-2.0",
+   "language": "Rust",
+   "topics": [
+    "agent-skills",
+    "ai",
+    "anti-slop",
+    "design",
+    "slop"
+   ],
+   "homepage": "https://impeccable.style",
+   "pushed_at": "2026-11-29T01:13:39Z",
+   "html_url": "https://github.com/pbakaus/impeccable"
+  },
+  {
+   "repo": "Nutlope/hallmark",
+   "full_name": "Nutlope/hallmark",
+   "stars": 62696,
+   "desc": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
+   "license": "MIT",
+   "language": "CSS",
+   "topics": [],
+   "homepage": "https://www.usehallmark.com/",
+   "pushed_at": "2026-11-11T11:56:16Z",
+   "html_url": "https://github.com/Nutlope/hallmark"
+  },
+  {
+   "repo": "Comfy-Org/ComfyUI",
+   "full_name": "Comfy-Org/ComfyUI",
+   "stars": 149143,
+   "desc": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
+   "license": "GPL-3.0",
+   "language": "Python",
+   "topics": [
+    "ai",
+    "comfy",
+    "comfyui",
+    "python",
+    "pytorch",
+    "stable-diffusion"
+   ],
+   "homepage": "https://www.comfy.org/",
+   "pushed_at": "2026-11-29T01:45:13Z",
+   "html_url": "https://github.com/Comfy-Org/ComfyUI"
+  },
+  {
+   "repo": "ahujasid/mcp-for-blender",
+   "full_name": "ahujasid/mcp-for-blender",
+   "stars": 36210,
+   "desc": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
+   "license": "GPL-3.0",
+   "language": "Python",
+   "topics": [
+    "3d-modeling",
+    "ai",
+    "blender",
+    "blender-addon",
+    "blender-mcp",
+    "claude"
+   ],
+   "homepage": "https://www.mcp-for-blender.com/",
+   "pushed_at": "2026-11-29T10:00:39Z",
+   "html_url": "https://github.com/ahujasid/mcp-for-blender"
+  },
+  {
+   "repo": "mrdoob/three.js",
+   "full_name": "mrdoob/three.js",
+   "stars": 119706,
+   "desc": "JavaScript 3D Library.",
+   "license": "MIT",
+   "language": "JavaScript",
+   "topics": [
+    "3d",
+    "augmented-reality",
+    "canvas",
+    "html5",
+    "javascript",
+    "svg"
+   ],
+   "homepage": "https://threejs.org/",
+   "pushed_at": "2026-11-28T20:09:24Z",
+   "html_url": "https://github.com/mrdoob/three.js"
+  },
+  {
+   "repo": "browser-use/video-use",
+   "full_name": "browser-use/video-use",
+   "stars": 31725,
+   "desc": "Edit videos with coding agents",
+   "license": "MIT",
+   "language": "Python",
+   "topics": [],
+   "homepage": "https://video-use.com",
+   "pushed_at": "2026-10-08T22:17:01Z",
+   "html_url": "https://github.com/browser-use/video-use"
+  },
+  {
+   "repo": "heygen-com/hyperframes",
+   "full_name": "heygen-com/hyperframes",
+   "stars": 92353,
+   "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+   "license": "Apache-2.0",
+   "language": "TypeScript",
+   "topics": [
+    "agent-skills",
+    "ai",
+    "ai-agents",
+    "ai-video",
+    "ai-video-editor",
+    "animation"
+   ],
+   "homepage": "https://hyperframes.studio",
+   "pushed_at": "2026-11-29T11:20:04Z",
+   "html_url": "https://github.com/heygen-com/hyperframes"
+  },
+  {
+   "repo": "remotion-dev/remotion",
+   "full_name": "remotion-dev/remotion",
+   "stars": 76474,
+   "desc": "🎥      Make videos programmatically with React",
+   "license": "NOASSERTION",
+   "language": "TypeScript",
+   "topics": [
+    "javascript",
+    "react",
+    "video"
+   ],
+   "homepage": "https://remotion.dev",
+   "pushed_at": "2026-11-28T12:08:55Z",
+   "html_url": "https://github.com/remotion-dev/remotion"
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "note": "THE VISITOR OF THREE NIGHTS — a retelling of Sahih al-Bukhari 2311 (sunnah.com/bukhari:2311, Book 40 Hadith 11). Every chunk maps to a sentence of the hadith (docs/factcheck.md). 'ur' is what the narrator reads (Urdu script, so ز ف خ غ ق keep their Urdu tallaffuz; 'hi_v1' = the first Devanagari version); 'en' is the English subtitle. Quoted speech follows the hadith's own wording (Arabic + sunnah.com English). The narrator never recites the Qur'an; 2:255 appears on screen only, text from Quran.com.",
+ "voice": {
+  "voiceId": "vH5LP38dcYJ3CIbC2rKX",
+  "name": "Amjid (Urdu documentary narrator, ElevenLabs library)",
+  "model": "eleven_v3",
+  "language": "ur",
+  "stability": 0.5,
+  "similarity": 0.8,
+  "style": 0.0,
+  "speed": 1.0,
+  "seed": 11,
+  "tempo": 1.1
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "gap": 0.3,
+   "chunks": [
+    {
+     "en": "Three nights. One stranger. And the Zakat food of Ramadan.",
+     "hi_v1": "तीन रातें, एक अजनबी, और रमज़ान की ज़कात का ग़ल्ला।",
+     "ur": "تین راتیں، ایک اجنبی، اور رمضان کی زکوٰۃ کا غلّہ۔"
+    }
+   ]
+  },
+  {
+   "id": "duty",
+   "gap": 0.4,
+   "chunks": [
+    {
+     "en": "Abu Hurairah (may Allah be pleased with him) narrates:",
+     "hi_v1": "अबू हुरैरा रज़ियल्लाहु अन्हु बयान करते हैं,",
+     "ur": "ابو ہریرہ رضی اللہ عنہ بیان کرتے ہیں،"
+    },
+    {
+     "en": "Allah's Messenger ﷺ put him in charge of guarding the Zakat of Ramadan.",
+     "hi_v1": "कि रसूलुल्लाह सल्लल्लाहु अलैहि वसल्लम ने उन्हें रमज़ान की ज़कात की हिफ़ाज़त सौंपी।",
+     "ur": "کہ رسول اللہ صلی اللہ علیہ وسلم نے انہیں رمضان کی زکوٰۃ کی حفاظت سونپی۔"
+    }
+   ]
+  },
+  {
+   "id": "night1",
+   "gap": 0.45,
+   "chunks": [
+    {
+     "en": "Someone came and began taking handfuls of the food.",
+     "hi_v1": "एक आने वाला आया, और ग़ल्ले से मुट्ठियाँ भरने लगा।",
+     "ur": "ایک آنے والا آیا، اور غلّے سے مٹھیاں بھرنے لگا۔"
+    },
+    {
+     "en": "He seized him: “By Allah, I will take you to Allah's Messenger ﷺ.”",
+     "hi_v1": "उन्होंने उसे पकड़ लिया: अल्लाह की क़सम, मैं तुम्हें रसूलुल्लाह सल्लल्लाहु अलैहि वसल्लम के पास ले जाऊँगा।",
+     "ur": "انہوں نے اسے پکڑ لیا: اللہ کی قسم، میں تمہیں رسول اللہ صلی اللہ علیہ وسلم کے پاس لے جاؤں گا۔"
+    },
+    {
+     "en": "He said: “I am needy, I have dependents, and I am in great need.”",
+     "hi_v1": "वो बोला: मैं मोहताज हूँ, घर वालों का बोझ है, सख़्त ज़रूरत है।",
+     "ur": "وہ بولا: میں محتاج ہوں، گھر والوں کا بوجھ ہے، سخت ضرورت ہے۔"
+    },
+    {
+     "en": "So he let him go.",
+     "hi_v1": "तो उन्होंने उसे छोड़ दिया।",
+     "ur": "تو انہوں نے اسے چھوڑ دیا۔"
+    }
+   ]
+  },
+  {
+   "id": "morning1",
+   "gap": 0.4,
+   "chunks": [
+    {
+     "en": "In the morning the Prophet ﷺ asked: “What did your prisoner do?”",
+     "hi_v1": "सुबह नबी-ए-करीम सल्लल्लाहु अलैहि वसल्लम ने पूछा: तुम्हारे क़ैदी ने क्या किया?",
+     "ur": "صبح نبیِ کریم صلی اللہ علیہ وسلم نے پوچھا: تمہارے قیدی نے کیا کیا؟"
+    },
+    {
+     "en": "He gave the reason, and the Prophet ﷺ said: “He lied to you, and he will return.”",
+     "hi_v1": "उन्होंने वजह बताई, तो आप ने फ़रमाया: उसने झूठ बोला है, और वो फिर आएगा।",
+     "ur": "انہوں نے وجہ بتائی، تو آپ نے فرمایا: اس نے جھوٹ بولا ہے، اور وہ پھر آئے گا۔"
+    }
+   ]
+  },
+  {
+   "id": "nights23",
+   "gap": 0.4,
+   "chunks": [
+    {
+     "en": "On the second night he came again: the same need, and a promise not to return.",
+     "hi_v1": "दूसरी रात वो फिर आया, वही मजबूरी, और वादा कि अब नहीं आऊँगा।",
+     "ur": "دوسری رات وہ پھر آیا، وہی مجبوری، اور وعدہ کہ اب نہیں آؤں گا۔"
+    },
+    {
+     "en": "In the morning, the same answer: he lied, and he will return.",
+     "hi_v1": "सुबह फिर वही जवाब मिला।",
+     "ur": "صبح پھر وہی جواب ملا۔"
+    },
+    {
+     "en": "On the third night he said: “This is the third time. You claim you will not return, and then you return.”",
+     "hi_v1": "तीसरी रात उन्होंने कहा: ये तीसरी बार है, तुम कहते हो नहीं आओगे, और फिर आ जाते हो।",
+     "ur": "تیسری رات انہوں نے کہا: یہ تیسری بار ہے، تم کہتے ہو نہیں آؤ گے، اور پھر آ جاتے ہو۔"
+    }
+   ]
+  },
+  {
+   "id": "virtue",
+   "gap": 0.4,
+   "chunks": [
+    {
+     "en": "He said: “Let me go, and I will teach you words by which Allah will benefit you.”",
+     "hi_v1": "वो बोला: मुझे छोड़ दो, मैं तुम्हें ऐसे कलिमात सिखाता हूँ जिनसे अल्लाह तुम्हें फ़ायदा देगा।",
+     "ur": "وہ بولا: مجھے چھوڑ دو، میں تمہیں ایسے کلمات سکھاتا ہوں جن سے اللہ تمہیں فائدہ دے گا۔"
+    },
+    {
+     "en": "“When you go to your bed, recite Ayat al-Kursi, from its beginning to its end.”",
+     "hi_v1": "जब बिस्तर पर जाओ, आयतुल कुर्सी पढ़ो, शुरू से आख़िर तक।",
+     "ur": "جب بستر پر جاؤ، آیت الکرسی پڑھو، شروع سے آخر تک۔"
+    },
+    {
+     "en": "“A guardian from Allah will remain with you, and no devil will come near you until morning.”",
+     "hi_v1": "अल्लाह की तरफ़ से तुम पर एक निगहबान रहेगा, और सुबह तक शैतान तुम्हारे क़रीब नहीं आएगा।",
+     "ur": "اللہ کی طرف سے تم پر ایک نگہبان رہے گا، اور صبح تک شیطان تمہارے قریب نہیں آئے گا۔"
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "gap": 0.9,
+   "chunks": [
+    {
+     "en": "In the morning the Prophet ﷺ said: “He told you the truth, though he is a great liar.”",
+     "hi_v1": "सुबह आप सल्लल्लाहु अलैहि वसल्लम ने फ़रमाया: उसने सच कहा, हालाँकि वो बड़ा झूठा है।",
+     "ur": "صبح آپ صلی اللہ علیہ وسلم نے فرمایا: اس نے سچ کہا، حالانکہ وہ بڑا جھوٹا ہے۔"
+    },
+    {
+     "en": "“Do you know whom you have been speaking to for three nights?”",
+     "hi_v1": "जानते हो, तीन रातों से तुम किससे बात कर रहे थे?",
+     "ur": "جانتے ہو، تین راتوں سے تم کس سے بات کر رہے تھے؟"
+    },
+    {
+     "en": "“That was a Shaytan.”",
+     "hi_v1": "वो शैतान था।",
+     "ur": "وہ شیطان تھا۔"
+    }
+   ]
+  },
+  {
+   "id": "sunnah",
+   "gap": 0.6,
+   "chunks": [
+    {
+     "en": "So tonight, before you sleep, recite Ayat al-Kursi.",
+     "hi_v1": "तो आज रात, सोने से पहले, आयतुल कुर्सी पढ़िए।",
+     "ur": "تو آج رات، سونے سے پہلے، آیت الکرسی پڑھیے۔"
+    },
+    {
+     "en": "Sahih al-Bukhari, Hadith 2311.",
+     "hi_v1": "सहीह अल-बुख़ारी, हदीस नंबर तेईस सौ ग्यारह।",
+     "ur": "صحیح البخاری، حدیث نمبر تئیس سو گیارہ۔"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,217 @@
+{
+  "params": {
+    "_note": "Educational prototype: rigid flanged shaft coupling. Proportions are our own parametric rules (see build.py), NOT a design standard. Requires engineering review before manufacture.",
+    "units": "mm",
+    "shaft_d": 20.0,
+    "shaft_len": 60.0,
+    "bore_fit": "H7",
+    "bolt_count": 4,
+    "spigot_depth": 2.0,
+    "spigot_clearance": 0.1,
+    "bolt_size": "M6",
+    "explode_gap": 38.0
+  },
+  "derived": {
+    "hub_od": 40.0,
+    "hub_len": 30.0,
+    "flange_od": 80.0,
+    "flange_t": 10.0,
+    "pcd": 60.0,
+    "spigot_d": 32.0,
+    "key": "6x6",
+    "key_len": 26,
+    "keyway_shaft_t1": 3.5,
+    "keyway_hub_t2": 2.8,
+    "bore_fit": "20 H7",
+    "bore_limits_mm": [
+      20.0,
+      20.021
+    ],
+    "bolt": "4 x M6",
+    "bolt_hole": 6.6
+  },
+  "kernel": "manifold3d (mesh CSG, 128-gon circles)",
+  "parts": {
+    "hub_left": {
+      "status": "NoError",
+      "watertight": true,
+      "genus": 5,
+      "volume_mm3": 63048.52,
+      "bbox_mm": [
+        80.0,
+        80.0,
+        30.0
+      ]
+    },
+    "hub_right": {
+      "status": "NoError",
+      "watertight": true,
+      "genus": 5,
+      "volume_mm3": 64994.98,
+      "bbox_mm": [
+        80.0,
+        80.0,
+        32.0
+      ]
+    },
+    "shaft_left": {
+      "status": "NoError",
+      "watertight": true,
+      "genus": 0,
+      "volume_mm3": 18320.03,
+      "bbox_mm": [
+        20.0,
+        20.0,
+        60.0
+      ]
+    },
+    "shaft_right": {
+      "status": "NoError",
+      "watertight": true,
+      "genus": 0,
+      "volume_mm3": 18320.03,
+      "bbox_mm": [
+        20.0,
+        20.0,
+        60.0
+      ]
+    },
+    "key_left": {
+      "status": "NoError",
+      "watertight": true,
+      "genus": 0,
+      "volume_mm3": 936.0,
+      "bbox_mm": [
+        6.0,
+        6.0,
+        26.0
+      ]
+    },
+    "key_right": {
+      "status": "NoError",
+      "watertight": true,
+      "genus": 0,
+      "volume_mm3": 936.0,
+      "bbox_mm": [
+        6.0,
+        6.0,
+        26.0
+      ]
+    },
+    "bolt_1": {
+      "status": "NoError",
+      "watertight": true,
+      "genus": 0,
+      "volume_mm3": 1113.28,
+      "bbox_mm": [
+        10.0,
+        11.547,
+        31.2
+      ]
+    },
+    "nut_1": {
+      "status": "NoError",
+      "watertight": true,
+      "genus": 1,
+      "volume_mm3": 303.73,
+      "bbox_mm": [
+        10.0,
+        11.547,
+        5.2
+      ]
+    },
+    "bolt_2": {
+      "status": "NoError",
+      "watertight": true,
+      "genus": 0,
+      "volume_mm3": 1113.28,
+      "bbox_mm": [
+        10.0,
+        11.547,
+        31.2
+      ]
+    },
+    "nut_2": {
+      "status": "NoError",
+      "watertight": true,
+      "genus": 1,
+      "volume_mm3": 303.73,
+      "bbox_mm": [
+        10.0,
+        11.547,
+        5.2
+      ]
+    },
+    "bolt_3": {
+      "status": "NoError",
+      "watertight": true,
+      "genus": 0,
+      "volume_mm3": 1113.28,
+      "bbox_mm": [
+        10.0,
+        11.547,
+        31.2
+      ]
+    },
+    "nut_3": {
+      "status": "NoError",
+      "watertight": true,
+      "genus": 1,
+      "volume_mm3": 303.73,
+      "bbox_mm": [
+        10.0,
+        11.547,
+        5.2
+      ]
+    },
+    "bolt_4": {
+      "status": "NoError",
+      "watertight": true,
+      "genus": 0,
+      "volume_mm3": 1113.28,
+      "bbox_mm": [
+        10.0,
+        11.547,
+        31.2
+      ]
+    },
+    "nut_4": {
+      "status": "NoError",
+      "watertight": true,
+      "genus": 1,
+      "volume_mm3": 303.73,
+      "bbox_mm": [
+        10.0,
+        11.547,
+        5.2
+      ]
+    }
+  },
+  "checks": {
+    "bore_measured_d": 19.994,
+    "hub_od_measured": 40.0,
+    "bolt_holes_measured": [
+      {
+        "center_r": 30.0,
+        "d": 6.6
+      },
+      {
+        "center_r": 30.0,
+        "d": 6.6
+      },
+      {
+        "center_r": 30.0,
+        "d": 6.6
+      },
+      {
+        "center_r": 30.0,
+        "d": 6.6
+      }
+    ],
+    "interference_pairs": [],
+    "all_manifold": true,
+    "key_radial_clearance": 0.3,
+    "bolt_edge_distance": 6.7,
+    "bolt_head_to_hub_clearance": 4.226
+  }
+}

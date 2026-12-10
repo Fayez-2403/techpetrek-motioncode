@@ -1,0 +1,86 @@
+# Voiceover: ai-engineer-role (81.6 s)
+# Voice: ElevenLabs Liam eleven_turbo_v2_5 hi speed 1.2 seed 7 | tightened: pauses > 0.22s -> 0.14s, exact word times (tighten.py)
+
+[ 0.05- 4.75] h01
+  Roman : IT industry ki high-paying career opportunities mein, ek role tezi se popular ho raha hai, AI ENGINEER!
+  TTS   : आई-टी इंडस्ट्री की high-paying career opportunities में, एक role तेज़ी से popular हो रहा है, ए-आई इंजीनियर!
+
+[ 4.98- 8.97] h02
+  Roman : Lekin kya sirf ChatGPT chalana aur prompts likhna, AI Engineering hai?
+  TTS   : लेकिन क्या सिर्फ़ ChatGPT चलाना और prompts लिखना, ए-आई इंजीनियरिंग है?
+
+[ 9.12- 9.90] h03
+  Roman : Bilkul nahi!
+  TTS   : बिल्कुल नहीं!
+
+[10.41-17.99] w01
+  Roman : Imagine karo, ek company ko aisa AI assistant chahiye, jo uske documents samjhe, customers ke questions answer kare, aur zarurat padne par actions bhi perform kare!
+  TTS   : Imagine करो, एक company को ऐसा ए-आई assistant चाहिए, जो उसके documents समझे, customers के questions answer करे, और ज़रूरत पड़ने पर actions भी perform करे!
+
+[18.17-20.09] w02
+  Roman : Ab is poore system ko build kaun karega?
+  TTS   : अब इस पूरे system को build कौन करेगा?
+
+[20.24-21.19] w03
+  Roman : AI ENGINEER!
+  TTS   : ए-आई इंजीनियर!
+
+[21.92-24.30] l01
+  Roman : Aur iske peeche teen important layers hoti hain!
+  TTS   : और इसके पीछे तीन important layers होती हैं!
+
+[24.51-29.63] l02
+  Roman : Pehli, KNOWLEDGE! Context Engineering, Embeddings aur RAG, jisse AI relevant information dhoondh sake.
+  TTS   : पहली, Knowledge! Context Engineering, Embeddings और रैग, जिससे ए-आई relevant information ढूँढ सके.
+
+[29.81-35.39] l03
+  Roman : Doosri, ACTION! Tool Calling, MCP aur AI Agents, jisse AI sirf jawab nahi, kaam bhi kar sake.
+  TTS   : दूसरी, Action! Tool Calling, एम-सी-पी और ए-आई Agents, जिससे ए-आई सिर्फ़ जवाब नहीं, काम भी कर सके.
+
+[35.63-42.84] l04
+  Roman : Aur teesri, RELIABILITY! Guardrails, Evals aur Observability, taaki system secure ho, errors detect kare, aur production mein reliably chale!
+  TTS   : और तीसरी, Reliability! Guardrails, Evals और Observability, ताकि system secure हो, errors detect करे, और production में reliably चले!
+
+[43.00-46.08] l05
+  Roman : Yahi difference hai, AI demo aur actual AI product mein!
+  TTS   : यही difference है, ए-आई demo और actual ए-आई product में!
+
+[46.23-50.24] f01
+  Roman : Ab chahe tum fresher ho, college graduate ho, ya already software developer...
+  TTS   : अब चाहे तुम fresher हो, college graduate हो, या already software developer...
+
+[50.50-52.31] f02
+  Roman : Question ye hai, shuru kahan se karein?
+  TTS   : Question ये है, शुरू कहाँ से करें?
+
+[52.57-56.78] f03
+  Roman : Python? LLM APIs? RAG? AI Agents? Deployment?
+  TTS   : Python? एल-एल-एम एपीआईज़? RAG? ए-आई Agents? Deployment?
+
+[56.97-59.83] f04
+  Roman : Aur kya six months mein, ek strong foundation build ho sakti hai?
+  TTS   : और क्या six months में, एक strong foundation build हो सकती है?
+
+[60.07-64.29] c01
+  Roman : Isliye next reel mein main lekar aa raha hoon, complete SIX-MONTH AI ENGINEERING ROADMAP!
+  TTS   : इसलिए next reel में मैं लेकर आ रहा हूँ, complete six-month ए-आई इंजीनियरिंग roadmap!
+
+[64.47-67.86] c02
+  Roman : Step-by-step learning, real-world projects, aur free resources ke saath.
+  TTS   : Step-by-step learning, real-world projects, और free resources के साथ.
+
+[68.09-69.92] c03
+  Roman : Aur ek detailed PDF guide bhi!
+  TTS   : और एक detailed पी-डी-एफ guide भी!
+
+[70.16-72.38] c04
+  Roman : Comment karo ENGINEER, agar roadmap chahiye!
+  TTS   : Comment करो इंजीनियर, अगर roadmap चाहिए!
+
+[72.61-76.81] c05
+  Roman : Aur apne us developer dost ko share karo, jo AI Engineering mein career banana chahta hai.
+  TTS   : और अपने उस developer दोस्त को share करो, जो ए-आई इंजीनियरिंग में career बनाना चाहता है.
+
+[77.01-80.57] c06
+  Roman : Follow Tech Pe Trek, Complex Tech, Simple & Interesting!
+  TTS   : Follow करो Tech पे Trek, Complex Tech, Simple and Interesting!

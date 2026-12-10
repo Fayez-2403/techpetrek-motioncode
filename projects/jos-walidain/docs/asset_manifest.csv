@@ -1,0 +1,13 @@
+chapter,asset,post_url,creator,file_path,start,end,rights,credit,screenshot,verified_label
+all,reference audio (spoken saying + music),https://www.instagram.com/reel/DJiko5ESwHC/,@farhad_sonmarg (FARHAD LONE),audio/ref/ref.wav,0,11.467,"placeholder: NOT in the post file; added in Instagram with ""Use audio"" from the original reel",original audio credited in the caption,../_dl_DJiko5ESwHC/sheet.jpg,reference audio
+hadith card,Sahih al-Bukhari 5971 Arabic,https://sunnah.com/bukhari:5971,collection of al-Bukhari (classical text),../_dl_hadith_b5971/ara-bukhari.json,6.433,11.467,public-domain classical text,reference on screen,,source text
+hadith card,Sahih al-Bukhari 5971 English (dataset eng-bukhari),https://sunnah.com/bukhari:5971,translation in fawazahmed0/hadith-api eng-bukhari,../_dl_hadith_b5971/eng-bukhari.json,6.433,11.467,"licensed:quoted translation, attributed",reference on screen and in the caption,,translation
+hadith card,Sahih Muslim 2548 Arabic (cross-check),https://sunnah.com/muslim:2548a,collection of Muslim (classical text),../_dl_hadith_b5971/ara-muslim_6500.json,,,public-domain classical text,reference on screen,,source text
+all,Noto Nastaliq Urdu,https://fonts.google.com/noto/specimen/Noto+Nastaliq+Urdu,Google / Noto,public/fonts/NotoNastaliqUrdu.ttf,,,licensed:SIL OFL 1.1,licence file in public/fonts,,font
+hadith card,Amiri Bold,https://fonts.google.com/specimen/Amiri,Khaled Hosny,public/fonts/Amiri-Bold.ttf,,,licensed:SIL OFL 1.1,licence file in public/fonts,,font
+all,Cormorant Garamond,https://fonts.google.com/specimen/Cormorant+Garamond,Christian Thalmann,public/fonts/Cormorant-VF.ttf,,,licensed:SIL OFL 1.1,licence file in public/fonts,,font
+all,"stick-figure rig (src/stick/rig.ts, ported + extended)",https://github.com/artemnovitckii/claude-animation-skills,Artem Novitckii,src/stick/rig.ts,0,11.467,licensed:MIT,credited in docs/credits.md,,code
+all,story scenes (src/stick/scenes.ts),,ours,src/stick/scenes.ts,0,11.467,owned,,,code
+all,Journals of Sunnah logo,,Journals of Sunnah (the client),public/logo/journals-of-sunnah_512.png,,,owned (client brand: Journals of Sunnah),shown on screen with @journals_of_sunnah,,logo
+all,Journals of Sunnah logo (svg),,Journals of Sunnah (the client),public/logo/journals-of-sunnah.svg,,,owned (client brand: Journals of Sunnah),shown on screen with @journals_of_sunnah,,logo
+cover,post cover (Cover.tsx: the sunrise scene + the hadith card),,ours,post/cover.png,,,owned (our render),,,cover

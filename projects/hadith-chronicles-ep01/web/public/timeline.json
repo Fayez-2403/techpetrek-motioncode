@@ -1,0 +1,193 @@
+{
+ "fps": 30,
+ "duration": 83.85,
+ "beats": {
+  "hook": 0.3,
+  "hook_end": 3.42,
+  "duty": 5.02,
+  "zakat": 10.3,
+  "night1": 11.95,
+  "came": 12.71,
+  "handfuls": 13.81,
+  "seized": 15.73,
+  "needy": 22.85,
+  "released": 27.59,
+  "morning1": 28.45,
+  "lied1": 37.05,
+  "return1": 38.67,
+  "night2": 39.31,
+  "morning2": 43.41,
+  "night3": 45.21,
+  "third_time": 46.67,
+  "virtue": 50.23,
+  "bed": 56.51,
+  "kursi": 57.61,
+  "guardian": 62.05,
+  "morning_end": 63.61,
+  "silence": 65.76,
+  "reveal": 66.51,
+  "truth": 69.47,
+  "know": 72.05,
+  "shaytan": 75.85,
+  "sunnah": 77.05,
+  "source": 80.33,
+  "end": 83.85
+ },
+ "lines": {
+  "hook": [
+   0.3,
+   3.42
+  ],
+  "duty": [
+   5.02,
+   11.5
+  ],
+  "night1": [
+   11.95,
+   28.05
+  ],
+  "morning1": [
+   28.45,
+   38.91
+  ],
+  "nights23": [
+   39.31,
+   49.83
+  ],
+  "virtue": [
+   50.23,
+   65.61
+  ],
+  "reveal": [
+   66.51,
+   76.45
+  ],
+  "sunnah": [
+   77.05,
+   82.65
+  ]
+ },
+ "subs": [
+  {
+   "line": "hook",
+   "en": "Three nights. One stranger. And the Zakat food of Ramadan.",
+   "t0": 0.25,
+   "t1": 3.67
+  },
+  {
+   "line": "duty",
+   "en": "Abu Hurairah (may Allah be pleased with him) narrates:",
+   "t0": 4.97,
+   "t1": 7.010000000000001
+  },
+  {
+   "line": "duty",
+   "en": "Allah's Messenger ﷺ put him in charge of guarding the Zakat of Ramadan.",
+   "t0": 7.03,
+   "t1": 11.75
+  },
+  {
+   "line": "night1",
+   "en": "Someone came and began taking handfuls of the food.",
+   "t0": 11.9,
+   "t1": 14.88
+  },
+  {
+   "line": "night1",
+   "en": "He seized him: “By Allah, I will take you to Allah's Messenger ﷺ.”",
+   "t0": 15.12,
+   "t1": 21.46
+  },
+  {
+   "line": "night1",
+   "en": "He said: “I am needy, I have dependents, and I am in great need.”",
+   "t0": 21.9,
+   "t1": 26.28
+  },
+  {
+   "line": "night1",
+   "en": "So he let him go.",
+   "t0": 26.78,
+   "t1": 28.3
+  },
+  {
+   "line": "morning1",
+   "en": "In the morning the Prophet ﷺ asked: “What did your prisoner do?”",
+   "t0": 28.4,
+   "t1": 33.08
+  },
+  {
+   "line": "morning1",
+   "en": "He gave the reason, and the Prophet ﷺ said: “He lied to you, and he will return.”",
+   "t0": 33.64,
+   "t1": 39.16
+  },
+  {
+   "line": "nights23",
+   "en": "On the second night he came again: the same need, and a promise not to return.",
+   "t0": 39.26,
+   "t1": 42.96
+  },
+  {
+   "line": "nights23",
+   "en": "In the morning, the same answer: he lied, and he will return.",
+   "t0": 43.36,
+   "t1": 44.78
+  },
+  {
+   "line": "nights23",
+   "en": "On the third night he said: “This is the third time. You claim you will not return, and then you return.”",
+   "t0": 45.16,
+   "t1": 50.08
+  },
+  {
+   "line": "virtue",
+   "en": "He said: “Let me go, and I will teach you words by which Allah will benefit you.”",
+   "t0": 50.18,
+   "t1": 55.88
+  },
+  {
+   "line": "virtue",
+   "en": "“When you go to your bed, recite Ayat al-Kursi, from its beginning to its end.”",
+   "t0": 56.3,
+   "t1": 60.3
+  },
+  {
+   "line": "virtue",
+   "en": "“A guardian from Allah will remain with you, and no devil will come near you until morning.”",
+   "t0": 60.66,
+   "t1": 65.86
+  },
+  {
+   "line": "reveal",
+   "en": "In the morning the Prophet ﷺ said: “He told you the truth, though he is a great liar.”",
+   "t0": 66.46,
+   "t1": 71.98
+  },
+  {
+   "line": "reveal",
+   "en": "“Do you know whom you have been speaking to for three nights?”",
+   "t0": 72.0,
+   "t1": 74.759
+  },
+  {
+   "line": "reveal",
+   "en": "“That was a Shaytan.”",
+   "t0": 75.58,
+   "t1": 76.7
+  },
+  {
+   "line": "sunnah",
+   "en": "So tonight, before you sleep, recite Ayat al-Kursi.",
+   "t0": 77.0,
+   "t1": 79.8
+  },
+  {
+   "line": "sunnah",
+   "en": "Sahih al-Bukhari, Hadith 2311.",
+   "t0": 80.28,
+   "t1": 82.9
+  }
+ ],
+ "note": "fitted to the narration by scripts/audio/fit_timeline.py"
+}

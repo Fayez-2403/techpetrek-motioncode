@@ -1,0 +1,116 @@
+{
+ "fps": 60,
+ "frames": 3705,
+ "seconds": 61.75,
+ "voice": "ElevenLabs Liam eleven_turbo_v2_5 hi speed 1.2 seed 5",
+ "scenes": [
+  {
+   "scene": "hook",
+   "start": 0.0,
+   "end": 9.25,
+   "frames": [
+    0,
+    554
+   ],
+   "line": "h01",
+   "on_screen": "resume → 7 demo sites; GitHub tools (real page grabs); zero AI slop",
+   "facts": "F1, F4, F6, F11"
+  },
+  {
+   "scene": "folio",
+   "start": 9.25,
+   "end": 15.5,
+   "frames": [
+    555,
+    929
+   ],
+   "line": "s01",
+   "on_screen": "Aceternity UI · container-scroll-animation · 3d-card · lens · free components",
+   "facts": "F6, F11, F13"
+  },
+  {
+   "scene": "relay",
+   "start": 15.5,
+   "end": 23.5,
+   "frames": [
+    930,
+    1409
+   ],
+   "line": "s02",
+   "on_screen": "Magic UI · terminal · animated-beam · number-ticker · 150+ open-source components",
+   "facts": "F4, F11, F13"
+  },
+  {
+   "scene": "ink",
+   "start": 23.5,
+   "end": 30.0,
+   "frames": [
+    1410,
+    1799
+   ],
+   "line": "s03",
+   "on_screen": "MengTo/Skills · web-design/animate-ink-landscapes · 274 skills · MIT",
+   "facts": "F1, F2, F3, F11"
+  },
+  {
+   "scene": "haveli",
+   "start": 30.0,
+   "end": 36.5,
+   "frames": [
+    1800,
+    2189
+   ],
+   "line": "s04",
+   "on_screen": "MengTo/Skills · web-design/design-neoclassical-pages · neoclassical-ledger-ui",
+   "facts": "F3, F11"
+  },
+  {
+   "scene": "barish",
+   "start": 36.5,
+   "end": 43.75,
+   "frames": [
+    2190,
+    2624
+   ],
+   "line": "s05",
+   "on_screen": "MengTo/Skills · web-design/rain-on-controls · refract-rain-glass · Three.js",
+   "facts": "F3, F11"
+  },
+  {
+   "scene": "ride",
+   "start": 43.75,
+   "end": 49.5,
+   "frames": [
+    2625,
+    2969
+   ],
+   "line": "s06",
+   "on_screen": "MengTo/Skills · 3d/endless-riding-parallax · scroll-fisheye-dolly-zoom",
+   "facts": "F3, F11, F13"
+  },
+  {
+   "scene": "chai",
+   "start": 49.5,
+   "end": 54.25,
+   "frames": [
+    2970,
+    3254
+   ],
+   "line": "s07",
+   "on_screen": "MengTo/Skills · 3d/hover-particle-dissolve · Three.js particles",
+   "facts": "F3, F11, F13"
+  },
+  {
+   "scene": "cta",
+   "start": 54.25,
+   "end": 61.75,
+   "frames": [
+    3255,
+    3704
+   ],
+   "line": "c01",
+   "on_screen": "Comment SITES · DM: github.com/MengTo/Skills, magicui.design, ui.aceternity.com · Follow Tech pe Trek",
+   "facts": "F1, F4, F6"
+  }
+ ]
+}

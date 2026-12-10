@@ -1,0 +1,318 @@
+{
+ "linkedin_list": {
+  "url": "https://www.linkedin.com/pulse/linkedin-jobs-rise-2026-25-fastest-growing-india-jrtnc",
+  "title": "Job trends 2026: The 25 fastest-growing jobs in India",
+  "find": "Check out the 25 fastest-growing jobs in India",
+  "found": true,
+  "dsf": 2,
+  "viewport": [
+   1000,
+   1250
+  ],
+  "rects": [
+   [
+    48,
+    950,
+    779,
+    48
+   ]
+  ],
+  "captured": "2026-12-04"
+ },
+ "linkedin_ai": {
+  "url": "https://www.linkedin.com/pulse/linkedin-jobs-rise-2026-25-fastest-growing-india-jrtnc",
+  "title": "Job trends 2026: The 25 fastest-growing jobs in India",
+  "find": "Artificial intelligence engineers design, build, and deploy AI systems",
+  "found": true,
+  "dsf": 2,
+  "viewport": [
+   1000,
+   1250
+  ],
+  "rects": [
+   [
+    298,
+    1450,
+    938,
+    48
+   ],
+   [
+    48,
+    1504,
+    125,
+    48
+   ]
+  ],
+  "captured": "2026-12-04"
+ },
+ "chatgpt": {
+  "url": "https://chatgpt.com/",
+  "title": "ChatGPT: Chat, Work, Create & Code with AI",
+  "find": "Where should we begin?",
+  "found": true,
+  "dsf": 2,
+  "viewport": [
+   1000,
+   1250
+  ],
+  "rects": [
+   [
+    997,
+    1066,
+    526,
+    64
+   ]
+  ],
+  "captured": "2026-12-04"
+ },
+ "context": {
+  "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+  "title": "Effective context engineering for AI agents \\ Anthropic",
+  "find": "Context engineering refers to the set of strategies for curating and maintaining the optimal set of tokens",
+  "found": true,
+  "dsf": 2,
+  "viewport": [
+   1000,
+   1250
+  ],
+  "rects": [
+   [
+    1204,
+    949,
+    328,
+    40
+   ],
+   [
+    398,
+    999,
+    1146,
+    40
+   ],
+   [
+    398,
+    1049,
+    104,
+    40
+   ]
+  ],
+  "captured": "2026-12-04"
+ },
+ "embeddings": {
+  "url": "https://platform.openai.com/docs/guides/embeddings",
+  "title": "Vector embeddings | OpenAI API",
+  "find": "An embedding is a vector (list) of floating point numbers",
+  "found": true,
+  "dsf": 2,
+  "viewport": [
+   1000,
+   1250
+  ],
+  "rects": [
+   [
+    96,
+    1164,
+    803,
+    38
+   ]
+  ],
+  "captured": "2026-12-04"
+ },
+ "rag": {
+  "url": "https://arxiv.org/abs/2005.11401",
+  "title": "[2005.11401] Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+  "find": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+  "found": true,
+  "dsf": 2,
+  "viewport": [
+   1000,
+   1250
+  ],
+  "rects": [
+   [
+    40,
+    214,
+    1388,
+    52
+   ],
+   [
+    40,
+    270,
+    129,
+    52
+   ]
+  ],
+  "captured": "2026-12-04"
+ },
+ "tools": {
+  "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview",
+  "title": "Tool use with Claude - Claude Platform Docs",
+  "find": "Connect Claude to external tools and APIs",
+  "found": true,
+  "dsf": 2,
+  "viewport": [
+   1000,
+   1250
+  ],
+  "rects": [
+   [
+    48,
+    336,
+    667,
+    42
+   ]
+  ],
+  "captured": "2026-12-04"
+ },
+ "mcp": {
+  "url": "https://modelcontextprotocol.io/docs/getting-started/intro",
+  "title": "What is the Model Context Protocol (MCP)? - Model Context Protocol",
+  "find": "open-source standard for connecting AI applications to external systems",
+  "found": true,
+  "dsf": 2,
+  "viewport": [
+   1000,
+   1250
+  ],
+  "rects": [
+   [
+    590,
+    616,
+    1101,
+    40
+   ]
+  ],
+  "captured": "2026-12-04"
+ },
+ "agents": {
+  "url": "https://www.anthropic.com/engineering/building-effective-agents",
+  "title": "Building effective AI agents \\ Anthropic",
+  "find": "Agents, on the other hand, are systems where LLMs dynamically direct their own processes and tool usage",
+  "found": true,
+  "dsf": 2,
+  "viewport": [
+   1000,
+   1250
+  ],
+  "rects": [
+   [
+    447,
+    950,
+    115,
+    40
+   ],
+   [
+    562,
+    950,
+    972,
+    40
+   ],
+   [
+    447,
+    1000,
+    530,
+    40
+   ]
+  ],
+  "captured": "2026-12-04"
+ },
+ "guardrails": {
+  "url": "https://openai.github.io/openai-agents-python/guardrails/",
+  "title": "Guardrails - OpenAI Agents SDK",
+  "find": "Guardrails enable you to do checks and validations of user input and agent output",
+  "found": true,
+  "dsf": 2,
+  "viewport": [
+   1000,
+   1250
+  ],
+  "rects": [
+   [
+    32,
+    445,
+    1187,
+    38
+   ]
+  ],
+  "captured": "2026-12-04"
+ },
+ "evals": {
+  "url": "https://github.com/openai/evals/blob/main/README.md",
+  "title": "evals/README.md at main · openai/evals · GitHub",
+  "find": "creating high quality evals is one of the most impactful things you can do",
+  "found": true,
+  "dsf": 2,
+  "viewport": [
+   1000,
+   1250
+  ],
+  "rects": [
+   [
+    521,
+    949,
+    1034,
+    42
+   ]
+  ],
+  "captured": "2026-12-04"
+ },
+ "observability": {
+  "url": "https://opentelemetry.io/docs/concepts/observability-primer/",
+  "title": "Observability primer | OpenTelemetry",
+  "find": "Observability lets you understand a system from the outside",
+  "found": true,
+  "dsf": 2,
+  "viewport": [
+   1000,
+   1250
+  ],
+  "rects": [
+   [
+    596,
+    639,
+    848,
+    42
+   ]
+  ],
+  "captured": "2026-12-04"
+ },
+ "x_undefinedki": {
+  "url": "https://platform.twitter.com/embed/Tweet.html?id=2128505981051048441&theme=light&dnt=true",
+  "title": "Twitter Embed",
+  "find": "AI Engineering in 9 concepts",
+  "found": true,
+  "dsf": 2,
+  "viewport": [
+   560,
+   1250
+  ],
+  "rects": [
+   [
+    34,
+    142,
+    503,
+    54
+   ]
+  ],
+  "captured": "2026-12-04"
+ },
+ "x_avichawla": {
+  "url": "https://platform.twitter.com/embed/Tweet.html?id=2066427746134483112&theme=light&dnt=true",
+  "title": "Twitter Embed",
+  "find": "The ultimate Full-stack AI Engineering roadmap",
+  "found": true,
+  "dsf": 2,
+  "viewport": [
+   560,
+   1250
+  ],
+  "rects": [
+   [
+    34,
+    142,
+    837,
+    54
+   ]
+  ],
+  "captured": "2026-12-04"
+ }
+}

@@ -1,0 +1,10 @@
+chapter,asset,post_url,creator,file_path,start,end,rights,credit,screenshot,verified_label
+hook,Lauren Tan monthly PR slide,https://x.com/akshay_pachaar/status/2129640314420052121,Lauren Tan (via Akshay Pachaar's article),web/public/img/slide.jpg,0.12,6.39,commentary with credit,caption + on-screen credit,yes,real
+source,README banner,https://github.com/patchy631/ai-software-factory,patchy631,web/public/img/banner.png,18.21,22.11,MIT,caption + on-screen credit,yes,real
+source,repo page capture,https://github.com/patchy631/ai-software-factory,patchy631,web/public/img/repo_page.png,18.21,22.11,MIT,caption + on-screen credit,yes,real
+spec-andon,run records T-002/T-006/T-011,https://github.com/patchy631/ai-software-factory/tree/main/factory/runs,patchy631,web/public/runs.json,22.39,55.44,MIT,on-screen credit,no,real (committed records; not run by us)
+inspect,app screenshot after T-002 (the evaluator's screenshot criterion),https://x.com/akshay_pachaar/status/2129640314420052121,Akshay Pachaar (article image),web/public/img/app_after.png,34.56,41.85,commentary with credit,on-screen credit,yes,real
+all,article cover (look reference only),https://x.com/akshay_pachaar/status/2129640314420052121,Akshay Pachaar,web/public/img/cover.jpg,,,commentary with credit,caption,yes,look reference (not shown)
+cta,Tech pe Trek logo,,channel owner,web/public/brand/techpe-trek.jpg,63.66,69.15,owned,-,no,owned
+all,score + sfx,,ours,audio/music.wav;audio/sfx.wav;audio/hits.wav,0,69.15,owned,-,no,original
+all,voice (Liam),,ElevenLabs,audio/vo/*.wav,0.12,68.40,ElevenLabs terms,-,no,TTS

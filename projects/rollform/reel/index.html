@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Rollform · Gravity Trials reel</title><script src="assets/gsap.min.js"></script><style>
+@font-face{font-family:Barlow;src:url(assets/display.woff2)}*{box-sizing:border-box}html,body{margin:0}#reel{width:1080px;height:1920px;position:relative;overflow:hidden;background:#eae8dc;color:#192d2b;font:700 30px Consolas,monospace}.clip{position:absolute}#run{left:0;top:438px;width:1080px;height:1500px}.mast{position:absolute;left:70px;top:132px;display:flex;align-items:center;gap:19px;letter-spacing:1px;font-size:25px}.mark{width:47px;height:33px;transform:skew(-17deg);background:repeating-linear-gradient(90deg,#d54b29 0 9px,transparent 9px 14px)}.story{left:70px;top:190px;width:950px}h1{margin:0;font:800 119px/.95 Barlow,sans-serif;letter-spacing:-4.5px}.story em{font-style:normal;color:#c74422}.rail{position:absolute;top:355px;left:0;width:1080px;height:84px;background:#1e3331;color:#eae8dc;padding:0 70px;display:flex;align-items:center;gap:22px}.rail label{font-size:23px;letter-spacing:1px}.rail b{font-variant-numeric:tabular-nums;font-size:35px}.rail .group{display:flex;gap:7px}.pip{display:block;width:47px;height:15px;background:#536863}.rail .spacer{flex:1}.edge{position:absolute;top:0;left:0;width:1080px;height:21px;background:repeating-linear-gradient(120deg,#1e3331 0 20px,#eae8dc 20px 40px)}.endline{position:absolute;bottom:0;left:0;height:14px;background:#dd502b;width:100%;transform-origin:left center}
+</style></head><body><div id="reel" data-composition-id="reel" data-width="1080" data-height="1920" data-start="0" data-duration="15" data-fps="30">
+<video id="run" class="clip" data-start="0" data-duration="15" data-track-index="0" src="assets/gameplay.mp4" muted playsinline></video>
+<div class="edge"></div><div class="mast"><i class="mark"></i><span>GPT-6.2 ASTRA BUILD CHALLENGE</span></div>
+<section id="hook" class="clip story" data-start="0" data-duration="2.35" data-track-index="1"><h1>One steel <em>marble.</em></h1></section>
+<section id="aim" class="clip story" data-start="2.35" data-duration="3.25" data-track-index="1"><h1>Thread the <em>gates.</em></h1></section>
+<section id="avoid" class="clip story" data-start="5.6" data-duration="3.75" data-track-index="1"><h1>Skirt the <em>wells.</em></h1></section>
+<section id="finish" class="clip story" data-start="9.35" data-duration="3.15" data-track-index="1"><h1>Bring it <em>home.</em></h1></section>
+<section id="result" class="clip story" data-start="12.5" data-duration="2.5" data-track-index="1"><h1>Beat <em>14.67s.</em></h1></section>
+<div class="rail"><label>ROLLFORM</label><span class="spacer"></span><label>GATES</label><span class="group"><i class="pip"></i><i class="pip"></i><i class="pip"></i></span><span class="spacer"></span><b id="timer">00.00</b><label>SEC</label></div><div class="endline"></div>
+<audio id="score" class="clip" src="assets/score.wav" data-start="0" data-duration="15" data-track-index="2" data-volume=".94"></audio></div>
+<script>window.__timelines=window.__timelines||{};const tl=gsap.timeline({paused:true}),clock={seconds:0};
+tl.to(clock,{seconds:14.67,duration:12.5,ease:'none',onUpdate:()=>document.getElementById('timer').textContent=clock.seconds.toFixed(2).padStart(5,'0')},0);
+[.86,4.72,9.21].forEach((at,i)=>tl.set(document.querySelectorAll('.pip')[i],{backgroundColor:'#b4e77d'},at));
+[[2.35,'aim'],[5.6,'avoid'],[9.35,'finish'],[12.5,'result']].forEach(([at,id])=>tl.fromTo('#'+id+' h1',{y:25,opacity:.15},{y:0,opacity:1,duration:.17,ease:'power2.out'},at));
+tl.fromTo('.endline',{scaleX:0},{scaleX:1,duration:12.5,ease:'none'},0);window.__timelines.reel=tl;</script></body></html>

@@ -46,7 +46,7 @@ Rendering: `node scripts/render.mjs --scale 0.5` gives the preview (v2 of binary
      - `scripts/audio/mix_sw.py` (rewrite only the SFX schedule + stops)
 3. Delete the template placeholders: `src/scenes/index.tsx`, `src/components/Captions.tsx`, `Transition.tsx` (move them to out/template_unused).
 4. Point `src/compositions/Reel.tsx` at the new reel: `export { Reel, TOTAL } from '../sw/Reel';`.
-5. Link node_modules: `powershell -NoProfile -Command "New-Item -ItemType Junction -Path node_modules -Target ..\gta6-clipper\node_modules"`.
+5. Link node_modules: `powershell -NoProfile -Command "New-Item -ItemType Junction -Path node_modules -Target ..\_shared\node_modules_remotion"`.
 
 ## 3. The format (5 parts, about 60-75 s)
 

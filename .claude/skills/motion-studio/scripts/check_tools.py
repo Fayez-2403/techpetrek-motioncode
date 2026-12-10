@@ -38,7 +38,7 @@ def ffmpeg():
     return subprocess.run([exe, "-version"], capture_output=True, text=True).stdout.split()[2] if exe else None
 
 
-REMOTION = ROOT / "projects" / "railway-ai-security" / "SOURCE" / "node_modules"
+REMOTION = ROOT / "projects" / "_shared" / "node_modules_remotion"
 ROWS = [
     ("Blender", blender, "winget install --id BlenderFoundation.Blender -e"),
     ("NumPy", lambda: py("numpy"), "pip install --user numpy"),
@@ -49,7 +49,7 @@ ROWS = [
     ("Pedalboard", lambda: py("pedalboard"), "pip install --user pedalboard"),
     ("pyloudnorm", lambda: py("pyloudnorm"), "pip install --user pyloudnorm"),
     ("Tone.js", lambda: node("tone"), "cd tools/motion-studio && npm install"),
-    ("Remotion", lambda: node("remotion", REMOTION), "npm install in a projects/*/SOURCE folder"),
+    ("Remotion", lambda: node("remotion", REMOTION), "npm install in projects/_shared/node_modules_remotion (see docs/PROJECT_ARCHIVE.md)"),
     ("OpenCV", lambda: py("cv2"), "pip install --user opencv-python"),
     ("Numba", lambda: py("numba"), "pip install --user numba"),
     ("Pillow", lambda: py("PIL"), "pip install --user pillow"),

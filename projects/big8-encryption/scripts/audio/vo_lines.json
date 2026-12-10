@@ -1,0 +1,54 @@
+{
+ "note": "Liam (eleven_turbo_v2_5, hi, speed 1.2, seed 5). Devanagari for the voice (English words in English), Roman for captions. Every claim is a row in docs/factcheck.md (source: BBC, 2026-12-03).",
+ "lines": [
+  {
+   "id": "hook",
+   "gap": 0.1,
+   "text": "So finally, आठ बड़ी tech companies एक साथ आ गईं।",
+   "roman": "So finally, 8 badi tech companies ek saath aa gayi."
+  },
+  {
+   "id": "names",
+   "gap": 0.15,
+   "text": "OpenAI, Anthropic, Microsoft, Google, Cloudflare, Amazon, Oracle और Apple।",
+   "roman": "OpenAI, Anthropic, Microsoft, Google, Cloudflare, Amazon, Oracle aur Apple."
+  },
+  {
+   "id": "ask",
+   "gap": 0.2,
+   "text": "और सबकी एक ही माँग है: अपना encryption upgrade करो, as soon as possible।",
+   "roman": "Aur sabki ek hi maang hai: apna encryption upgrade karo, as soon as possible."
+  },
+  {
+   "id": "nsa",
+   "gap": 0.25,
+   "text": "क्यों? अमेरिका की NSA ने warn किया है, कि AI companies की कुछ नई discoveries, encryption के लिए significant threat बन सकती हैं।",
+   "roman": "Kyun? America ki NSA ne warn kiya hai, ki AI companies ki kuch nayi discoveries, encryption ke liye significant threat ban sakti hain."
+  },
+  {
+   "id": "anthropic",
+   "gap": 0.2,
+   "text": "Anthropic ने भी Monday को बताया, कि उनके एक latest model ने दुनिया की कुछ सबसे sophisticated encryption में potential flaws ढूंढे हैं।",
+   "roman": "Anthropic ne bhi Monday ko bataya, ki unke ek latest model ne duniya ki kuch sabse sophisticated encryption mein potential flaws dhoondhe hain."
+  },
+  {
+   "id": "prince",
+   "gap": 0.2,
+   "text": "और Cloudflare के CEO ने तो सीधा लिखा: Yes, it's a big deal।",
+   "roman": "Aur Cloudflare ke CEO ne toh seedha likha: Yes, it's a big deal."
+  },
+  {
+   "id": "calm",
+   "gap": 0.3,
+   "text": "पर panic मत करो। NSA के हिसाब से, ये अभी immediate and widespread threat नहीं है।",
+   "roman": "Par panic mat karo. NSA ke hisaab se, ye abhi immediate and widespread threat nahi hai."
+  },
+  {
+   "id": "cta",
+   "gap": 0.25,
+   "text": "तो अगर तुम sensitive data संभालते हो, post-quantum encryption का plan अभी शुरू करो। और follow करो, Tech पे Trek।",
+   "roman": "Toh agar tum sensitive data sambhalte ho, post-quantum encryption ka plan abhi shuru karo. Aur follow karo, Tech pe Trek.",
+   "seed": 7
+  }
+ ]
+}

@@ -1,0 +1,718 @@
+{
+ "_doc": "Cue sheet for scripts/audio/score.py. energy: per-scene stem levels 0-1 (pad, bass, arp, kick, hat, clap, drone, dhol; lp=1 low-passes the bed; maj=1 switches to the major progression). scenes: SFX per scene, each keyed by a spoken word {w, nth}, seconds from scene start {s}, fraction {p} or seconds before the end {e}; offset, snap (to beat), gain. kind 'clip' places real clip audio: {kind:'clip', clip:'name', ct0, len, gain}; kind 'silence' carves the bed. SFX kinds: impact subImpact flashHit glass mechClick magLock twang alarm scratch dataPulse dataBurst typing disassembly whoosh riser accelSweep servo servoRhythm heartbeat errorBlip dhishoom fixChime paper ticks chartSwell gearRatchet shimmer unfold suck riseTone nodeChain resolve.",
+ "energy": {
+  "hook": {
+   "pad": 0.4,
+   "bass": 0.8,
+   "arp": 0,
+   "kick": 1,
+   "hat": 0.5,
+   "clap": 0.6,
+   "drone": 0.4,
+   "dhol": 0
+  },
+  "chat": {
+   "pad": 0.5,
+   "bass": 0.6,
+   "arp": 0.4,
+   "kick": 0.6,
+   "hat": 0.6,
+   "clap": 0,
+   "drone": 0.3,
+   "dhol": 0
+  },
+  "nahi": {
+   "pad": 0.5,
+   "bass": 0.9,
+   "arp": 0,
+   "kick": 1,
+   "hat": 0,
+   "clap": 1,
+   "drone": 0.5,
+   "dhol": 0
+  },
+  "company": {
+   "pad": 0.6,
+   "bass": 0.6,
+   "arp": 0.6,
+   "kick": 0.7,
+   "hat": 0.8,
+   "clap": 0.3,
+   "drone": 0.2,
+   "dhol": 0
+  },
+  "who": {
+   "pad": 0.6,
+   "bass": 0.4,
+   "arp": 0.3,
+   "kick": 0,
+   "hat": 0.4,
+   "clap": 0,
+   "drone": 0.6,
+   "dhol": 0
+  },
+  "aieng": {
+   "pad": 0.7,
+   "bass": 1,
+   "arp": 0.6,
+   "kick": 1,
+   "hat": 1,
+   "clap": 1,
+   "drone": 0.3,
+   "dhol": 0
+  },
+  "layers": {
+   "pad": 0.6,
+   "bass": 0.8,
+   "arp": 0.7,
+   "kick": 1,
+   "hat": 1,
+   "clap": 0.5,
+   "drone": 0.2,
+   "dhol": 0
+  },
+  "knowledge": {
+   "pad": 0.5,
+   "bass": 0.7,
+   "arp": 0.7,
+   "kick": 0.9,
+   "hat": 0.9,
+   "clap": 0.4,
+   "drone": 0,
+   "dhol": 0
+  },
+  "action": {
+   "pad": 0.5,
+   "bass": 0.7,
+   "arp": 0.7,
+   "kick": 0.9,
+   "hat": 0.9,
+   "clap": 0.4,
+   "drone": 0,
+   "dhol": 0
+  },
+  "reliability": {
+   "pad": 0.5,
+   "bass": 0.7,
+   "arp": 0.7,
+   "kick": 0.9,
+   "hat": 0.9,
+   "clap": 0.4,
+   "drone": 0,
+   "dhol": 0
+  },
+  "demo": {
+   "pad": 0.6,
+   "bass": 0.7,
+   "arp": 0.4,
+   "kick": 0.6,
+   "hat": 0.6,
+   "clap": 0.6,
+   "drone": 0.2,
+   "dhol": 0
+  },
+  "fresher": {
+   "pad": 0.6,
+   "bass": 0.5,
+   "arp": 0.6,
+   "kick": 0.6,
+   "hat": 0.7,
+   "clap": 0,
+   "drone": 0,
+   "dhol": 0,
+   "maj": 1
+  },
+  "where": {
+   "pad": 0.5,
+   "bass": 0.3,
+   "arp": 0,
+   "kick": 0,
+   "hat": 0.3,
+   "clap": 0,
+   "drone": 0.6,
+   "dhol": 0,
+   "lp": 1
+  },
+  "stack": {
+   "pad": 0.5,
+   "bass": 0.6,
+   "arp": 0.5,
+   "kick": 0.8,
+   "hat": 1,
+   "clap": 0.3,
+   "drone": 0.4,
+   "dhol": 0
+  },
+  "six": {
+   "pad": 0.7,
+   "bass": 0.7,
+   "arp": 0.7,
+   "kick": 0.8,
+   "hat": 0.8,
+   "clap": 0.5,
+   "drone": 0,
+   "dhol": 0,
+   "maj": 1
+  },
+  "roadmap": {
+   "pad": 0.8,
+   "bass": 1,
+   "arp": 0.8,
+   "kick": 1,
+   "hat": 1,
+   "clap": 1,
+   "drone": 0,
+   "dhol": 0,
+   "maj": 1
+  },
+  "steps": {
+   "pad": 0.7,
+   "bass": 0.8,
+   "arp": 0.8,
+   "kick": 1,
+   "hat": 1,
+   "clap": 0.6,
+   "drone": 0,
+   "dhol": 0,
+   "maj": 1
+  },
+  "pdf": {
+   "pad": 0.7,
+   "bass": 0.8,
+   "arp": 0.8,
+   "kick": 1,
+   "hat": 1,
+   "clap": 0.6,
+   "drone": 0,
+   "dhol": 0,
+   "maj": 1
+  },
+  "comment": {
+   "pad": 0.6,
+   "bass": 0.7,
+   "arp": 0.5,
+   "kick": 0.8,
+   "hat": 0.8,
+   "clap": 0.4,
+   "drone": 0,
+   "dhol": 0,
+   "maj": 1
+  },
+  "share": {
+   "pad": 0.6,
+   "bass": 0.6,
+   "arp": 0.6,
+   "kick": 0.6,
+   "hat": 0.6,
+   "clap": 0,
+   "drone": 0,
+   "dhol": 0,
+   "maj": 1
+  },
+  "follow": {
+   "pad": 0.7,
+   "bass": 0.5,
+   "arp": 0.4,
+   "kick": 0.4,
+   "hat": 0.3,
+   "clap": 0,
+   "drone": 0,
+   "dhol": 0,
+   "maj": 1
+  }
+ },
+ "scenes": {
+  "hook": [
+   {
+    "s": 0,
+    "kind": "ticks",
+    "gain": 0.35,
+    "len": 3.6
+   },
+   {
+    "kind": "silence",
+    "w": "AI",
+    "offset": -0.16,
+    "len": 0.16
+   },
+   {
+    "w": "AI",
+    "kind": "magLock",
+    "gain": 0.8
+   },
+   {
+    "w": "ENGINEER",
+    "kind": "impact",
+    "gain": 0.7
+   },
+   {
+    "w": "ENGINEER",
+    "kind": "whoosh",
+    "gain": 0.3,
+    "offset": 0.18,
+    "len": 0.35
+   }
+  ],
+  "chat": [
+   {
+    "s": 0,
+    "kind": "mechClick",
+    "gain": 0.25
+   },
+   {
+    "w": "prompts",
+    "kind": "typing",
+    "gain": 0.5,
+    "len": 1.4
+   },
+   {
+    "w": "AI",
+    "kind": "mechClick",
+    "gain": 0.5
+   }
+  ],
+  "nahi": [
+   {
+    "s": 0,
+    "kind": "whoosh",
+    "gain": 0.4,
+    "len": 0.5
+   },
+   {
+    "w": "nahi",
+    "kind": "subImpact",
+    "gain": 0.8
+   }
+  ],
+  "company": [
+   {
+    "w": "AI",
+    "kind": "dataPulse",
+    "gain": 0.5
+   },
+   {
+    "w": "documents",
+    "kind": "paper",
+    "gain": 0.5
+   },
+   {
+    "w": "customers",
+    "kind": "mechClick",
+    "gain": 0.4
+   },
+   {
+    "w": "answer",
+    "kind": "dataPulse",
+    "gain": 0.4
+   },
+   {
+    "w": "actions",
+    "kind": "servo",
+    "gain": 0.35,
+    "len": 0.4
+   },
+   {
+    "w": "perform",
+    "kind": "fixChime",
+    "gain": 0.4
+   }
+  ],
+  "who": [
+   {
+    "s": 0,
+    "kind": "riser",
+    "gain": 0.35,
+    "len": 1.2
+   },
+   {
+    "w": "kaun",
+    "kind": "impact",
+    "gain": 0.6
+   }
+  ],
+  "aieng": [
+   {
+    "kind": "silence",
+    "w": "AI",
+    "offset": -0.15,
+    "len": 0.15
+   },
+   {
+    "w": "AI",
+    "kind": "subImpact",
+    "gain": 0.9
+   },
+   {
+    "w": "ENGINEER",
+    "kind": "flashHit",
+    "gain": 0.5
+   }
+  ],
+  "layers": [
+   {
+    "s": 0,
+    "kind": "mechClick",
+    "gain": 0.25
+   },
+   {
+    "w": "teen",
+    "kind": "unfold",
+    "gain": 0.5,
+    "len": 0.6
+   },
+   {
+    "w": "layers",
+    "kind": "magLock",
+    "gain": 0.35
+   },
+   {
+    "w": "layers",
+    "kind": "magLock",
+    "gain": 0.3,
+    "offset": 0.13
+   },
+   {
+    "w": "layers",
+    "kind": "magLock",
+    "gain": 0.3,
+    "offset": 0.26
+   }
+  ],
+  "knowledge": [
+   {
+    "w": "KNOWLEDGE",
+    "kind": "impact",
+    "gain": 0.6
+   },
+   {
+    "w": "Context",
+    "kind": "whoosh",
+    "gain": 0.28,
+    "offset": -0.2,
+    "len": 0.3
+   },
+   {
+    "w": "Embeddings",
+    "kind": "whoosh",
+    "gain": 0.28,
+    "offset": -0.2,
+    "len": 0.3
+   },
+   {
+    "w": "RAG",
+    "kind": "whoosh",
+    "gain": 0.28,
+    "offset": -0.2,
+    "len": 0.3
+   },
+   {
+    "w": "jisse",
+    "kind": "shimmer",
+    "gain": 0.3,
+    "offset": 0.3,
+    "len": 1.2
+   }
+  ],
+  "action": [
+   {
+    "w": "ACTION",
+    "kind": "impact",
+    "gain": 0.6
+   },
+   {
+    "w": "Tool",
+    "kind": "whoosh",
+    "gain": 0.28,
+    "offset": -0.2,
+    "len": 0.3
+   },
+   {
+    "w": "MCP",
+    "kind": "whoosh",
+    "gain": 0.28,
+    "offset": -0.2,
+    "len": 0.3
+   },
+   {
+    "w": "AI",
+    "kind": "whoosh",
+    "gain": 0.28,
+    "offset": -0.2,
+    "len": 0.3
+   },
+   {
+    "w": "jisse",
+    "kind": "shimmer",
+    "gain": 0.3,
+    "offset": 0.3,
+    "len": 1.2
+   }
+  ],
+  "reliability": [
+   {
+    "w": "RELIABILITY",
+    "kind": "impact",
+    "gain": 0.6
+   },
+   {
+    "w": "Guardrails",
+    "kind": "whoosh",
+    "gain": 0.28,
+    "offset": -0.2,
+    "len": 0.3
+   },
+   {
+    "w": "Evals",
+    "kind": "whoosh",
+    "gain": 0.28,
+    "offset": -0.2,
+    "len": 0.3
+   },
+   {
+    "w": "Observability",
+    "kind": "whoosh",
+    "gain": 0.28,
+    "offset": -0.2,
+    "len": 0.3
+   },
+   {
+    "w": "secure",
+    "kind": "fixChime",
+    "gain": 0.3
+   },
+   {
+    "w": "errors",
+    "kind": "fixChime",
+    "gain": 0.3
+   },
+   {
+    "w": "production",
+    "kind": "fixChime",
+    "gain": 0.3
+   }
+  ],
+  "demo": [
+   {
+    "s": 0,
+    "kind": "mechClick",
+    "gain": 0.25
+   },
+   {
+    "w": "demo",
+    "kind": "mechClick",
+    "gain": 0.5
+   },
+   {
+    "w": "product",
+    "kind": "magLock",
+    "gain": 0.6
+   }
+  ],
+  "fresher": [
+   {
+    "s": 0,
+    "kind": "mechClick",
+    "gain": 0.25
+   },
+   {
+    "w": "fresher",
+    "kind": "mechClick",
+    "gain": 0.35
+   },
+   {
+    "w": "college",
+    "kind": "whoosh",
+    "gain": 0.3,
+    "offset": -0.12,
+    "len": 0.3
+   },
+   {
+    "w": "graduate",
+    "kind": "mechClick",
+    "gain": 0.35
+   },
+   {
+    "w": "ya",
+    "kind": "whoosh",
+    "gain": 0.3,
+    "offset": -0.12,
+    "len": 0.3
+   },
+   {
+    "w": "software",
+    "kind": "mechClick",
+    "gain": 0.35
+   }
+  ],
+  "where": [
+   {
+    "w": "Question",
+    "kind": "errorBlip",
+    "gain": 0.3
+   },
+   {
+    "w": "kahan",
+    "kind": "errorBlip",
+    "gain": 0.3
+   },
+   {
+    "w": "karein",
+    "kind": "errorBlip",
+    "gain": 0.3
+   }
+  ],
+  "stack": [
+   {
+    "w": "Python",
+    "kind": "twang",
+    "gain": 0.45,
+    "pitch": 1.0
+   },
+   {
+    "w": "LLM",
+    "kind": "twang",
+    "gain": 0.45,
+    "pitch": 1.122
+   },
+   {
+    "w": "RAG",
+    "kind": "twang",
+    "gain": 0.45,
+    "pitch": 1.26
+   },
+   {
+    "w": "AI",
+    "kind": "twang",
+    "gain": 0.45,
+    "pitch": 1.335
+   },
+   {
+    "w": "Deployment",
+    "kind": "twang",
+    "gain": 0.45,
+    "pitch": 1.498
+   }
+  ],
+  "six": [
+   {
+    "w": "six",
+    "kind": "gearRatchet",
+    "gain": 0.45,
+    "len": 0.6
+   },
+   {
+    "w": "months",
+    "kind": "twang",
+    "gain": 0.4,
+    "pitch": 1.682
+   },
+   {
+    "w": "foundation",
+    "kind": "nodeChain",
+    "gain": 0.45,
+    "len": 0.9
+   }
+  ],
+  "roadmap": [
+   {
+    "s": 0,
+    "kind": "flashHit",
+    "gain": 0.4
+   },
+   {
+    "w": "SIX-MONTH",
+    "kind": "impact",
+    "gain": 0.6
+   },
+   {
+    "w": "ROADMAP",
+    "kind": "flashHit",
+    "gain": 0.5
+   }
+  ],
+  "steps": [
+   {
+    "s": 0,
+    "kind": "mechClick",
+    "gain": 0.25
+   },
+   {
+    "s": 0,
+    "kind": "ticks",
+    "gain": 0.3,
+    "len": 0.7
+   },
+   {
+    "w": "Step-by-step",
+    "kind": "mechClick",
+    "gain": 0.35
+   },
+   {
+    "w": "real-world",
+    "kind": "mechClick",
+    "gain": 0.35
+   },
+   {
+    "w": "free",
+    "kind": "mechClick",
+    "gain": 0.35
+   }
+  ],
+  "pdf": [
+   {
+    "s": 0.3,
+    "kind": "paper",
+    "gain": 0.5
+   },
+   {
+    "w": "PDF",
+    "kind": "impact",
+    "gain": 0.6
+   }
+  ],
+  "comment": [
+   {
+    "w": "ENGINEER",
+    "kind": "typing",
+    "gain": 0.5,
+    "len": 0.5
+   },
+   {
+    "w": "agar",
+    "kind": "mechClick",
+    "gain": 0.5
+   },
+   {
+    "w": "roadmap",
+    "kind": "fixChime",
+    "gain": 0.5
+   }
+  ],
+  "share": [
+   {
+    "w": "share",
+    "kind": "whoosh",
+    "gain": 0.45,
+    "len": 0.6
+   },
+   {
+    "w": "share",
+    "kind": "paper",
+    "gain": 0.4,
+    "offset": 0.45
+   }
+  ],
+  "follow": [
+   {
+    "w": "Follow",
+    "kind": "subImpact",
+    "gain": 0.7
+   },
+   {
+    "w": "Interesting",
+    "kind": "resolve",
+    "gain": 0.5
+   }
+  ]
+ }
+}

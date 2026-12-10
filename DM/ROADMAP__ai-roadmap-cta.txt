@@ -1,0 +1,17 @@
+=== DM 1 ===
+🗺️ ROADMAP: Beginner developer → Full-stack AI Engineer (Tech pe Trek)
+
+1. Coding Fundamentals: Python, Bash, Typescript, DS & Algos, Git, PyTest
+2. LLM APIs: structured outputs, prompt + KV caching, system prompts
+3. LLM Augmentation: tool use, fine-tuning, basics of RAG, prompt + context engineering
+4. Retrieval Techniques: vector DBs, graph DBs, hybrid retrieval, indexing, chunking
+5. RAG: MCP, reranking, data prep, multi-step retrieval, orchestration frameworks
+6. AI Agents: memory, A2A/ACP, human-in-the-loop, multi-agent systems
+7. Infrastructure: CI/CD, Kubernetes, model routing, LLM deployment
+8. Observability & Evaluation: LLM-as-a-judge, multi-turn evals, agent evals
+9. Security: guardrails, sandboxing, prompt injection defenses
+10. Advanced Steps: CLI agents, computer use, agent swarms, voice + vision agents
+
+Image attached hai: har stage pe ek chhota project.
+
+Roadmap by Avi Chawla: x.com/_avichawla/status/2066427746134483112

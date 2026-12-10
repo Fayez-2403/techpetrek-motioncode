@@ -1,0 +1,366 @@
+{
+ "fps": 60,
+ "frames": 1524,
+ "duration": 25.4,
+ "ayahs": [
+  {
+   "n": 89,
+   "ref": "Al-Muʾminūn 23:89",
+   "num": "٨٩",
+   "ar": "سَيَقُولُونَ لِلَّهِ ۚ قُلْ فَأَنَّىٰ تُسْحَرُونَ",
+   "words": [
+    {
+     "ar": "سَيَقُولُونَ",
+     "t": 0.18,
+     "end": 1.16
+    },
+    {
+     "ar": "لِلَّهِ ۚ",
+     "t": 1.16,
+     "end": 2.0
+    },
+    {
+     "ar": "قُلْ",
+     "t": 2.08,
+     "end": 2.42
+    },
+    {
+     "ar": "فَأَنَّىٰ",
+     "t": 2.54,
+     "end": 3.24
+    },
+    {
+     "ar": "تُسْحَرُونَ",
+     "t": 3.3,
+     "end": 4.18
+    }
+   ],
+   "en": [
+    {
+     "w": 0,
+     "text": "They will say, \"[All belongs] to Allah.\" "
+    },
+    {
+     "w": 2,
+     "text": "Say, \"Then how are you deluded?\""
+    }
+   ],
+   "en_full": "They will say, \"[All belongs] to Allah.\" Say, \"Then how are you deluded?\"",
+   "tafsir": "…how can your minds accept the idea of worshipping others besides Him…",
+   "tafsir_raw": "how can your minds accept the idea of worshipping others besides Him",
+   "f0": 0,
+   "f1": 259
+  },
+  {
+   "n": 84,
+   "ref": "Al-Muʾminūn 23:84",
+   "num": "٨٤",
+   "ar": "قُل لِّمَنِ ٱلْأَرْضُ وَمَن فِيهَآ إِن كُنتُمْ تَعْلَمُونَ",
+   "words": [
+    {
+     "ar": "قُل",
+     "t": 4.32,
+     "end": 4.44
+    },
+    {
+     "ar": "لِّمَنِ",
+     "t": 4.64,
+     "end": 4.96
+    },
+    {
+     "ar": "ٱلْأَرْضُ",
+     "t": 5.06,
+     "end": 5.64
+    },
+    {
+     "ar": "وَمَن",
+     "t": 5.7,
+     "end": 6.02
+    },
+    {
+     "ar": "فِيهَآ",
+     "t": 6.4,
+     "end": 6.98
+    },
+    {
+     "ar": "إِن",
+     "t": 7.74,
+     "end": 8.22
+    },
+    {
+     "ar": "كُنتُمْ",
+     "t": 8.34,
+     "end": 9.2
+    },
+    {
+     "ar": "تَعْلَمُونَ",
+     "t": 9.28,
+     "end": 10.06
+    }
+   ],
+   "en": [
+    {
+     "w": 0,
+     "text": "Say, [O Muhammad], "
+    },
+    {
+     "w": 1,
+     "text": "\"To whom belongs "
+    },
+    {
+     "w": 2,
+     "text": "the earth "
+    },
+    {
+     "w": 3,
+     "text": "and whoever is in it, "
+    },
+    {
+     "w": 5,
+     "text": "if you should know?\""
+    }
+   ],
+   "en_full": "Say, [O Muhammad], \"To whom belongs the earth and whoever is in it, if you should know?\"",
+   "tafsir": "“Who is the Owner Who has created it and whatever is in it of animals, plants, fruits and all other kinds of creation?”",
+   "tafsir_raw": "Who is the Owner Who has created it and whatever is in it of animals, plants, fruits and all other kinds of creation?",
+   "f0": 259,
+   "f1": 614
+  },
+  {
+   "n": 85,
+   "ref": "Al-Muʾminūn 23:85",
+   "num": "٨٥",
+   "ar": "سَيَقُولُونَ لِلَّهِ ۚ قُلْ أَفَلَا تَذَكَّرُونَ",
+   "words": [
+    {
+     "ar": "سَيَقُولُونَ",
+     "t": 10.24,
+     "end": 11.32
+    },
+    {
+     "ar": "لِلَّهِ ۚ",
+     "t": 11.36,
+     "end": 12.08
+    },
+    {
+     "ar": "قُلْ",
+     "t": 12.16,
+     "end": 12.4
+    },
+    {
+     "ar": "أَفَلَا",
+     "t": 12.44,
+     "end": 13.0
+    },
+    {
+     "ar": "تَذَكَّرُونَ",
+     "t": 13.08,
+     "end": 14.14
+    }
+   ],
+   "en": [
+    {
+     "w": 0,
+     "text": "They will say, \"To Allah.\" "
+    },
+    {
+     "w": 2,
+     "text": "Say, \"Then will you not remember?\""
+    }
+   ],
+   "en_full": "They will say, \"To Allah.\" Say, \"Then will you not remember?\"",
+   "tafsir": "…that none should be worshipped except the Creator and Provider.",
+   "tafsir_raw": "that none should be worshipped except the Creator and Provider.",
+   "f0": 614,
+   "f1": 871
+  },
+  {
+   "n": 86,
+   "ref": "Al-Muʾminūn 23:86",
+   "num": "٨٦",
+   "ar": "قُلْ مَن رَّبُّ ٱلسَّمَٰوَٰتِ ٱلسَّبْعِ وَرَبُّ ٱلْعَرْشِ ٱلْعَظِيمِ",
+   "words": [
+    {
+     "ar": "قُلْ",
+     "t": 14.52,
+     "end": 14.72
+    },
+    {
+     "ar": "مَن",
+     "t": 14.82,
+     "end": 14.96
+    },
+    {
+     "ar": "رَّبُّ",
+     "t": 15.02,
+     "end": 15.38
+    },
+    {
+     "ar": "ٱلسَّمَٰوَٰتِ",
+     "t": 15.54,
+     "end": 16.58
+    },
+    {
+     "ar": "ٱلسَّبْعِ",
+     "t": 16.66,
+     "end": 17.2
+    },
+    {
+     "ar": "وَرَبُّ",
+     "t": 17.36,
+     "end": 17.9
+    },
+    {
+     "ar": "ٱلْعَرْشِ",
+     "t": 17.92,
+     "end": 18.64
+    },
+    {
+     "ar": "ٱلْعَظِيمِ",
+     "t": 18.66,
+     "end": 19.4
+    }
+   ],
+   "en": [
+    {
+     "w": 0,
+     "text": "Say, \"Who is "
+    },
+    {
+     "w": 2,
+     "text": "Lord of "
+    },
+    {
+     "w": 3,
+     "text": "the seven heavens "
+    },
+    {
+     "w": 5,
+     "text": "and Lord of "
+    },
+    {
+     "w": 6,
+     "text": "the Great Throne?\""
+    }
+   ],
+   "en_full": "Say, \"Who is Lord of the seven heavens and Lord of the Great Throne?\"",
+   "tafsir": "“Who is the Lord of the Great Throne, which is the highest of all created things?”",
+   "tafsir_raw": "Who is the Lord of the Great Throne, which is the highest of all created things?",
+   "f0": 871,
+   "f1": 1174
+  },
+  {
+   "n": 87,
+   "ref": "Al-Muʾminūn 23:87",
+   "num": "٨٧",
+   "ar": "سَيَقُولُونَ لِلَّهِ ۚ قُلْ أَفَلَا تَتَّقُونَ",
+   "words": [
+    {
+     "ar": "سَيَقُولُونَ",
+     "t": 19.56,
+     "end": 20.6
+    },
+    {
+     "ar": "لِلَّهِ ۚ",
+     "t": 20.74,
+     "end": 21.24
+    },
+    {
+     "ar": "قُلْ",
+     "t": 23.02,
+     "end": 23.26
+    },
+    {
+     "ar": "أَفَلَا",
+     "t": 23.34,
+     "end": 23.92
+    },
+    {
+     "ar": "تَتَّقُونَ",
+     "t": 24.02,
+     "end": 24.96
+    }
+   ],
+   "en": [
+    {
+     "w": 0,
+     "text": "They will say, \"[They belong] to Allah.\" "
+    },
+    {
+     "w": 2,
+     "text": "Say, \"Then will you not fear Him?\""
+    }
+   ],
+   "en_full": "They will say, \"[They belong] to Allah.\" Say, \"Then will you not fear Him?\"",
+   "tafsir": "…will you not fear His punishment for worshipping others besides Him and associating others with Him?",
+   "tafsir_raw": "will you not fear His punishment for worshipping others besides Him and associating others with Him?",
+   "f0": 1174,
+   "f1": 1524
+  }
+ ],
+ "scenes": [
+  {
+   "id": "orbit",
+   "f0": 0,
+   "f1": 259,
+   "what": "3D: night side of the Earth from orbit, the Milky Way core, the sun rises over the limb"
+  },
+  {
+   "id": "earth",
+   "f0": 259,
+   "f1": 614,
+   "what": "3D: pull back through the flare to the whole Earth, day half and night half"
+  },
+  {
+   "id": "earthrise",
+   "f0": 614,
+   "f1": 730,
+   "what": "NASA Apollo 8 Earthrise AS08-14-2383 (match dissolve from the 3D Earth)"
+  },
+  {
+   "id": "saturn",
+   "f0": 730,
+   "f1": 871,
+   "what": "NASA Cassini PIA17474 Jewel of the Solar System"
+  },
+  {
+   "id": "pillars",
+   "f0": 871,
+   "f1": 1042,
+   "what": "ESA/Webb weic2216b Pillars of Creation, tilt up"
+  },
+  {
+   "id": "m51",
+   "f0": 1042,
+   "f1": 1174,
+   "what": "ESA/Hubble heic0506a Whirlpool Galaxy M51, push in"
+  },
+  {
+   "id": "deepfield",
+   "f0": 1174,
+   "f1": 1381,
+   "what": "ESA/Webb weic2209a Webb's First Deep Field, push in"
+  },
+  {
+   "id": "return",
+   "f0": 1381,
+   "f1": 1524,
+   "what": "3D: back to the Earth, arriving at the opening orbit (seamless loop)"
+  }
+ ],
+ "cuts": [
+  614,
+  730,
+  871,
+  1042,
+  1174,
+  1381
+ ],
+ "sunrise": 3.22,
+ "flash": [
+  3.6,
+  4.32,
+  5.06
+ ],
+ "credit": "Tafsir Ibn Kathir"
+}

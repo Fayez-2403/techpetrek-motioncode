@@ -1,0 +1,13 @@
+chapter,asset,post_url,creator,file_path,start,end,rights,credit,screenshot,verified_label
+all,"reference audio (recitation of 2:286, end)",https://www.instagram.com/reel/DgGMB-_NZRO/,@hamza_hammam6 (Hamza Mostafa); reciter unverified,../_dl_DgGMB-_NZRO/ref.wav,0,20.317,"placeholder: NOT in the post file; added in Instagram with ""Use audio"" from the original reel",original audio credited in the caption,../_dl_DgGMB-_NZRO/sheet.jpg,reference audio
+bottom band,Qur'an 2:286 Arabic (quran-uthmani) + Sahih International (en.sahih),https://quran.com/2/286,api.alquran.cloud,../_dl_quran_2_286/alq_286.json,0.060,20.317,"licensed:Qur'an text (public); Sahih International translation quoted, attributed",reference on screen (Al-Baqarah 2:286),,source text
+hadith card,Sahih al-Bukhari 5304 Arabic,https://sunnah.com/bukhari:5304,collection of al-Bukhari (classical text),../_dl_hadith_b5304/ara.json,14.883,20.317,public-domain classical text,reference on screen,,source text
+hadith card,Sahih al-Bukhari 5304 English (dataset eng-bukhari),https://sunnah.com/bukhari:5304,translation in fawazahmed0/hadith-api eng-bukhari,../_dl_hadith_b5304/eng.json,14.883,20.317,"licensed:quoted translation, attributed",reference on screen and in the caption,,translation
+bottom band,Amiri Quran,https://github.com/aliftype/amiri,Khaled Hosny,public/fonts/AmiriQuran-Regular.ttf,,,licensed:SIL OFL 1.1,licence file in public/fonts,,font
+hadith card,Amiri Bold,https://github.com/aliftype/amiri,Khaled Hosny,public/fonts/Amiri-Bold.ttf,,,licensed:SIL OFL 1.1,licence file in public/fonts,,font
+all,Cormorant Garamond,https://fonts.google.com/specimen/Cormorant+Garamond,Christian Thalmann,public/fonts/Cormorant-VF.ttf,,,licensed:SIL OFL 1.1,licence file in public/fonts,,font
+form,Kalam Bold,https://fonts.google.com/specimen/Kalam,Indian Type Foundry,public/fonts/Kalam-Bold.ttf,,,licensed:SIL OFL 1.1,licence file in public/fonts,,font
+all,"story scenes (src/story/scenes.ts, drawn in code)",,ours,src/story/scenes.ts,0,20.317,owned,,,code
+all,Journals of Sunnah logo,,Journals of Sunnah (the client),public/logo/journals-of-sunnah_512.png,,,owned (client brand: Journals of Sunnah),shown on screen with @journals_of_sunnah,,logo
+all,Journals of Sunnah logo (svg),,Journals of Sunnah (the client),public/logo/journals-of-sunnah.svg,,,owned (client brand: Journals of Sunnah),shown on screen with @journals_of_sunnah,,logo
+cover,"post cover (Cover.tsx: her hand, the gold cracks, the jasmine)",,ours,post/cover.png,,,owned (our render),,,cover

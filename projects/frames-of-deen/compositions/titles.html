@@ -1,0 +1,78 @@
+<template>
+  <style>
+    @font-face { font-family: FilmSerif; src: url("assets/serif.ttf"); font-weight: 300 700 }
+    @font-face { font-family: FilmItalic; src: url("assets/italic.ttf"); font-weight: 300 700 }
+    @font-face { font-family: FilmSans; src: url("assets/sans.ttf"); font-weight: 100 900 }
+    #root { position:absolute; inset:0; color:#fff6e4; font-family:FilmSerif,Georgia,serif; overflow:hidden; --gold:#ebc990 }
+    .beat { position:absolute; inset:0; text-align:center }
+    .words, .mast, .closing, .count, .last-note { position:absolute; left:106px; width:836px }
+    .words { top:290px; text-shadow:0 2px 14px #0b0b1066 }
+    .lead { display:block; font-size:61px; font-weight:500; line-height:1.15 }
+    .focus { display:block; font-family:FilmItalic,Georgia,serif; font-size:112px; line-height:1.04; font-weight:530 }
+    .mast, .small, .days, .season, .credit { font-family:FilmSans,Arial,sans-serif }
+    .mast { top:328px; line-height:1.2; font-size:30px; font-weight:550; letter-spacing:7px; color:#e5cfaa }
+    .rule { display:flex; align-items:center; justify-content:center; gap:12px; height:26px; margin-bottom:22px; color:var(--gold) }
+    .rule::before, .rule::after { content:""; width:70px; height:1.5px; background:currentColor }
+    .jewel { width:10px; height:10px; background:var(--gold); transform:rotate(45deg) }
+    .count { top:405px }
+    .numeral { font-size:308px; line-height:.91; font-weight:460; letter-spacing:-15px; padding-right:15px; color:var(--gold); font-variant-numeric:lining-nums }
+    .days { font-size:34px; font-weight:550; letter-spacing:8px; margin-top:18px; color:var(--gold) }
+    .season { font-size:41px; line-height:1.25; font-weight:440; letter-spacing:6px; margin-top:26px }
+    .shade { position:absolute; inset:0 }
+    .high { background:linear-gradient(180deg,rgba(3,8,18,.49),rgba(3,8,18,.65) 22%,rgba(3,8,18,.06) 49%,transparent 70%) }
+    .lamp { background:linear-gradient(180deg,rgba(7,10,18,.32),rgba(7,10,18,.31) 34%,transparent 55%) }
+    .low { background:linear-gradient(180deg,transparent 35%,rgba(18,11,13,.10) 45%,rgba(18,11,13,.74) 68%,rgba(18,11,13,.3)) }
+    #dua-words { top:975px }
+    .closing { top:276px }
+    .prayer { font:530 82px/1.05 FilmSerif,Georgia,serif; margin:21px 0 30px }
+    .prayer em { font:520 91px/1.01 FilmItalic,Georgia,serif; color:var(--gold) }
+    .close-season { font:580 29px/1.48 FilmSans,Arial,sans-serif; letter-spacing:4px }
+    .close-count { font:520 35px/1.5 FilmSans,Arial,sans-serif; letter-spacing:2px; color:var(--gold) }
+    .last-note { top:802px; text-shadow:0 2px 10px #000 }
+    .small { font-size:39px; line-height:1.24; font-weight:480 }
+    .share { font:500 41px/1.08 FilmItalic,Georgia,serif; margin:21px auto 0; max-width:760px }
+    .nightwash { position:absolute; inset:0; background:#02040a; pointer-events:none }
+  </style>
+  <div id="root" data-composition-id="titles" data-width="1080" data-height="1920">
+    <section id="opening-card" class="beat clip" data-start="0" data-duration="3" data-track-index="0">
+      <div class="mast">FRAMES OF DEEN</div>
+      <div class="count"><div class="numeral">68</div><div class="days">DAYS LEFT…</div><div class="season">RAMADAN 2027</div></div>
+    </section>
+    <section id="suhoor-card" class="beat clip" data-start="3" data-duration="4" data-track-index="0">
+      <div class="shade high"></div><div id="suhoor-words" class="words"><div class="rule"><i class="jewel"></i></div><span class="lead">The peaceful mornings of</span><span class="focus">Suhoor.</span></div>
+    </section>
+    <section id="quran-card" class="beat clip" data-start="7" data-duration="4" data-track-index="0">
+      <div class="shade high"></div><div id="quran-words" class="words"><div class="rule"><i class="jewel"></i></div><span class="lead">The nights spent with</span><span class="focus">the Quran.</span></div>
+    </section>
+    <section id="taraweeh-card" class="beat clip" data-start="11" data-duration="4" data-track-index="0">
+      <div class="shade lamp"></div><div id="taraweeh-words" class="words"><div class="rule"><i class="jewel"></i></div><span class="lead">The nights of</span><span class="focus">Taraweeh.</span></div>
+    </section>
+    <section id="dua-card" class="beat clip" data-start="15" data-duration="5" data-track-index="0">
+      <div class="shade low"></div><div id="dua-words" class="words"><div class="rule"><i class="jewel"></i></div><span class="lead">The duas only</span><span class="focus">Allah knows.</span></div>
+    </section>
+    <section id="dawn-card" class="beat clip" data-start="20" data-duration="5" data-track-index="0">
+      <div class="shade high"></div><div id="dawn-words" class="words"><div class="rule"><i class="jewel"></i></div><span class="lead">A month to return</span><span class="focus">to Allah.</span></div>
+    </section>
+    <section id="ending-card" class="beat clip" data-start="25" data-duration="5" data-track-index="0">
+      <div class="closing"><div class="rule"><i class="jewel"></i></div><div class="prayer"><em>Ya Allah,</em><br>allow us to reach<br>Ramadan.</div><div class="end-count"><div class="close-season">RAMADAN 2027</div><div class="close-count">68 DAYS TO GO</div><div class="close-season">IN SHA ALLAH</div></div></div>
+      <div class="last-note"><div class="small">Expected first fast · 8–9 February 2027<br>Subject to local moon sighting.</div><div class="share">Share with someone you want<br>to reach Ramadan with.</div></div>
+    </section>
+    <div id="veil" class="nightwash" data-layout-ignore></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({paused:true});
+    tl.fromTo(".count", {opacity:.72,y:12}, {opacity:1,y:0,duration:.6,ease:"power2.out"}, 0);
+    tl.fromTo("#veil", {opacity:.65}, {opacity:0,duration:.52,ease:"power2.out"}, 0);
+    for (const [shot,start,duration] of [["suhoor",3,4],["quran",7,4],["taraweeh",11,4],["dua",15,5],["dawn",20,5]]) {
+      const words = "#" + shot + "-words";
+      tl.fromTo(words, {opacity:0,y:19}, {opacity:1,y:0,duration:.58,ease:"power2.out"}, start+.06);
+      tl.to(words, {opacity:0,duration:.23,ease:"sine.in"}, start+duration-.23);
+    }
+    tl.fromTo(".closing", {opacity:0,y:10}, {opacity:1,y:0,duration:.4}, 25.02);
+    tl.fromTo(".end-count", {opacity:0}, {opacity:1,duration:.32}, 25.82);
+    tl.fromTo(".last-note", {opacity:0}, {opacity:1,duration:.35}, 25.47);
+    tl.to("#veil", {opacity:.98,duration:.38,ease:"sine.inOut"}, 29.62);
+    window.__timelines = window.__timelines || {};
+    window.__timelines.titles = tl;
+  </script>
+</template>

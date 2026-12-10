@@ -1,0 +1,9 @@
+chapter,asset,post_url,creator,file_path,start,end,rights,credit,screenshot,verified_label
+hook,ICMR-INDIAB burden table (our page capture),https://nmji.in/lessons-learnt-from-the-icmrindiab-study,"Mohan V, Anjana RM, Tandon N (Natl Med J India 2023)",web/evidence/icmr_table.png,,,news-commentary:journal page capture with credit,"ICMR-INDIAB · Natl Med J India 2023",web/evidence/icmr_table.png,real page capture
+tests,ADA Standards of Care 2026 Table 2.1 (our capture of the PMC copy),https://pmc.ncbi.nlm.nih.gov/articles/PMC12690183/,American Diabetes Association,web/evidence/ada_table.png,,,news-commentary:guideline page capture with credit,"ADA Standards of Care in Diabetes 2026, Section 2",web/evidence/ada_table.png,real page capture
+a1c,MedlinePlus HbA1c sentence (our capture),https://medlineplus.gov/lab-tests/hemoglobin-a1c-hba1c-test/,MedlinePlus (NLM/NIH),web/evidence/medline_a1c.png,,,news-commentary:US government page (public domain text) capture,MedlinePlus (NIH),web/evidence/medline_a1c.png,real page capture
+harm,WHO fact sheet sentence (our capture),https://www.who.int/news-room/fact-sheets/detail/diabetes,World Health Organization,web/evidence/who_vessels.png,,,news-commentary:fact sheet capture with credit,WHO fact sheet · Diabetes,web/evidence/who_vessels.png,real page capture
+all,The machine drawing (our build on the anatomy kit),https://github.com/,anatomy skill kit (MIT) + our geometry,anatomy/build.mjs,,,licensed:MIT (kit) + owned (geometry),anatomy skill kit (MIT),,our illustration
+cta,Tech pe Trek logo,,channel owner,web/brand/techpe-trek.jpg,,,owned,,,owned
+all,Liam voice (ElevenLabs),,ElevenLabs Liam via the channel owner's account,audio/vo/hook.wav,,,licensed:ElevenLabs terms (owner's account),ElevenLabs,,STT-checked
+all,Score + SFX (original synthesis from the model's own events),,scripts/audio/score.py,audio/score_raw.wav,,,owned,,,original
